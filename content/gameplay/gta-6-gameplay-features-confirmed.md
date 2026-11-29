@@ -5,8 +5,8 @@ shortTitle: "Confirmed features list"
 description: "Every GTA 6 gameplay feature in graded tables: six wanted stars, heat, a 2+2 gun loadout, fuel, hurricanes, 170+ animals, story-gated switching, fences and apps."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-28
-verified: 2026-11-28
+updated: 2026-11-29
+verified: 2026-11-29
 weight: 1
 tags: ["gameplay", "wanted-system", "weapons", "vehicles", "money"]
 tldr: "Rockstar itself confirms **two playable leads with story-gated switching**, an optional romance and radio on foot. Six wanted stars, a two-handgun, two-long-gun loadout, fuel, bank vs cash vs loot, 170+ animal species and hurricanes come from Rockstar staff via press, graded reported."
@@ -303,6 +303,8 @@ This is a design explanation and a reported display option, not a new patch, a c
 Grosset says accessibility was considered from the outset and describes testing and iteration. These are the team's account of its process and aims, not an independent finding that every player's needs are met. The article does not provide font-size values, a menu walkthrough, an exact sprint setting or a complete remapping and assistive-feature list. We have not tested these options on either console, and the statement announces no patch or new settings rollout.
 
 Grosset also describes the in-hand phone as a change intended to keep the player in the character's perspective. That is UI design context, not a new app, a separate phone-control recipe or evidence of full screen-reader support. See the [[gameplay/gta-6-phone-and-social-media|phone and app guide]] for separately sourced functionality.
+
+**November 29 documentation check:** Rockstar Support's November 23 accessibility article supplies a broader list, including control schemes, input assists, contrast and UI settings, and English-only menu narration and cinematic audio description. The [[guides/gta-6-controls-and-weapon-slots#which-accessibility-features-does-rockstar-list|controls guide]] links the official list and a separate accessibility review, with limits on narration and remapping. These are newly checked older sources, not a new patch or our own settings audit.
 
 ## Movement and ambient animation
 
