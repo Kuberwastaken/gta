@@ -5,8 +5,8 @@ shortTitle: "The Album (soundtrack)"
 description: "Rockstar lists 57 GTA VI Deluxe Album tracks. Compare the full list with four reported iTunes-exclusive additions and the separate score and radio."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-29
-verified: 2026-11-29
+updated: 2026-11-30
+verified: 2026-11-30
 weight: 3
 tags: ["music", "soundtrack"]
 tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11."
@@ -24,6 +24,8 @@ facts:
   - k: "Formats"
     v: "Digital, CD, standard and exclusive vinyl"
 faq:
+  - q: "Did GTA 6: The Album top the US Billboard 200?"
+    a: "Yes. Billboard reports it at No.1 on the Billboard 200 dated December 5, 2026, with 165,000 equivalent album units in the week ending November 26, according to Luminate. Billboard calls it the first game soundtrack to top the chart. Those units combine album sales (85,000), streaming-equivalent units (78,000) and track-equivalent units (2,000); they are not 165,000 copies sold."
   - q: "Did GTA 6 top the UK album chart?"
     a: "The Album debuts at No.1 on the separate UK Official Compilations Chart dated November 27–December 3, 2026. That is not a main Official Albums Chart No.1. Flower In A Hurricane is No.3 on the Singles Chart, where ten game-linked songs appear in the Top100. Music Week reports 34,743 first-week album consumption units, including sales-equivalent streams, not that many individual buyers."
   - q: "Did the GTA 6 soundtrack reach number one?"
@@ -39,6 +41,11 @@ faq:
   - q: "Is there a physical GTA 6 soundtrack?"
     a: "Yes. Rockstar lists CD and vinyl formats. This is a format summary, not a current stock, price or shipping check. Several outlets noted the irony that the album gets physical formats while the game's boxed edition has no disc."
 sources:
+  - title: "'Grand Theft Auto VI: The Album' Becomes First Game Soundtrack to Hit No. 1 on Billboard 200"
+    url: "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"
+    publisher: "Billboard / Keith Caulfield, citing Luminate"
+    date: "Nov 29, 2026; checked Nov 30"
+    tier: "primary"
   - title: "Official Compilations Chart, November 27–December 3, 2026"
     url: "https://www.officialcharts.com/charts/official-compilations-chart/20261127/7503/"
     publisher: "Official Charts Company"
@@ -251,6 +258,19 @@ The [Official Aotearoa Charts' November 28 announcement](https://aotearoamusicch
 [Spotify's weekly global song page](https://charts.spotify.com/charts/view/regional-global-weekly/latest), checked November 28, credits Flower In A Hurricane to Justice, Tame Impala, SZA, Grand Theft Auto VI and King Gizzard & The Lizard Wizard. A song from the [[music/gta-6-justice-score|Original Score]] charting before December 11 does not mean the full score album has been released early. The linked **latest** chart rolls forward; the November 20–26 window is the dated result recorded here.
 
 RockstarINTEL separately [reports 33,742,904 weekly streams, a global album No.1 and a No.9 artist-profile ranking](https://rockstarintel.com/grand-theft-auto-vi-become-a-spotify-top-10-artist-whilst-dominating-the-charts/). The readable Spotify song page checked here establishes the song positions and dates, not all those additional figures. This guide does not promote them to independently verified album or artist-chart results, convert streams into unique listeners or sales, or infer a new in-game station or story placement.
+
+### What happened on the US Billboard 200?
+
+**November 30 source check:** [Billboard's November 29 chart report](https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/), by **Keith Caulfield** and citing Luminate data, puts the soundtrack at **No.1 on the Billboard 200 dated December 5**. The tracking week ended **November 26**. <span class="tag-confirmed">confirmed</span> (chart publisher)
+
+| Measure | Billboard-reported figure | Meaning |
+| --- | --- | --- |
+| Equivalent album units | 165,000 | A chart unit combining sales, streams and track sales, not copies sold |
+| Album sales | 85,000, including 57,000 vinyl | Billboard attributes the vinyl total to 11 variants |
+| Streaming-equivalent units | 78,000 | Billboard equates this to 80.79 million on-demand official streams |
+| Track-equivalent units | 2,000 | Song downloads converted to album units |
+
+Billboard calls it the first game soundtrack to top the Billboard 200 and the largest game-soundtrack week by units, sales and streams. It also reports the biggest week for a multi-artist soundtrack since *A Star Is Born* in 2018. These are **US chart-history claims for that chart**, separate from the Aotearoa and UK results below and from Spotify's global song page. The report also gives the edition history as 34 tracks on November 20, a 23-track Deluxe on November 23 and an iTunes-exclusive 57-track-plus-four variant on November 24, consistent with the Billboard-reported four-song addition covered above.
 
 ### What happened on the UK charts?
 
