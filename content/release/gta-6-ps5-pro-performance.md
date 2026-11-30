@@ -5,8 +5,8 @@ shortTitle: "PS5 Pro and performance"
 description: "GTA 6 targets 30 fps on consoles. DF finds Series X steadier than base PS5 in heavy scenes and Pro most stable, with PSSR and RT shadows. See testing caveats."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-28
-verified: 2026-11-28
+updated: 2026-11-30
+verified: 2026-11-30
 weight: 5
 tags: ["release", "performance", "ps5", "platforms"]
 tldr: "GTA 6 targets **30 fps on every console, PS5 Pro included**, with no 60 fps, 40 fps or performance mode at launch (Rockstar, Nov 10). The Pro adds **PSSR upscaling and ray-traced shadows**. Rockstar has now told Kotaku not to expect a higher-frame-rate mode on current consoles. Digital Foundry's November 24 matched comparison finds **Series X steadier than base PS5** in heavy scenes and **Pro most stable**, not immune to drops. These are test samples, not guaranteed full-game results."
@@ -24,6 +24,8 @@ facts:
   - k: "Confirmed by"
     v: "Rockstar pre-load post, Nov 10, 2026"
 faq:
+  - q: "Does Digital Foundry's trailer comparison prove the November 23 patch did not downgrade graphics?"
+    a: "No. Its comparison is of pre-release trailers and retail footage, not a controlled November 23 before-and-after patch test. DF finds consistent core assets versus the Extended Look and improvements over early previews, while noting base-PS5 frame drops in demanding retail gameplay. That does not settle every later patch claim."
   - q: "Why does GTA 6 use my DualSense battery so quickly?"
     a: "Game Informer reports about 4 hours 30 minutes on its fully charged standard DualSense supplied with a PS5 Pro, linking the drain to haptics, triggers and speaker use. Its roughly 3 hours 40 minutes for Edge comes from reports it cites. Battery age, replacement batteries and gameplay affect runtime; this is not a universal battery rating or a diagnosis of your controller."
   - q: "Does GTA 6 run better on Xbox Series X than base PS5?"
@@ -39,6 +41,11 @@ faq:
   - q: "Can I play GTA 6 on PlayStation Portal?"
     a: "Yes. Remote Play uses your own PS5. The current US PlayStation listing also supports PS5 and PS Portal cloud streaming with Premium; Push Square reports that you must own the game and it is not included in the Premium catalogue. Availability and eligibility need checking on your account."
 sources:
+  - title: "How GTA 6's Graphics Evolved from Pre-Release Trailers to the Final Game"
+    url: "https://www.digitalfoundry.net/features/how-gta-6s-graphics-evolved-from-pre-release-trailers-to-the-final-game"
+    publisher: "Digital Foundry / William Judd; Oliver Mackenzie comparison"
+    date: "Nov 27, 2026; checked Nov 30"
+    tier: "primary"
   - title: "Is Your DualSense Running Low Playing GTA VI?"
     url: "https://gameinformer.com/psa/2026/11/26/is-your-dualsense-running-low-playing-gta-vi"
     publisher: "Game Informer / Imran Khan"
@@ -176,6 +183,25 @@ The test finds key ray-tracing systems and strand hair retained on Series S, wit
 DF's newer stress tests report momentary Pro readings as low as 20 fps under particular conditions, so even its ranking does **not** establish an unbreakable lock. The source also reports occasional Series S audio cut-outs during capture; that is a test observation, not an official diagnosis or a finding that the November 23 patch fixed or caused them.
 
 We have not independently repeated the captures. The comparison does not supply a complete tested-build matrix or establish a before-and-after patch improvement. DF's wish for future PlayStation VRR support is not a Rockstar announcement. Minor visual differences do not establish that every scene looks better on either base console.
+
+## How does the retail game compare with the trailers?
+
+**November 30 source check:** [Digital Foundry's trailer-to-retail comparison](https://www.digitalfoundry.net/features/how-gta-6s-graphics-evolved-from-pre-release-trailers-to-the-final-game), written up by **William Judd** from **Oliver Mackenzie's** analysis, compares the four major pre-release videos with the shipping game. Its broad finding is that the final game retains the core visual quality shown in the Extended Look and improves on parts of the earliest previews. <span class="tag-reported">reported</span> (independent comparison)
+
+| DF finding | What to take from it |
+| --- | --- |
+| Core asset quality matches the Extended Look, with smaller changes to atmosphere, time of day and environmental detail | A similar location can look different without proving that its assets were reduced in quality |
+| Character rendering, hair lighting, skin shading and self-shadowing developed across the earlier previews | Early-trailer differences are development changes, not automatically a retail patch change |
+| Retail footage resolves minor animation-stutter issues seen in earlier material | Better animation consistency is separate from a guarantee of a locked frame rate |
+| Base-PS5 retail gameplay drops frames during demanding traversal, driving and combat, despite steadier pre-release interior and cinematic examples | A smooth selected trailer sequence does not establish full-game performance |
+
+DF also describes a change in image reconstruction between earlier footage and the final presentation. Its comparisons to particular upscaling techniques are **visual analysis**, not a Rockstar-confirmed technical specification. They do not establish a new resolution, a PS5 Pro PSSR revision or a change made by a particular patch.
+
+### Does this settle the post-patch downgrade claims?
+
+**No. This is a trailer-versus-retail comparison, not a controlled before-and-after test of the November 23 update.** It must not be recast as proof that every later report of blur, pop-in or lighting differences is false, or as proof that an update reduced quality. A patch-specific conclusion needs matched scenes, hardware, settings, capture conditions and identified builds. We have not performed that test.
+
+The article's discussion of possible **120 Hz VRR/LFC** improvements is a suggestion, not an available new PS5 mode or a Rockstar release promise. Its images and video cover game scenes; this summary omits their mission and story context. For what Rockstar actually lists in its update notes, see [[release/gta-6-day-one-patch|patch tracking]].
 
 ## Rockstar explains the 30 fps choice
 
