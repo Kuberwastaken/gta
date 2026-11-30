@@ -2,14 +2,14 @@
 title: "Does GTA 6 have online? No, it is single-player only at launch"
 seoTitle: "Does GTA 6 Have Online? Single-Player Only at Launch"
 shortTitle: "GTA Online status"
-description: "GTA 6 launches single-player only; no online mode, name or date is announced. GTA Online on GTA V stays supported; the ESRB listing has no Users Interact label."
+description: "GTA 6 remains listed as single-player. What Schreier says about faster content, why that is not a DLC or online date, and where optional GTA+ story perks fit."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-15
-verified: 2026-11-15
+updated: 2026-11-30
+verified: 2026-11-30
 weight: 15
 tags: ["release", "gta-online", "gta-plus", "rumours"]
-tldr: "**GTA 6 has no online multiplayer at launch.** Rockstar calls it \"a single player experience\" and has announced no GTA VI online mode, name or date. GTA Online on GTA V keeps running; its last big update, the Kortz Center Heist, shipped July 14, 2026."
+tldr: "**GTA 6 is listed as single-player**, with **1 player** on the PlayStation Store checked November 30. Schreier reports Rockstar expects faster work using its existing technology, teams and pipeline, but his comments do not announce story DLC, a map expansion or an online release date. GTA+ already has optional console story benefits, separate from multiplayer."
 facts:
   - k: "Online at launch"
     v: "No, single-player only"
@@ -17,7 +17,7 @@ facts:
     v: "No name, no date"
   - k: "GTA Online (GTA V)"
     v: "Continues, still supported"
-  - k: "Last GTA Online update"
+  - k: "Historical GTA Online update"
     v: "Kortz Center Heist, Jul 14, 2026"
   - k: "Microtransactions"
     v: "None in single-player (Rob Nelson)"
@@ -25,14 +25,29 @@ facts:
     v: "Not on the listing"
 faq:
   - q: "Does GTA 6 have online multiplayer?"
-    a: "No. Rockstar's June pre-order post calls GTA VI 'a single player experience', Xbox Wire says 'single-player', and the ESRB listing has no Users Interact label."
+    a: "The PlayStation Store checked November 30 describes GTA VI as a single-player experience with 1 player. Cloud streaming and optional GTA+ story benefits do not establish multiplayer."
   - q: "When is GTA 6 Online coming out?"
-    a: "No date or name exists. A reported comment from Twitch's CEO pointed to 'next year', and Rockstar declined to discuss the next GTA Online in August."
+    a: "The Rockstar VI and PlayStation Store pages checked November 30 provide no GTA VI online launch date. Schreier's podcast comments about faster content do not supply one; he says how online and single-player would coexist remains uncertain."
   - q: "Is GTA Online shutting down?"
     a: "No. Take-Two says it will keep supporting GTA Online on GTA V after GTA VI launches; the Kortz Center Heist update shipped July 14, 2026."
   - q: "Will my GTA Online character or money transfer to GTA 6?"
     a: "Rockstar has said nothing about carrying over characters, GTA$, property, vehicles or GTA+ to a GTA VI online mode."
 sources:
+  - title: "Grand Theft Auto VI: single-player and 1-player listing"
+    url: "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
+    publisher: "PlayStation Store / Rockstar Games"
+    date: "Checked Nov 30, 2026"
+    tier: "primary"
+  - title: "Reacting to GTA 6 Gameplay + Easter Eggs with Desus Nice and Jason Schreier"
+    url: "https://youtu.be/ImuDu4rda5Q"
+    publisher: "Pablo Torre Finds Out"
+    date: "Relevant transcript passage checked Nov 30, 2026"
+    tier: "primary"
+  - title: "Grand Theft Auto VI: optional console GTA+ story benefits"
+    url: "https://www.rockstargames.com/VI"
+    publisher: "Rockstar Games"
+    date: "Checked Nov 30, 2026"
+    tier: "primary"
   - title: "Pre-Order Grand Theft Auto VI on June 25"
     url: "https://www.rockstargames.com/newswire/article/5171972o3ak5oa/pre-order-grand-theft-auto-vi-on-june-25"
     publisher: "Rockstar Games Newswire"
@@ -71,22 +86,38 @@ sources:
 related: ["leaks/gta-6-online-at-launch-rumour", "guides/gta-6-gta-plus-explained", "release/gta-6-age-rating"]
 ---
 
-GTA 6 has no online multiplayer at launch. Rockstar's June pre-order post and the store listings describe it as "a single player experience", Xbox Wire calls it "single-player", and no GTA VI online mode, name or date has been announced. <span class="tag-confirmed">confirmed</span>
+The [PlayStation Store listing](https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-GTAVISTANDARD001), checked **November 30**, describes GTA VI as a **single-player experience**, with **1 player** and offline play enabled. The [Rockstar VI page](https://www.rockstargames.com/VI) and that listing supplied no GTA VI online release announcement in this check. <span class="tag-confirmed">confirmed</span> (store description and bounded source check)
 
-The ESRB listing backs that up. It carries an "In-Game Purchases" notice but no "Users Interact" label, which is consistent with no online mode. Tech Times read the missing label as confirmation on Oct 2. <span class="tag-confirmed">confirmed</span> More on the [[release/gta-6-age-rating|age rating]] page.
+**November 30 correction:** this guide previously attributed single-player wording to Xbox Wire's November 10 cloud-gaming article. The current article does not contain that wording, so we now cite the explicit PlayStation Store description instead. We also replaced the stale GTA+ summary below with Rockstar's optional story-benefit wording. Neither cloud streaming nor a membership is itself an online multiplayer mode. See the [[about/corrections|corrections log]].
+
+An ESRB descriptor is not a release roadmap. Our older source reported no Users Interact label, but the positive store description above is the basis for this guide's single-player answer. The rating alone cannot establish whether a later mode will exist. See [[release/gta-6-age-rating|age rating]].
 
 ## What is known about a GTA VI online mode?
 
 | Claim | Status | Grade |
 | --- | --- | --- |
 | Online mode at launch | None | <span class="tag-confirmed">confirmed</span> |
-| Online mode announced for later | No name, no date | <span class="tag-confirmed">confirmed</span> (absence) |
+| GTA VI online date on the checked VI/store pages | None supplied in the November 30 check | <span class="tag-confirmed">confirmed</span> (bounded source check) |
 | Real-money purchases in single-player | None, per Rob Nelson | <span class="tag-reported">reported</span> |
 | Online "next year" | Reported comment from Twitch's CEO | <span class="tag-rumour">rumour</span> |
 | "32-player" lobbies | From Rockstar tribunal documents; unverified | <span class="tag-rumour">rumour</span> |
 | Online sold separately | TweakTown's June read of the "single player" wording | <span class="tag-speculation">speculation</span> |
 
 Rob Nelson, co-head of Rockstar North, told Kinda Funny in late August that single-player has no real-money purchases and that generative AI was not used in development. Rockstar declined to discuss the next GTA Online in the same interview. <span class="tag-reported">reported</span> The full rumour trail is on [[leaks/gta-6-online-at-launch-rumour|the online-at-launch rumour page]].
+
+## Does sideways expansion confirm story DLC or a bigger map?
+
+**No. The claim is about faster development, not a dated content announcement.** In the [Pablo Torre Finds Out episode with Jason Schreier](https://youtu.be/ImuDu4rda5Q), the Bloomberg reporter recounts asking Rockstar whether its next game would require another eight years. He says the studio pointed to the technology, teams and pipeline built for GTA VI as a basis for faster work, using **sideways expansion** to describe the approach. <span class="tag-reported">reported</span> (reporter's account of his conversations)
+
+Schreier says Rockstar compared the situation to building GTA III's foundation and then making the original Vice City more quickly. That historical analogy is **not a promise that another game or an expansion will arrive within a year**. His expectation that Rockstar might add more to GTA VI is distinct from the studio's general production account.
+
+| What the discussion supports | What it does not announce |
+| --- | --- |
+| Schreier reports that Rockstar expects its existing technology, teams and pipeline to speed up later work | A specific GTA VI story expansion, new playable region or GTA VII release window |
+| Schreier considers additions to the existing game possible | Confirmed missions, characters, locations, prices or entitlement with an existing edition |
+| He says how online would live alongside single-player is still uncertain, and additions to both are possible | A shared launch date for online and story DLC, a season schedule or a confirmed separate online purchase |
+
+The relevant transcript passage was checked **November 30**. Schreier explicitly says he does not know exactly how the two sides would work together. We are not treating expectations from that conversation as an announced DLC programme or using the episode's other gameplay discussion as a verified guide. For a separate developer account about leaving future map options open, see [[world/gta-6-interiors#can-you-gamble-in-the-casinos-and-does-spare-map-space-mean-dlc|interiors and future map space]].
 
 ## Is GTA Online shutting down?
 
@@ -100,9 +131,9 @@ Rockstar has said nothing about moving GTA Online characters, GTA$, property or 
 
 ## Where does GTA+ fit?
 
-GTA+ is Rockstar's GTA Online membership on PS5, Xbox Series X|S and PC. It pays a monthly GTA$ deposit (reportedly GTA$500,000), adds 15% GTA$ to Shark Card purchases and includes a back catalogue of Rockstar games; console members recently got GTA Online access bundled in. Digital GTA VI pre-orders include a free month. <span class="tag-reported">reported</span>
+Rockstar's [current GTA VI page](https://www.rockstargames.com/VI), checked **November 30**, advertises **optional benefits for Jason and Lucia for members on console**. <span class="tag-confirmed">confirmed</span> That is a story-mode benefit, not evidence of GTA VI multiplayer or a requirement to subscribe to play the base story.
 
-The sources conflict on PC: GameSpot says the GTA Online-via-GTA+ perk is console-only, while Rockstar's page lists PC benefits. <span class="tag-reported">reported</span> Whether GTA+ extends to a GTA VI online mode is not announced. Terms and renewal costs are in the [[guides/gta-6-gta-plus-explained|GTA+ explainer]].
+The [[guides/gta-6-gta-plus-explained|GTA+ explainer]] separates these benefits from GTA Online perks, the games catalogue, trial-redemption deadlines and renewal costs. Its detailed perk reporting and cancellation caveats should not be replaced by assuming every reward is permanent. Nothing about this membership establishes a future GTA VI online entitlement, transfer plan or launch date.
 
 ## Can I play GTA 6 with friends at all?
 
