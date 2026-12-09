@@ -5,14 +5,16 @@ shortTitle: "Age rating"
 description: "GTA 6 is rated ESRB M (Mature 17+), PEGI 18, CERO Z, R18+ in Australia, 19+ in Korea and 21+ in Saudi Arabia and the UAE. Descriptors and the deleted PEGI text."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-10
+verified: 2026-12-10
 weight: 13
 tags: ["release", "rating"]
 tldr: "GTA 6 is rated **ESRB M (Mature 17+)** in North America and **PEGI 18** in Europe, 18+ in Germany, Japan, Australia and Brazil, 19+ in South Korea and 21+ in Saudi Arabia and the UAE. The ESRB listing has an In-Game Purchases notice but no \"Users Interact\" label, which fits a game with no online mode at launch."
 facts:
   - k: "ESRB (US/Canada)"
     v: "M (Mature 17+), live Oct 1, 2026"
+  - k: "Iraq"
+    v: "Banned Dec 9, 2026; 30M dinar fines"
   - k: "PEGI (Europe)"
     v: "18"
   - k: "USK (Germany)"
@@ -24,6 +26,8 @@ facts:
   - k: "South Korea"
     v: "19+ (adults only)"
 faq:
+  - q: "Has any country banned GTA 6?"
+    a: "Iraq has. Its Communications and Media Commission announced a ban on December 9, 2026, with fines of 30 million dinars (about $20,000) per violation for selling or distributing the game. Egypt's parliament has a committee recommendation and Jordan's regulator says it is working towards a block, but neither has announced a completed ban. In Qatar, Kuwait, Bahrain, Oman and Lebanon the game is absent from PlayStation storefronts without a formal ban being announced."
   - q: "Is GTA 6 different in Australia and New Zealand?"
     a: "IGN and The Sydney Morning Herald report that the Australian version lacks an optional cocaine-inventory stamina-buff mechanic. Reports also cover New Zealand, with IGN qualifying that part as reported. This is not a complete regional-content audit or a new ratings-board order."
   - q: "What is GTA 6 rated?"
@@ -35,6 +39,14 @@ faq:
   - q: "Does GTA 6 have microtransactions? Why does the rating say In-Game Purchases?"
     a: "Rob Nelson of Rockstar North told Kinda Funny in late August 2026 that single-player has no real-money purchases. The notice most likely covers the $20 Ultimate upgrade and GTA+."
 sources:
+  - title: "Iraq bans Grand Theft Auto VI over violent content"
+    url: "https://f.aa.com.tr/en/middle-east/iraq-bans-grand-theft-auto-vi-over-violent-content/4153531"
+    publisher: "Anadolu Agency / Halis Sunnetci, citing the Iraqi News Agency"
+    date: "Dec 9, 2026; checked Dec 10"
+  - title: "Iraq bans GTA 6 and threatens 30 million dinar fines for sellers"
+    url: "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/"
+    publisher: "The National / Amr Mostafa"
+    date: "Dec 9, 2026; checked Dec 10"
   - title: "GTA VI Australian classification record"
     url: "https://www.classification.gov.au/titles/grand-theft-auto-vi-12"
     publisher: "Australian Classification"
@@ -137,6 +149,21 @@ This is narrower than saying all drug content was removed. IGN says other drug-u
 | Classification Board response to the Herald | The board says it does not cut or modify content or direct others to do so; variations are a developer matter. That is not a board order to remove this feature. |
 
 The Herald says Rockstar was contacted for comment, but supplies no Rockstar response. The reports connect the difference to Australia's restrictions on drug use linked to rewards; that does not establish that New Zealand imposed the same requirement or that the change was made after classification. A mature rating alone was never proof either of cuts or of identical worldwide content. Keep the official rating and these reported build differences separate.
+
+## Which countries have banned or restricted GTA 6?
+
+**December 10 source check:** Iraq's Communications and Media Commission announced a ban on **December 9, 2026**, with fines of **30 million dinars (about $20,000) per violation** for anyone selling or distributing the game, according to the Iraqi News Agency statement reported by [Anadolu Agency](https://f.aa.com.tr/en/middle-east/iraq-bans-grand-theft-auto-vi-over-violent-content/4153531) and [The National](https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/). <span class="tag-reported">reported</span> (regulator statement read through agency reporting)
+
+| Country | Status | What that means |
+| --- | --- | --- |
+| Iraq | Banned December 9, 2026 | Regulator says it will contact the publisher, platforms and digital stores to stop sales; fines of 30M dinars per violation |
+| Egypt | Parliamentary committee recommendation to block, with regulators reviewing content | A recommendation and review, not an announced ban |
+| Jordan | Regulator says it is working towards a formal block and monitoring tools | Stated intention, not a completed ban |
+| Qatar, Kuwait, Bahrain, Oman, Lebanon | Absent from PlayStation storefronts and regional promotions | No formal ban announced; storefront absence is not proof of a legal block |
+| UAE | Rated 21+, with parental advisories | Regulation rather than prohibition |
+| Saudi Arabia | No blanket ban announced | The 21+ rating stands |
+
+The regulator cited crime, assault, violence and material it says violates public decency, and said blocking was "not its first option but the best measure available after studying alternatives". We read the agency reports, not the commission's own published statement, and we have not checked Iraqi storefronts ourselves. A ban in one country does not change the game's ratings elsewhere or the [[release/gta-6-release-time-by-country|release timing]] in markets where it is sold.
 
 ## Is GTA 6 OK for kids?
 

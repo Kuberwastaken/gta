@@ -5,12 +5,14 @@ shortTitle: "GTA Online status"
 description: "GTA 6 remains listed as single-player. What Schreier says about faster content, why that is not a DLC or online date, and where optional GTA+ story perks fit."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-30
-verified: 2026-11-30
+updated: 2026-12-10
+verified: 2026-12-10
 weight: 15
 tags: ["release", "gta-online", "gta-plus", "rumours"]
-tldr: "**GTA 6 is listed as single-player**, with **1 player** on the PlayStation Store checked November 30. Schreier reports Rockstar expects faster work using its existing technology, teams and pipeline, but his comments do not announce story DLC, a map expansion or an online release date. GTA+ already has optional console story benefits, separate from multiplayer."
+tldr: "**GTA 6 is listed as single-player**, with **1 player** on the PlayStation Store checked November 30. Schreier reports Rockstar expects faster work using its existing technology, teams and pipeline, but his comments do not announce story DLC, a map expansion or an online release date. GTA+ already has optional console story benefits, separate from multiplayer. Kotaku reported on December 9, citing multiple unnamed sources, that an online mode is still in development and likely will not arrive until **summer 2027 or later**; Rockstar has announced nothing."
 facts:
+  - k: "Online timing report"
+    v: "Summer 2027 or later (Kotaku, Dec 9)"
   - k: "Online at launch"
     v: "No, single-player only"
   - k: "GTA VI online announced"
@@ -26,6 +28,8 @@ facts:
 faq:
   - q: "Does GTA 6 have online multiplayer?"
     a: "The PlayStation Store checked November 30 describes GTA VI as a single-player experience with 1 player. Cloud streaming and optional GTA+ story benefits do not establish multiplayer."
+  - q: "Is GTA 6 Online coming out in 2027?"
+    a: "Rockstar has not announced an online mode, a name or a date. Kotaku reported on December 9, 2026, citing multiple unnamed sources, that the multiplayer mode is still in development and that summer 2027, about six months after launch, is the likely window, with some sources saying later and none saying sooner. The same report says online rumours about a late-December launch are not accurate."
   - q: "When is GTA 6 Online coming out?"
     a: "The Rockstar VI and PlayStation Store pages checked November 30 provide no GTA VI online launch date. Schreier's podcast comments about faster content do not supply one; he says how online and single-player would coexist remains uncertain."
   - q: "Is GTA Online shutting down?"
@@ -33,6 +37,10 @@ faq:
   - q: "Will my GTA Online character or money transfer to GTA 6?"
     a: "Rockstar has said nothing about carrying over characters, GTA$, property, vehicles or GTA+ to a GTA VI online mode."
 sources:
+  - title: "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027"
+    url: "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
+    publisher: "Kotaku / Zack Zwiezen"
+    date: "Dec 9, 2026; checked Dec 10"
   - title: "Grand Theft Auto VI: single-player and 1-player listing"
     url: "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
     publisher: "PlayStation Store / Rockstar Games"
@@ -104,6 +112,21 @@ An ESRB descriptor is not a release roadmap. Our older source reported no Users 
 | Online sold separately | TweakTown's June read of the "single player" wording | <span class="tag-speculation">speculation</span> |
 
 Rob Nelson, co-head of Rockstar North, told Kinda Funny in late August that single-player has no real-money purchases and that generative AI was not used in development. Rockstar declined to discuss the next GTA Online in the same interview. <span class="tag-reported">reported</span> The full rumour trail is on [[leaks/gta-6-online-at-launch-rumour|the online-at-launch rumour page]].
+
+## What is the reported timing for an online mode?
+
+**December 10 source check:** [Kotaku's Zack Zwiezen reported on December 9](https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683), citing multiple unnamed sources, that GTA 6's multiplayer mode is still in development and that **summer 2027 or later** is the likely window. <span class="tag-reported">reported</span> (unnamed sources, single outlet)
+
+| Claim in the report | What it does and does not establish |
+| --- | --- |
+| Plan was roughly six months after launch, possibly a beta like Red Dead Online | An internal intention, not a schedule Rockstar has published |
+| Some sources said later than summer 2027; some gave no timeframe | The window is soft, and the report itself does not settle a date |
+| Rumours of a late-December online launch are not accurate | A denial of one rumour, not a confirmation of another date |
+| Court documents describe a multiplayer mode supporting at least 32 players | A documented technical detail, not a launch plan |
+
+Rockstar has announced no online mode, no name and no date, and did not respond to Kotaku before publication. The report's own framing is that nobody is confident it arrives sooner than summer. Players have also noticed in-game banners on apartment buildings mentioning "Summer"; the outlet floats that as a possible hint, which remains speculation rather than evidence. <span class="tag-speculation">speculation</span>
+
+Treat this as the best available reporting, not a release date. It does not confirm a beta, a name, pricing, a platform list, character transfers from GTA Online or how an online mode would sit alongside the single-player story.
 
 ## Does sideways expansion confirm story DLC or a bigger map?
 
