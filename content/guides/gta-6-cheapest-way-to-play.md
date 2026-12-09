@@ -5,13 +5,15 @@ shortTitle: "Cheapest way to play"
 description: "Current US console prices plus GTA 6, used Xbox One cloud costs, free-ad limits and India caveats. A dated cost comparison, not a promise of $10 GTA 6."
 status: "mixed"
 published: 2026-11-16
-updated: 2026-11-16
-verified: 2026-11-16
+updated: 2026-12-09
+verified: 2026-12-09
 weight: 12
 heroImage: "jason-and-lucia-01"
 tags: ["guides", "buying", "xbox", "cloud", "performance"]
 tldr: "**GTA VI itself is not $10.** US Standard costs **$79.99**. If you already own a supported Xbox, cloud access may avoid buying newer hardware, but game ownership, eligible cloud access and region/device support still matter. A new Series S starts at **$499.99**, or **$579.98 with the game before tax**. Sony's listed refurbished PS5 Digital at **$499** gives a similar **$578.99** baseline. Prices checked November 16, 2026; stock and tax vary."
 facts:
+  - k: "Console-free route"
+    v: "2021+ Samsung TV, from Dec 8, 2026"
   - k: "US Standard game"
     v: "$79.99, separate purchase"
   - k: "10 cloud hours"
@@ -26,10 +28,20 @@ faq:
   - q: "Is Xbox One the cheapest way to play GTA 6?"
     a: "It may be a low-entry-cost route if you already own one or find a sound used unit, but it streams the game rather than running it locally. Check your account's GTA VI cloud eligibility and costs before buying hardware for that purpose."
   - q: "Does free Xbox cloud gaming include GTA 6?"
-    a: "Xbox offers ad-supported streaming for eligible games, with session limits. Its general free-ad offer does not confirm that GTA VI qualifies on your account or waive the game's purchase price."
+    a: "Since December 8, 2026 it does, in one specific place: Xbox Wire and Samsung both list an ad-supported Xbox Cloud Gaming route for GTA VI on Samsung smart TVs, at no additional cost. You still have to own the game, so the free tier removes the subscription cost, not the $79.99 purchase. Session limits and eligibility are not spelled out in the announcement."
   - q: "Is cloud GTA 6 as responsive as a PS5 Pro?"
     a: "A shared frame-rate target would not prove equal responsiveness. The stream also depends on connection, encoding, network and display delay. We have no measured GTA VI cloud latency result to publish before launch."
 sources:
+  - title: "Play Grand Theft Auto VI on Your Samsung Smart TV - No Console Required"
+    url: "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+    publisher: "Xbox Wire"
+    date: "Dec 8, 2026; checked Dec 9"
+    tier: "primary"
+  - title: "Grand Theft Auto VI Now Playable on Samsung Smart TVs - No Console Required"
+    url: "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required"
+    publisher: "Samsung Newsroom (US)"
+    date: "Dec 8, 2026; checked Dec 9"
+    tier: "primary"
   - title: "Buy Grand Theft Auto VI"
     url: "https://www.xbox.com/en-us/games/store/grand-theft-auto-vi/9p3h4968grsm"
     publisher: "Xbox Store"
@@ -97,6 +109,12 @@ A PS5 or Xbox Series X|S owner needs the game, not another console. Both US stor
 
 An Xbox One owner has a different route. [Microsoft confirms](https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/) GTA VI cloud play on Xbox One and Series X|S from 1 AM ET November 19, using Series S graphics settings, with the game purchased separately. <span class="tag-confirmed">confirmed</span> Xbox One does not run a native version. General Xbox cloud support on a phone or PC does not make GTA VI available there; the game-specific announcement names consoles, and [The Verge reports the launch restriction](https://www.theverge.com/news/1030714/gta-vi-xbox-cloud-gaming-support).
 
+## If you own a recent Samsung TV, you may need no console at all
+
+Since **December 8, 2026**, [Xbox Wire](https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/) and [Samsung](https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required) say GTA VI streams through the Xbox app in Samsung Gaming Hub on select Samsung TVs from 2021 onward. <span class="tag-confirmed">confirmed</span> For this route the hardware cost can be **zero**: $79.99 for the game plus a Bluetooth controller you may already own, in the 28 listed regions (India, the UK, Canada, Australia, New Zealand, the US and most of the EU are named; Japan is not).
+
+That does not make it the cheapest route for everyone. It needs a supported TV, an Xbox account and a Samsung account, and about 20 Mbps. Availability, supported models and features vary by market. The three streaming methods Xbox lists for the TV route are Game Pass monthly cloud playtime, purchased playtime without a subscription, and ad-supported streaming at no extra cost; each still assumes you own the game. The [[release/gta-6-xbox-series-s-and-cloud-gaming#can-i-play-gta-6-on-a-samsung-smart-tv-without-a-console|cloud gaming guide]] has the full list.
+
 ## Buying hardware in the US: current baselines
 
 On a narrow screen, scroll the table sideways for totals and qualifications.
@@ -118,7 +136,7 @@ The [Microsoft Series S page](https://www.microsoft.com/en-us/d/xbox-series-s/8w
 
 The [US Xbox 10-hour listing](https://www.xbox.com/en-US/games/store/cloud-playtime-10-hours/9pl4njhpdn7l) is **$3.99** and describes streaming **select games you own**. <span class="tag-confirmed">confirmed</span> It does not include GTA VI. On paper, $79.99 plus $3.99 is **$83.98** for the game and ten paid cloud hours, or **$183.97** with the used Xbox One snapshot above. Those are **conditional calculations**, not a confirmed GTA VI bundle.
 
-Why conditional? Microsoft's GTA VI announcement mentions purchasable playtime without Game Pass, but it does not explicitly enumerate which playtime methods GTA VI accepts on each account. The general cloud page says game availability varies by region, device, plan and playtime method. Verify the game's cloud option and entitlement on your account **before** buying hours or old hardware specifically for it.
+Why conditional? Microsoft's November GTA VI announcement mentioned purchasable playtime without Game Pass without saying which methods the game accepts. Its [December 8 announcement](https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/) is more specific for the Samsung TV route: it lists Game Pass monthly playtime, purchased playtime without a subscription, and ad-supported streaming, each still requiring ownership of the game. The general cloud page still says availability varies by region, device, plan and playtime method, so verify the game's cloud option on your account **before** buying hours or old hardware specifically for it.
 
 The [current cloud page](https://www.xbox.com/en-US/cloud-gaming) also offers free, ad-supported play for eligible games with session limits. It does not give a universal "first X hours of GTA VI free" promise. It lists monthly cloud hours with Game Pass, currently 15 for Ultimate, 10 for Premium and 5 for Essential. Included hours reset; purchased hours remain until used. A low monthly headline is therefore not an unlimited-play comparison.
 
