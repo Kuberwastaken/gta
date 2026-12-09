@@ -5,11 +5,11 @@ shortTitle: "PC release date"
 description: "No official GTA 6 PC release is announced. Separate the Q1 2027 report from a reported Xbox-build leak and black-screen PC boot attempt, not a verified playable port."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-09
+verified: 2026-12-09
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
-tldr: "**GTA 6 is not on PC on Nov 19**, and Rockstar has announced no PC version, store page or specs. GamesBeat reported on Oct 13, 2026, citing four unnamed sources, that **PC is planned for Q1 2027**. Xbox Cloud Gaming does not stream it to PC, and unofficial downloads are not an official PC release."
+tldr: "**GTA 6 is not on PC on Nov 19**, and Rockstar has announced no PC version, store page or specs. GamesBeat reported on Oct 13, 2026, citing four unnamed sources, that **PC is planned for Q1 2027**. On December 9, 2026, players spotted more than 30 blank test-app entries on Rockstar North's Steam backend; outlets call an imminent PC reveal conjecture. Xbox Cloud Gaming does not stream it to PC, and unofficial downloads are not an official PC release."
 facts:
   - k: "PC at launch"
     v: "No"
@@ -26,6 +26,8 @@ facts:
 faq:
   - q: "Was the unofficial GTA 6 Leonida PC project taken down?"
     a: "GitHub's published November 24 DMCA record says it processed a takedown against a network of 3,007 repositories. The notice claims to represent Take-Two. Publication is not a court ruling, an authentication of every allegation or proof that the project was playable."
+  - q: "Is a GTA 6 PC announcement imminent?"
+    a: "Nobody outside Rockstar knows. On December 9, 2026, players found more than 30 unnamed ValveTestApp entries on Rockstar North's Steam backend, and outlets speculated about a PC reveal at The Game Awards. Insider Gaming itself calls that conjecture: the entries are blank internal placeholders. Rockstar has announced no PC version, date or store page."
   - q: "Is GTA 6 coming to PC?"
     a: "Not at launch, and not officially. GamesBeat's Oct 13, 2026 report, based on four unnamed sources, says Q1 2027, meaning January to March. Rockstar did not respond."
   - q: "Can I play GTA 6 on PC through Xbox Cloud Gaming?"
@@ -35,6 +37,10 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates"
+    url: "https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/"
+    publisher: "Insider Gaming / Grant Taylor-Hill"
+    date: "Dec 9, 2026; checked Dec 9"
   - title: "November 24 DMCA notice and GitHub network-processing annotation"
     url: "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
     publisher: "GitHub DMCA archive; notice claims Take-Two authorship"
@@ -143,6 +149,12 @@ The notice identifies the **Leonida** project and claims to come from Take-Two's
 GitHub's [archive explanation](https://github.com/github/dmca/) explicitly says that publishing a notice does not establish that the identified content was unlawful or that the named user did anything wrong; GitHub does not endorse the notice's assertions. Keep the platform's reported processing action separate from the notice's identity claim and allegations.
 
 This record does not authenticate the separate private CGBJ footage claim above, announce a Rockstar PC version, or justify predicting that a port is imminent. Rockstar's [out-now page](https://www.rockstargames.com/VI/out-now), rechecked November 25, still names PS5 and Xbox Series X|S. Our links here are to GitHub's legal archive and the official platform page, not the targeted code or alternative downloads.
+
+## What do the December 9 Steam backend listings mean?
+
+**December 9 source check:** [Insider Gaming's Grant Taylor-Hill](https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/) reports that players noticed **more than 30 blank ValveTestApp entries** appear under Rockstar North on Steam's backend that day, two of them apparently linked to Grand Theft Auto IV, and that some have read it as a sign of an imminent GTA VI PC reveal, possibly at The Game Awards. <span class="tag-rumour">rumour</span> The outlet calls the PC reading "mostly conjecture" and notes the entries are unnamed internal placeholders that do not have to be publicly identifiable.
+
+That does not establish a PC version, a date, a store page or a Game Awards appearance. Rockstar has not commented, and the two GTA IV-linked entries point away from a GTA VI announcement rather than toward one. This page's position is unchanged: no announced PC version, and Q1 2027 remains GamesBeat's reported target, not a Rockstar statement. What would change it is a Rockstar or Take-Two announcement, a live store page or system requirements.
 
 ## What will the PC system requirements be?
 

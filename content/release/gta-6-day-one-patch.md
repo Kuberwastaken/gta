@@ -39,6 +39,14 @@ faq:
   - q: "What does GTA 6 update 1.002 change?"
     a: "The November 23 notes list seven fixes including autosave, progression phone calls and crashes. Earlier November 13/16 builds are separate and do not gain a fix list retroactively. No new frame-rate mode is announced in the notes."
 sources:
+  - title: "GTA 6 Stash Bag Money Exploit Is Patched After 19 Days"
+    url: "https://theloadout.com/gta-6-stash-bag-money-exploit-patched"
+    publisher: "The Loadout / Liam Hartley"
+    date: "Dec 9, 2026; checked Dec 9"
+  - title: "Rockstar Quietly Patched Multiple Popular GTA 6 Glitches"
+    url: "https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/"
+    publisher: "Power Up Gaming / Khizar Mundia"
+    date: "Dec 9, 2026; checked Dec 9"
   - title: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)"
     url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/"
     publisher: "Rockstar Games Support"
@@ -150,6 +158,10 @@ The notes carry **no version number or download size**. [VICE](https://www.vice.
 Rockstar names the three missions in its notes; we leave the names out here. [Digital Foundry](https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more) links the heat-haze item to player reports of distant scenery shimmering since launch, notes those reports look rare and says it could not reproduce the issue in its own testing. <span class="tag-reported">reported</span>
 
 **Player reaction:** [ComicBook reported on December 8](https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/) that the December 8 list does not mention weather, and that many players, including the top-voted Reddit thread about the update, still report constant clear skies despite the weather fixes in the November 23 and November 30 official lists. <span class="tag-reported">reported</span> That is player reporting, not proof the earlier fixes failed for everyone, and we have not tested any build ourselves.
+
+**Player reports on glitches:** [The Loadout](https://theloadout.com/gta-6-stash-bag-money-exploit-patched) and [Power Up Gaming](https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/) both report that a stash bag money exploit, where dropping a loaded bag and picking it up again multiplied its contents, stopped working after the December 8 update, and that Rockstar's notes do not mention it. Power Up Gaming adds that a second first-person camera route, reached through a garage and the in-game phone, is closed too, while some players say the stash trick still works for them, possibly because they had not installed the update. <span class="tag-reported">reported</span> (player testing, not in the official notes)
+
+That is players testing their own saves, not our test. The notes never confirm which exploits changed, an unlisted fix is not proof that every glitch is closed, and Rockstar's listed phone item is a clipping bug rather than a statement about money exploits.
 
 **Source note:** these notes live on a separate title-update article, not the launch-updates page, which still read *Last Updated: November 23* at our December 9 check. The title-update article's own label also still says November 30 even though it carries the December 8 list; we go by the dated sections inside it.
 
