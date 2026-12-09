@@ -1,33 +1,35 @@
 ---
-title: "GTA 6 update 01.002.002: November 23 fixes, sizes and rollout"
-seoTitle: "GTA 6 Update 01.002.002: Size, Rollout and Patch Notes"
+title: "GTA 6 update 1.003.001: December 8 fixes, sizes and patch history"
+seoTitle: "GTA 6 Update 1.003.001: December 8 Patch Notes and Fixes"
 shortTitle: "Day-one patch"
-description: "Rockstar lists seven November 23 GTA 6 fixes, including autosave, progression calls, crashes and stuck weather. Reported versions, sizes and older patches kept separate."
+description: "Rockstar's official notes for the December 8 and November 30 GTA 6 updates: mission blockers, autosave, heat haze and weather; reported sizes kept separate."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-30
-verified: 2026-11-30
+updated: 2026-12-09
+verified: 2026-12-09
 weight: 14
 tags: ["release", "preload", "ps5", "xbox"]
-tldr: "**Rockstar has now published seven November 23 fixes**: crashes, stuck weather, autosave, progression/unlock phone calls, losing the wanted level, the gym deadlift bar and partner bag handovers. Reports identify **01.002.002 on PS5 / 1.0.2.2 on Xbox**, at **603.8 MB / about 1.6 GB**. Official fixes and reported download details are kept separate; older pre-launch builds remain below."
+tldr: "**Rockstar has published official notes for the December 8 update (1.003.001) and the November 30 update (930.087.001)**: mission blockers, autosave, the heat-haze effect, player models, Wanted levels and LOD pops in December, then a long November list across progression, weather, stability and behaviour. Versions and sizes (**~600 MB PS5 / 1.77 GB Xbox** in December; **1.178 GB / 2.34 GB** in November) remain outlet-reported. Older builds stay below."
 facts:
   - k: "Version"
-    v: "01.002.002 PS5 / 1.0.2.2 Xbox (reported)"
+    v: "1.003.001 PS5 / 1.0.3.1 Xbox (reported)"
   - k: "Rollout began"
-    v: "Nov 23, 2026 (post-launch; reported)"
+    v: "Dec 8, 2026 (reported)"
   - k: "PS5 size"
-    v: "603.8 MB (Nov 23; reported)"
+    v: "~600 MB (Dec 8; reported)"
   - k: "Xbox size"
-    v: "~1.6 GB (Nov 23; reported)"
+    v: "1.77 GB (Dec 8; reported)"
   - k: "Patch notes"
-    v: "7 official fixes published, Nov 23"
+    v: "Official Dec 8 and Nov 30 notes published"
   - k: "Mandatory"
     v: "Do not infer launch requirements from size"
 faq:
   - q: "Is there a GTA 6 update after November 23?"
-    a: "Push Square and OpenCritic both report version 1.003.000 on November 30, in staged waves. Push Square gives 1.178GB on PS5 and 2.34GB on Xbox Series X|S. Both reproduce long fix lists covering progression, weather, crashes, audio, GPS, animation and NPC issues, plus Xbox frame rate after resume. At our last check Rockstar's own launch-updates support page still showed only November 23, so we treat the list as reported, not read at the source."
-  - q: "What is the latest reported GTA 6 update?"
-    a: "November 23 reports identify 01.002.002 on PS5 and 1.0.2.2 on Xbox, at 603.8 MB and about 1.6 GB respectively. Rockstar has now published seven fixes in its November 23 launch-update notes. We have not tested the build."
+    a: "Yes, two: 1.003.000 on November 30 and 1.003.001 on December 8 (1.0.3.1 on Xbox), both identified by console-update reporting. Rockstar has since published official notes for both on a dedicated title-update article, which we have read. The version numbers and download sizes still come from outlet reports, and the older launch-updates support page still shows only November 23."
+  - q: "What is the latest GTA 6 update?"
+    a: "1.003.001 on PS5 and 1.0.3.1 on Xbox, released December 8, 2026. Rockstar's notes list fixes for three story missions that could block progression, autosave reliability, the heat-haze effect, merged or invisible player models, Wanted levels, store tiles and LOD pops. Outlets report about 600 MB on PS5 and 1.77 GB on Xbox. We have not tested the build."
+  - q: "Did the December 8 update fix GTA 6's weather?"
+    a: "Not clearly. The November 23 and November 30 official lists both include weather fixes, and the December 8 list does not mention weather. ComicBook reported on December 8 that many players still see constant clear skies, including the top-voted Reddit thread about the update. That is player reporting, not our own testing."
   - q: "Does GTA 6 have a day-one patch?"
     a: "Two pre-launch updates have been reported: 1.002.000 on Nov 13 and 01.002.001 on PS5 on Nov 16. VICE uses the day-one label; that does not establish a final launch build or official change list."
   - q: "How big is the GTA 6 day-one patch?"
@@ -37,6 +39,27 @@ faq:
   - q: "What does GTA 6 update 1.002 change?"
     a: "The November 23 notes list seven fixes including autosave, progression phone calls and crashes. Earlier November 13/16 builds are separate and do not gain a fix list retroactively. No new frame-rate mode is announced in the notes."
 sources:
+  - title: "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)"
+    url: "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/"
+    publisher: "Rockstar Games Support"
+    date: "Nov 30, 2026; carries the Dec 8 list; read Dec 9"
+    tier: "primary"
+  - title: "Third GTA 6 Patch Fixes Heat Haze Bug, Pop-in, Autosaves and More"
+    url: "https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more"
+    publisher: "Digital Foundry / William Judd"
+    date: "Dec 8, 2026"
+  - title: "GTA 6 Update 1.003.001 Is Live Today: December 8 Patch Notes"
+    url: "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/"
+    publisher: "VICE / Brent Koepp"
+    date: "Dec 8, 2026"
+  - title: "GTA 6 players react to the update leaving weather unchanged"
+    url: "https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/"
+    publisher: "ComicBook / Logan Moore"
+    date: "Dec 8, 2026"
+  - title: "GTA 6 Update 01.003.000 Rolling Out Now: Rockstar Releases Official Patch Notes"
+    url: "https://me.ign.com/en/grand-theft-auto-vi/250153/gta-6-update-01003000-rolling-out-now-rockstar-releases-official-patch-notes"
+    publisher: "IGN / Wesley Yin-Poole"
+    date: "Nov 30, 2026"
   - title: "GTA 6 PS5 Patch 1.003 Out Now"
     url: "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
     publisher: "Push Square / Liam Croft"
@@ -110,13 +133,31 @@ sources:
 related: ["release/gta-6-preload-and-file-size", "news/2026-11-13-gta-6-update-1-002", "guides/gta-6-day-one-checklist"]
 ---
 
-## November 30: update 1.003.000 (reported)
+## December 8: update 1.003.001
 
-**November 30 source check:** [Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here) and [OpenCritic](https://opencritic.com/news/40570/grand-theft-auto-vi-version-1-003-000-is-now-available-with-story-fixes-xbox-frame-rate-on-resume-and-more) both report **version 1.003.000** rolling out in stages, like the previous update. Push Square reports **1.178GB on PS5 and 2.34GB on Xbox Series X|S**, with about a third of PS5 players able to download first, another third about three hours later and the rest about six hours later. <span class="tag-reported">reported</span> (secondary outlets reproducing the notes)
+[Rockstar's title-update notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/), read at the source on December 9, now carry a **December 8 list** on top of the November 30 one. <span class="tag-confirmed">confirmed</span> (official patch notes, read at the source)
 
-**Source limit:** when we checked, [Rockstar's launch-updates support page](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) still said *Last Updated: November 23*. We have not read a Rockstar-hosted copy of the 1.003.000 notes. Treat the details below as the outlets' account until it appears there.
+The notes carry **no version number or download size**. [VICE](https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/) and [Digital Foundry](https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more) identify the build as **1.003.001 on PS5 and 1.0.3.1 on Xbox Series X|S**, at about **600 MB on PS5 and 1.77 GB on Xbox**. <span class="tag-reported">reported</span> Digital Foundry describes a waved PS5 rollout with Xbox arriving at once; VICE says the staging was unclear at publication, so treat the rollout plan as unsettled.
 
-| Reported area | What the notes are described as covering |
+| Area | What Rockstar says it fixed |
+| --- | --- |
+| Story missions | Three missions that could block progression: one appearing twice in the mission list and crashing on completion, one where objective photos or a whiteboard interaction could fail, one where explosive bags could go missing after dying |
+| Autosave | Autosaves not working as expected |
+| Graphics | The heat-haze effect, merged or invisible player models, LOD pops |
+| World and police | Getting stuck inside a mod shop, clipping through the map while on the in-game phone, Wanted levels applying incorrectly |
+| UI and text | Incorrect links on Store Page tiles, in-game text across supported languages |
+
+Rockstar names the three missions in its notes; we leave the names out here. [Digital Foundry](https://www.digitalfoundry.net/news/2026/12/third-gta-6-patch-fixes-heat-haze-bug-pop-in-autosaves-and-more) links the heat-haze item to player reports of distant scenery shimmering since launch, notes those reports look rare and says it could not reproduce the issue in its own testing. <span class="tag-reported">reported</span>
+
+**Player reaction:** [ComicBook reported on December 8](https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/) that the December 8 list does not mention weather, and that many players, including the top-voted Reddit thread about the update, still report constant clear skies despite the weather fixes in the November 23 and November 30 official lists. <span class="tag-reported">reported</span> That is player reporting, not proof the earlier fixes failed for everyone, and we have not tested any build ourselves.
+
+**Source note:** these notes live on a separate title-update article, not the launch-updates page, which still read *Last Updated: November 23* at our December 9 check. The title-update article's own label also still says November 30 even though it carries the December 8 list; we go by the dated sections inside it.
+
+## November 30: update 1.003.000
+
+**December 9 source upgrade:** [Rockstar's title-update notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/) include the full **November 30 (Title Update 930.087.001)** list, which [IGN also published that day](https://me.ign.com/en/grand-theft-auto-vi/250153/gta-6-update-01003000-rolling-out-now-rockstar-releases-official-patch-notes). We have now read the Rockstar-hosted copy, so the fix areas below are confirmed. The version number (**1.003.000**), the **1.178 GB PS5 / 2.34 GB Xbox Series X|S** downloads and the staged waves remain [Push Square](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here) and [OpenCritic](https://opencritic.com/news/40570/grand-theft-auto-vi-version-1-003-000-is-now-available-with-story-fixes-xbox-frame-rate-on-resume-and-more) reporting. <span class="tag-confirmed">confirmed</span> (official fix list) <span class="tag-reported">reported</span> (versions, sizes, waves)
+
+| Reported area | What the official notes cover |
 | --- | --- |
 | Progression | Many issues blocking progress, including stuck or unavailable story and optional content and blocked character switching |
 | World and weather | Stuck or very rapid weather changes, a time-of-day issue, collision and map-boundary problems |
@@ -124,7 +165,7 @@ related: ["release/gta-6-preload-and-file-size", "news/2026-11-13-gta-6-update-1
 | Xbox Series X\|S | Incorrect frame rate after resuming the game |
 | Player, partner and NPC behaviour | Warping, animation, weapon, camera, partner and ambient NPC problems, plus GPS and store-menu fixes |
 
-This summary leaves out the individual mission names that appear in the reproduced notes. A long list of fixes is not a guarantee that every report is resolved. It does not announce a new graphics mode or performance setting, and it does not tell us how the update affects the earlier [[release/gta-6-ps5-pro-performance|PS5 performance reports]]. The [[guides/gta-6-day-one-checklist#character-switching-greyed-out-and-story-progress-blocked|spoiler-light troubleshooting section]] covers the earlier character-switch lock; we have not tested whether 1.003.000 fixes it for your save. We have not installed or tested this update.
+This summary leaves out the individual mission names that appear in the official notes. A long list of fixes is not a guarantee that every report is resolved. It does not announce a new graphics mode or performance setting, and it does not tell us how the update affects the earlier [[release/gta-6-ps5-pro-performance|PS5 performance reports]]. The [[guides/gta-6-day-one-checklist#character-switching-greyed-out-and-story-progress-blocked|spoiler-light troubleshooting section]] covers the earlier character-switch lock; we have not tested whether 1.003.000 fixes it for your save. We have not installed or tested this update.
 
 ## November 23: post-launch update 01.002.002 / 1.0.2.2
 
