@@ -2,15 +2,17 @@
 title: "GTA 6 soundtrack album: all 57 Deluxe tracks and the original 34"
 seoTitle: "GTA 6 Album Deluxe: Full 57-Song Tracklist and Release Date"
 shortTitle: "The Album (soundtrack)"
-description: "Rockstar lists 57 GTA VI Deluxe Album tracks. Compare the full list with four reported iTunes-exclusive additions and the separate score and radio."
+description: "Rockstar lists 57 GTA VI Deluxe Album tracks. Compare the list with four reported iTunes exclusives, the Justice score and the March 2027 CircoLoco album."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-30
-verified: 2026-11-30
+updated: 2026-12-09
+verified: 2026-12-09
 weight: 3
 tags: ["music", "soundtrack"]
-tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11."
+tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced *Vice City Dreamin'* on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date or tracklist yet."
 facts:
+  - k: "CircoLoco album"
+    v: "Vice City Dreamin', March 2027 (announced)"
   - k: "Release date"
     v: "Deluxe: November 23, 2026"
   - k: "Tracks"
@@ -32,6 +34,8 @@ faq:
     a: "The Official Aotearoa Charts reports the soundtrack at No.1 on its Top 40 Albums Chart on November 28, 2026, its first video-game album chart-topper. Separately, Spotify lists Flower in a Hurricane at No.1 on Weekly Top Songs Global for November 20–26. These are different territories and chart types, not worldwide album sales totals."
   - q: "When does the GTA 6 soundtrack come out?"
     a: "The original 34-song Album was announced for November 19, while release listings and reporting date it November 20. The Deluxe Edition is dated November 23 on Apple Music. Justice's separate score album follows December 11."
+  - q: "Is there another GTA 6 album after the Justice score?"
+    a: "Yes, one announced. CircoLoco Records, the label Rockstar runs with the Ibiza club brand, announced Vice City Dreamin' on December 4, 2026: a compilation of the CircoLoco Records Radio music from the game, due in March 2027. No exact date, tracklist or physical edition has been announced. One track, Addicted by Larry Latenight, is out now and pre-saves are open."
   - q: "How many songs are on GTA 6: The Album?"
     a: "Rockstar lists 34 original tracks plus 23 Deluxe additions, for 57. Billboard reports four more iTunes-exclusive songs on November 24, for 61; the Rockstar page and US Apple Deluxe listing checked here still show 57. We have not verified the specific 61-track storefront offer."
   - q: "Is Dua Lipa on the GTA 6 soundtrack?"
@@ -41,6 +45,15 @@ faq:
   - q: "Is there a physical GTA 6 soundtrack?"
     a: "Yes. Rockstar lists CD and vinyl formats. This is a format summary, not a current stock, price or shipping check. Several outlets noted the irony that the album gets physical formats while the game's boxed edition has no disc."
 sources:
+  - title: "Vice City Dreamin' album announcement"
+    url: "https://nitter.gq/CircolocoRecs/status/2128866921428726064"
+    publisher: "CircoLoco Records (@CircolocoRecs), December 4, 2026 post, read through a public mirror"
+    date: "Dec 4, 2026; checked Dec 9"
+    tier: "primary"
+  - title: "CircoLoco Records and Rockstar announce Vice City Dreamin' album for 2027"
+    url: "https://www.edmtunes.com/2026/12/07/circoloco-records-vice-city-dreamin-album-2027/"
+    publisher: "EDMTunes / Bryson Page"
+    date: "Dec 7, 2026; checked Dec 9"
   - title: "'Grand Theft Auto VI: The Album' Becomes First Game Soundtrack to Hit No. 1 on Billboard 200"
     url: "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/"
     publisher: "Billboard / Keith Caulfield, citing Luminate"
@@ -298,6 +311,20 @@ The issuer's [Singles Chart report](https://www.officialcharts.com/chart-news/ja
 ## Is the GTA 6 soundtrack on vinyl and CD?
 
 Yes. Rockstar's page sells a standard vinyl, an exclusive vinyl and a CD. Wikipedia reports that a limited liquid-filled vinyl sold out almost immediately and resold for more than $440 <span class="tag-reported">reported</span>. IGN, GameSpot and the BBC all noted that the album gets physical formats while the game's [[release/gta-6-physical-copy-no-disc|boxed edition has no disc]], only a download code.
+
+## What other GTA 6 albums are on the way?
+
+**December 9 source check:** [CircoLoco Records' December 4 post](https://nitter.gq/CircolocoRecs/status/2128866921428726064), read through a public mirror rather than the live X page, announces ***Vice City Dreamin'***, a new album "coming in March" with tracks from **CircoLoco Records Radio** in GTA VI, including the official debut of "Addicted" by Larry Latenight. <span class="tag-confirmed">confirmed</span> (label announcement)
+
+| Detail | What the announcement and reporting establish |
+| --- | --- |
+| Release window | March 2027; no exact date given |
+| Contents | Rockstar's wording is the "complete collection of tracks heard on CircoLoco Records Radio"; [EDMTunes](https://www.edmtunes.com/2026/12/07/circoloco-records-vice-city-dreamin-album-2027/) describes it as spanning the label's past, present and future releases |
+| Named artists | Skream, Prospa, ANOTR, Jimi Jules, PAWSA and Jamback among the contributors |
+| Out now | "Addicted" by Larry Latenight, with pre-saves open |
+| Not announced | A tracklist, a physical edition or a price. The label's own store showed no listing for it at our check |
+
+CircoLoco Records is a partnership between the Ibiza club brand and Rockstar Games, and its radio station is one of the game's in-world stations. This is a real-world release built from in-game music, not a new game patch, a story expansion or a change to the 57 Deluxe tracks above. The separate [[music/gta-6-justice-score|Justice score album]] arrives December 11, 2026. The March window is a record-release date, not a game-content date.
 
 ## Is there a GTA 6 concert?
 
