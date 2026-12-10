@@ -2,14 +2,14 @@
 title: "GTA 6 sales: $3.79 billion day one and an estimated 58.5 million copies in November"
 seoTitle: "GTA 6 Sales: $3.79B Day One, 58.5M November Estimate"
 shortTitle: "Sales and pre-orders"
-description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea 53M after a week, plus company day-one figures and retail charts."
+description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea about 60M at 21 days, plus company day-one figures and retail charts."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-09
-verified: 2026-12-09
+updated: 2026-12-10
+verified: 2026-12-10
 weight: 16
 tags: ["release", "sales", "take-two"]
-tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
+tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
 facts:
   - k: "GameDiscoverCo November estimate"
     v: "58.5M copies, ~$5B gross (Dec 4 estimate)"
@@ -17,6 +17,10 @@ facts:
     v: "77% PlayStation / 23% Xbox (estimate)"
   - k: "Alinea week-one copies / revenue"
     v: "53M / $4.7B (Nov 27 estimate)"
+  - k: "Alinea 21-day estimate"
+    v: "About 60M copies (Dec 10 post)"
+  - k: "All-time placement"
+    v: "No. 10 best-selling, per GameSpot on that estimate"
   - k: "UK boxed/code-in-box revenue"
     v: "£32M, Nov 19–21 (NielsenIQ estimate)"
   - k: "Sensor Tower weekend copies"
@@ -54,6 +58,8 @@ faq:
     a: "Famitsu estimates 200,759 PS5 retail copies in its November 16–22, 2026 chart, where GTA VI ranks No.1. Gematsu identifies the release as code-in-a-box. This is a Japanese retail estimate, not all digital-store purchases, an all-platform Japanese total or a new worldwide company disclosure."
   - q: "Did GTA 6 sell 58.5 million copies in November?"
     a: "That is GameDiscoverCo's December 4 estimate: 58.5 million copies and around $5 billion gross for November, split 77% PlayStation and 23% Xbox. Simon Carless says the total came in at least 50% above the consultancy's own pre-launch expectation and that the next Take-Two financials will settle it. It is a third-party model, not a company disclosure, and it should not be added to Alinea's 53 million or Sensor Tower's 47.8 million."
+  - q: "Did GTA 6 sell 60 million copies?"
+    a: "Alinea Analytics posted on December 10, 2026 that GTA VI had sold through an estimated 60 million copies in 21 days, and GameSpot frames that as the No. 10 best-selling game ever, ahead of Animal Crossing: New Horizons at 50.63 million. It is a third-party estimate, not a Take-Two disclosure: the company has not published unit sales since its November 20 release. Do not add it to GameDiscoverCo's 58.5 million or Sensor Tower's 47.8 million."
   - q: "Did GTA 6 sell 53 million copies in a week?"
     a: "Alinea Analytics estimates 53 million copies and $4.7 billion after a week on the market in its November 27 report, with 75.7% of copies on PS5. These are analyst estimates, not a new Rockstar or Take-Two sales disclosure, and must not be added to earlier cumulative totals."
   - q: "How much did GTA 6 make at UK physical retail?"
@@ -90,6 +96,16 @@ sources:
     publisher: "GameDiscoverCo / Simon Carless"
     date: "Dec 4, 2026; checked Dec 9"
     tier: "primary"
+  - title: "GTA 6 Is Now Reportedly One Of The Top 10 Best-Selling Games Ever"
+    url: "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/"
+    publisher: "GameSpot / Eddie Makuch"
+    date: "Dec 10, 2026"
+    tier: "secondary"
+  - title: "Alinea Analytics now reports that GTA VI has sold 60 million copies"
+    url: "https://news.instant-gaming.com/en/articles/23477-alinea-analytics-now-reports-that-gta-vi-has-sold-60-million-copies"
+    publisher: "IG News / Instant Gaming"
+    date: "Dec 10, 2026"
+    tier: "secondary"
   - title: "Grand Theft Auto 6, a week in: week-one estimates"
     url: "https://alineaanalytics.substack.com/p/grand-theft-auto-6-a-week-in"
     publisher: "Alinea Insight / Rhys Elliott, Alinea Analytics"
@@ -217,6 +233,20 @@ The earlier 44.9 million weekend estimate remains below as a dated snapshot. **D
 Alinea also examines **11 selected recent premium releases on PlayStation**, none in PS Plus at the time according to its account. Their combined estimated revenue fell **24%, from $19.8M to $15.0M**, in the November 19–25 comparison week. Excluding *Phantom Blade Zero*, which it identifies as an outlier, the remaining ten fell **12%, from $13.4M to $11.8M**.
 
 That is **a selected sample, not all PlayStation spending or the global games market**. Elliott explicitly notes normal post-release sales decay, changing prices and Black Friday discounts. Some sampled games grew. The comparison does not isolate how much GTA VI caused, establish that every lost purchase moved to it, or prove a permanent decline. The post's explanations involving new-console buyers and co-marketing remain the analyst's interpretation, not a controlled causal test or a new hardware-unit disclosure.
+
+## What does Alinea estimate three weeks in?
+
+**December 10 update:** Alinea Analytics posted that GTA VI had **sold through an estimated 60 million copies** in 21 days, in a post timed to The Game Awards. <span class="tag-reported">reported</span> (estimator's own post, read through [GameSpot](https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/) and [IG News](https://news.instant-gaming.com/en/articles/23477-alinea-analytics-now-reports-that-gta-vi-has-sold-60-million-copies); Alinea's newsletter archive had no matching post at our check)
+
+| Measure | Alinea's December 10 figure | Scope and limit |
+| --- | --- | --- |
+| Copies sold | About 60 million | Cumulative estimate at 21 days, not a Take-Two disclosure |
+| Comparison | GTA V took 869 days to reach 60 million | The estimator's own figures on both games |
+| Console attach | About 43.5% of combined PS5 and Xbox Series owners | Alinea's installed-base arithmetic, not a Sony or Microsoft count |
+
+GameSpot reads the same estimate as making GTA VI the **No. 10 best-selling game ever**, ahead of *Animal Crossing: New Horizons* at 50.63 million copies. That placement depends on the estimate holding and on which all-time list is used, so this guide reports it as GameSpot's framing rather than a settled ranking. Take-Two has not published unit sales since its **November 20** release, which gave **32.5 million pre-release units** and **$3.79 billion** in day-one retail sales.
+
+**Do not add 60 million to GameDiscoverCo's 58.5 million or Sensor Tower's 47.8 million**, and do not present it as a verified 7 million copies sold after Alinea's own week-one figure. Alinea revised its own model; it did not publish a reconciled series, and we have not audited either run.
 
 ## What does GameDiscoverCo estimate for November?
 
