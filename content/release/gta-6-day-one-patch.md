@@ -5,8 +5,8 @@ shortTitle: "Day-one patch"
 description: "Rockstar's official notes for the December 8 and November 30 GTA 6 updates: mission blockers, autosave, heat haze and weather; reported sizes kept separate."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-09
-verified: 2026-12-09
+updated: 2026-12-11
+verified: 2026-12-11
 weight: 14
 tags: ["release", "preload", "ps5", "xbox"]
 tldr: "**Rockstar has published official notes for the December 8 update (1.003.001) and the November 30 update (930.087.001)**: mission blockers, autosave, the heat-haze effect, player models, Wanted levels and LOD pops in December, then a long November list across progression, weather, stability and behaviour. Versions and sizes (**~600 MB PS5 / 1.77 GB Xbox** in December; **1.178 GB / 2.34 GB** in November) remain outlet-reported. Older builds stay below."
@@ -163,7 +163,7 @@ Rockstar names the three missions in its notes; we leave the names out here. [Di
 
 That is players testing their own saves, not our test. The notes never confirm which exploits changed, an unlisted fix is not proof that every glitch is closed, and Rockstar's listed phone item is a clipping bug rather than a statement about money exploits.
 
-**Source note:** these notes live on a separate title-update article, not the launch-updates page, which still read *Last Updated: November 23* at our December 9 check. The title-update article's own label also still says November 30 even though it carries the December 8 list; we go by the dated sections inside it.
+**Source note:** these notes live on a separate title-update article, not the launch-updates page, which still read *Last Updated: November 23* at our December 11 check. The title-update article's own label lagged: it read November 30 for two days while already carrying the December 8 list, and read December 8 by our December 11 check. We go by the dated sections inside it either way.
 
 ## November 30: update 1.003.000
 
