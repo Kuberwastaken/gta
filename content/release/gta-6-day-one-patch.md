@@ -163,7 +163,7 @@ Rockstar names the three missions in its notes; we leave the names out here. [Di
 
 That is players testing their own saves, not our test. The notes never confirm which exploits changed, an unlisted fix is not proof that every glitch is closed, and Rockstar's listed phone item is a clipping bug rather than a statement about money exploits.
 
-**Source note:** these notes live on a separate title-update article, not the launch-updates page, which still read *Last Updated: November 23* at our December 11 check. The title-update article's own label lagged: it read November 30 for two days while already carrying the December 8 list, and read December 8 by our December 11 check. We go by the dated sections inside it either way.
+**Source note:** these notes live on a separate title-update article, not the launch-updates page, which still read *Last Updated: November 23* at our December 12 check. The title-update article's own label has been inconsistent: it read November 30 for two days while already carrying the December 8 list, read December 8 on one December 11 check, then read November 30 again on December 12. We go by the dated sections inside it either way.
 
 ## November 30: update 1.003.000
 
