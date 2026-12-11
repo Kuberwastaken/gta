@@ -2,14 +2,14 @@
 title: "GTA 6 reviews are live: Metacritic, OpenCritic and spoiler-light verdicts"
 seoTitle: "GTA 6 Reviews: Metacritic, OpenCritic and First Verdicts"
 shortTitle: "Reviews and embargo"
-description: "GTA 6 reviews: spoiler-light verdicts, dated Metacritic and OpenCritic snapshots, and the Dec 1 Guinness record for the most acclaimed game ever."
+description: "GTA 6 reviews: spoiler-light verdicts, Metacritic snapshots, the Dec 1 Guinness record and seven wins at The Game Awards 2026."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-10
-verified: 2026-12-10
+updated: 2026-12-11
+verified: 2026-12-11
 weight: 12
 tags: ["release", "reviews", "rumours"]
-tldr: "GTA 6 reviews went **live on November 18, 2026**, praising the detailed world and central relationship, with pacing among the reservations. On **December 1** Guinness World Records certified it the **most critically acclaimed video game ever**: the second game to reach 99 on Metacritic, across a far larger review pool than Ocarina of Time's. Critic snapshots are not user scores or performance guarantees, and Metacritic's own all-time ordering has since put the 1998 game back on top at the same 99."
+tldr: "GTA 6 reviews went **live on November 18, 2026**, praising the detailed world and central relationship, with pacing among the reservations. On **December 1** Guinness World Records certified it the **most critically acclaimed video game ever**: the second game to reach 99 on Metacritic, across a far larger review pool than Ocarina of Time's. Critic snapshots are not user scores or performance guarantees, and Metacritic's own all-time ordering has since put the 1998 game back on top at the same 99. At The Game Awards 2026 on December 10 it won **seven of its eight categories**, including Game of the Year, losing only Best Art Direction."
 facts:
   - k: "Reviews"
     v: "Published Nov 18, 2026"
@@ -27,6 +27,10 @@ facts:
     v: "99 from 159 critic reviews; 6.2 user score"
   - k: "Certified review pool"
     v: "163 PS5 + 14 Xbox Series X (Guinness)"
+  - k: "The Game Awards 2026"
+    v: "Won 7 of 8, including Game of the Year (Dec 10)"
+  - k: "Only loss"
+    v: "Best Art Direction, to Ocarina of Time"
 faq:
   - q: "Are GTA 6 reviews out?"
     a: "Yes. Original reviews from GameSpot, Polygon, The Verge and Windows Central are published on November 18, 2026. This is no longer merely a reported embargo date."
@@ -36,6 +40,8 @@ faq:
     a: "At 17:53 IST / 12:23 UTC on Nov 18, Metacritic's main GTA VI page displayed 99; OpenCritic displayed a 98 Top Critic Average and 100% recommending. Platform views, review counts and averages can change. Neither number is a user score."
   - q: "Is GTA 6 the most critically acclaimed game ever?"
     a: "Guinness World Records says so. It verified the title on December 1, 2026: GTA VI is the second game to score 99 on Metacritic, after The Legend of Zelda: Ocarina of Time (1998), and reached it across 163 PlayStation 5 and 14 Xbox Series X reviews at certification. Metacritic's own all-time list has since put Ocarina back in first place with both games still on 99, so the certified title and the site's live ordering are different things."
+  - q: "Did GTA 6 win Game of the Year?"
+    a: "Yes. At The Game Awards 2026, held on December 10, GTA VI won seven of its eight categories: Game of the Year, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez, and Best Action/Adventure. It lost Best Art Direction to The Legend of Zelda: Ocarina of Time. Winners were read at Variety and TheGamer. An award is a jury and fan vote, not a review score or a technical benchmark."
   - q: "Why is GTA 6's user score so much lower than its critic score?"
     a: "Metacritic's main page showed a 99 critic Metascore and a 6.2 user score from about 128,000 ratings on December 10, 2026. Metacritic does not verify ownership before accepting a user rating, so that field counts anyone who chooses to rate rather than a sampled player consensus. The complaints there centre on the console frame-rate cap, frame drops and bugs, which belong with platform testing, not with criticism."
   - q: "Do strong reviews prove GTA 6 runs perfectly on my console?"
@@ -71,6 +77,16 @@ sources:
     publisher: "Guinness World Records"
     date: "Dec 1, 2026"
     tier: "primary"
+  - title: "The Game Awards 2026: Full Winners List (Updating Live)"
+    url: "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+    publisher: "Variety"
+    date: "Dec 10-11, 2026; checked Dec 11"
+    tier: "secondary"
+  - title: "The Game Awards 2026: Every Winner"
+    url: "https://www.thegamer.com/every-winner-at-the-game-awards-2026/"
+    publisher: "TheGamer"
+    date: "Dec 11, 2026; checked Dec 11"
+    tier: "secondary"
   - title: "GTA 6's Critical Acclaim Is Now Official"
     url: "https://www.thegamer.com/gta-6s-critical-acclaim-is-now-official/"
     publisher: "TheGamer"
@@ -190,24 +206,26 @@ The Verge's original review is timestamped **11:00 UTC on Nov 18**. Polygon show
 
 Before publication, NateTheHate, Insider Gaming and tbreak reported November 18. That reporting is now historical context, not a reason to keep saying reviews are merely expected. Rockstar's public confirmation of every review-code allocation is not established here. A missing review from an outlet does not prove it was denied access.
 
-## What do GTA 6's eight Game Awards nominations confirm?
+## What did GTA 6 win at The Game Awards 2026?
 
-The Game Awards' own 2026 category pages list GTA VI in **eight categories**, checked on November 18. <span class="tag-confirmed">confirmed</span> This is an awards nomination list, not a set of published reviews or a review score.
+The ceremony ran on the evening of **December 10, 2026** in Los Angeles. GTA VI went in with **eight nominations** and won **seven**, including **Game of the Year**. The one it lost was **Best Art Direction**, which went to *The Legend of Zelda: Ocarina of Time*. <span class="tag-confirmed">confirmed</span> (winners lists read at [Variety](https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/) and [TheGamer](https://www.thegamer.com/every-winner-at-the-game-awards-2026/), checked December 11)
 
-| Category | Organizer's listing |
+| Category | Result |
 | --- | --- |
-| [Game of the Year](https://thegameawards.com/categories/game-of-the-year) | Grand Theft Auto VI, Rockstar Games |
-| [Best Game Direction](https://thegameawards.com/categories/best-game-direction) | Grand Theft Auto VI |
-| [Best Narrative](https://thegameawards.com/categories/best-narrative) | Grand Theft Auto VI |
-| [Best Art Direction](https://thegameawards.com/categories/best-art-direction) | Grand Theft Auto VI |
-| [Best Score and Music](https://thegameawards.com/categories/best-score-and-music) | Grand Theft Auto VI |
-| [Best Audio Design](https://thegameawards.com/categories/best-audio-design) | Grand Theft Auto VI |
-| [Best Performance](https://thegameawards.com/categories/best-performance) | Manni L. Perez, Grand Theft Auto VI |
-| [Best Action / Adventure](https://thegameawards.com/categories/best-action-adventure) | Grand Theft Auto VI |
+| Game of the Year | **Won**: Grand Theft Auto VI |
+| Best Game Direction | **Won**: Grand Theft Auto VI |
+| Best Narrative | **Won**: Grand Theft Auto VI |
+| Best Art Direction | Lost to *The Legend of Zelda: Ocarina of Time* |
+| Best Score and Music | **Won**: Grand Theft Auto VI |
+| Best Audio Design | **Won**: Grand Theft Auto VI |
+| Best Performance | **Won**: Manni L. Perez |
+| Best Action / Adventure | **Won**: Grand Theft Auto VI |
 
-The performance page establishes **Manni L. Perez's involvement in GTA VI**. It does not name her character, publish the full cast, or independently settle who plays [[characters/lucia-caminos|Lucia]]. Treat that distinction carefully when sharing casting claims. A nomination is not a win, either.
+**Seven wins is not the show's record.** *Clair Obscur: Expedition 33* won nine awards in 2025, including Game of the Year, which TheGamer describes as the record for a single ceremony. GTA VI's eight nominations capped what it could have taken this year.
 
-The nominations also do not confirm the rumoured review-embargo hour, every outlet's access, final performance measurements, or a Metacritic average. Use the published reviews above for criticism and separate platform tests for performance, rather than treating awards attention as a buying recommendation. Our [[guides/gta-6-which-edition-should-you-buy|edition guide]] separates purchase choices from launch-week hype.
+**An award is a jury and fan vote, not a score.** Winning Game of the Year does not change the Metacritic and OpenCritic figures above, and it does not establish a PC release date, a 60 fps mode or a multiplayer launch window. Treat it as recognition, not a specification.
+
+The performance category establishes **Manni L. Perez's involvement in GTA VI**. Neither the nomination page nor the win names her character, publishes the full cast, or independently settles who plays [[characters/lucia-caminos|Lucia]]. Keep that distinction when sharing casting claims.
 
 ## How to read reviews without spoiling launch
 
