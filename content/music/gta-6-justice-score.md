@@ -2,34 +2,38 @@
 title: "GTA 6 score by Justice: release date, tracks and how it works"
 seoTitle: "GTA 6 Justice Score: Release Date, Tracks and Singles"
 shortTitle: "Justice score"
-description: "French duo Justice composed GTA 6's adaptive original score. The album is out Dec 11, 2026 with 30 tracks on CD and vinyl. Singles, formats and what is known."
+description: "Justice's GTA 6 score is out: 50 tracks and 3h 22m digitally, 30 tracks on vinyl, with The Weeknd and Djo among the features."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-26
-verified: 2026-11-26
+updated: 2026-12-11
+verified: 2026-12-11
 weight: 4
 tags: ["music", "soundtrack"]
-tldr: "**Justice** (Gaspard Augé and Xavier de Rosnay) composed GTA 6's adaptive original score. *Grand Theft Auto VI: Original Score* releases **December 11, 2026**, three weeks after the game, with **30 tracks** on CD and vinyl plus digital bonus tracks. Rockstar currently lists three score singles: 'Starting from Zero', 'Flower in a Hurricane' and 'Pusher'. Compare it with [[music/gta-6-soundtrack-album|The Album]]."
+tldr: "**Justice** (Gaspard Augé and Xavier de Rosnay) composed GTA 6's adaptive original score. *Grand Theft Auto VI: Original Score* came out on **December 11, 2026**: **50 tracks and three hours 22 minutes** on streaming, cut to **30 tracks** for the triple vinyl. It features Michael McDonald, Tame Impala, SZA, King Gizzard, Gesaffelstein, The Weeknd, Djo, Boys Noize and Def Leppard's Phil Collen. Compare it with [[music/gta-6-soundtrack-album|The Album]]."
 facts:
   - k: "Composer"
     v: "Justice (Gaspard Augé, Xavier de Rosnay)"
   - k: "Revealed"
     v: "October 15, 2026"
   - k: "Album release"
-    v: "December 11, 2026"
+    v: "December 11, 2026 (out now)"
+  - k: "Digital edition"
+    v: "50 tracks; 3h 22m"
   - k: "Physical tracks"
-    v: "30, plus digital bonus tracks"
+    v: "30 on the triple vinyl"
   - k: "Singles"
-    v: "Starting from Zero; Flower in a Hurricane; Pusher"
+    v: "Starting from Zero; Flower in a Hurricane; Pusher; The Night's Coming; Checked Out"
   - k: "Formats"
     v: "Digital, double CD, triple vinyl"
+  - k: "Labels"
+    v: "Ed Banger, Because Music, Rockstar Games"
 faq:
   - q: "Who composed the GTA 6 soundtrack?"
     a: "The original score is by Justice, the Grammy-winning French duo of Gaspard Augé and Xavier de Rosnay. Rockstar announced it on October 15, 2026 alongside the Launch Trailer."
   - q: "When does the GTA 6 score come out?"
-    a: "December 11, 2026, on streaming, CD and vinyl. That is three weeks after the game's November 19 launch. The score plays in the game from day one."
+    a: "It is out. *Grand Theft Auto VI: Original Score* released on December 11, 2026 on streaming, CD and vinyl, three weeks after the game's November 19 launch. The score itself plays in the game from day one; only the album waited."
   - q: "How many tracks are on the GTA 6 Justice score?"
-    a: "Rockstar says the physical album has 30 tracks plus a number of digital bonus tracks. Billboard's November 23 direct interview describes 50 pieces for the score, without a full format-by-format list. That is not proof of a particular runtime or 50 tracks on each physical edition."
+    a: "The digital edition has 50 tracks and runs three hours and 22 minutes, per release coverage on December 11. The triple vinyl is cut to 30 tracks, dropping 20 mostly short cues, and The Weeknd's 'My Only Vice' is digital-only. Rockstar's own product wording is 30 tracks plus digital bonus tracks, which fits that split."
   - q: "Is the Justice score the same as GTA 6: The Album?"
     a: "No. The Album began with 34 songs; its November 23 Deluxe Edition adds 23 for 57 total. The Original Score is Justice's instrumental and adaptive music for the game, out Dec 11. Starting from Zero and Flower in a Hurricane are currently listed for both releases."
   - q: "What is an adaptive score?"
@@ -40,6 +44,21 @@ sources:
     publisher: "Final Weapon / Noah Hunter"
     date: "Nov 25, 2026; checked Nov 26"
     tier: "primary"
+  - title: "Justice: 'We made more music for GTA 6 than all our previous albums combined'"
+    url: "https://www.bbc.com/news/articles/c5n4e1vm3mx1o"
+    publisher: "BBC News / Paul Glynn and Mark Savage"
+    date: "Dec 11, 2026"
+    tier: "primary"
+  - title: "Justice Release 3 Hour+ GTA VI Score feat. The Weeknd, Tame Impala, Djo + More"
+    url: "https://www.cultr.com/news/justice-release-incredible-3-hour-gta-vi-score-feat-the-weeknd-tame-impala-djo-m/"
+    publisher: "CULTR / Oliver Tryon"
+    date: "Dec 11, 2026"
+    tier: "secondary"
+  - title: "Justice Surprise Release Two New Songs On 'Grand Theft Auto VI: Original Score' Album"
+    url: "https://themusic.com.au/news/justice-surprise-release-two-new-songs-grand-theft-auto-vi-original-score-album/5SNb-fj7-v0/11-12-26"
+    publisher: "The Music / Mary Varvaris"
+    date: "Dec 11, 2026"
+    tier: "secondary"
   - title: "Rockstar and Justice on GTA VI's music: direct interviews"
     url: "https://www.billboard.com/music/features/gta-6-radio-songs-soundtrack-justice-billboard-cover-1236386805/"
     publisher: "Billboard (Carl Lamarre and Katie Bain)"
@@ -73,7 +92,7 @@ sources:
 related: ["music/gta-6-soundtrack-album", "media/gta-6-launch-trailer", "music/gta-6-radio-stations"]
 ---
 
-Justice, the French duo of Gaspard Augé and Xavier de Rosnay, wrote GTA 6's original score. The album, *Grand Theft Auto VI: Original Score*, comes out December 11, 2026 on streaming, CD and vinyl with 30 tracks plus digital bonus tracks, per Rockstar <span class="tag-confirmed">confirmed</span>. The score itself plays in the game from the [[release/gta-6-release-date|November 19 launch]]; only the album waits three weeks.
+Justice, the French duo of Gaspard Augé and Xavier de Rosnay, wrote GTA 6's original score. The album, *Grand Theft Auto VI: Original Score*, came out on **December 11, 2026** on streaming, CD and vinyl: 50 tracks and three hours 22 minutes digitally, 30 tracks on the triple vinyl. The score itself has played in the game since the [[release/gta-6-release-date|November 19 launch]]; only the album waited three weeks.
 
 ## When was Justice announced for GTA 6?
 
@@ -111,18 +130,45 @@ The feature discusses collaboration with **Gesaffelstein** and **Michael McDonal
 
 Billboard describes the score as **50 pieces of music**. Rockstar's current product page still says **30 tracks plus a number of digital bonus tracks**, with the album due **December 11**. Keep the reporting and product wording separate: the interview does not supply a complete 50-row release list or establish that every CD and vinyl has 50 tracks. We have not counted unreleased files or verified an exact digital runtime.
 
+### What did Justice say on release day?
+
+In a [BBC News interview published December 11](https://www.bbc.com/news/articles/c5n4e1vm3mx1o), recorded at Motorbass Studio in Paris, **Xavier de Rosnay** and **Gaspard Augé** describe two years of secret work on the score. <span class="tag-reported">reported</span> (composer interview)
+
+- They were first asked to write in Paris and were told instead to see the game at Rockstar's New York studio. Rockstar's offer of a courier with a handcuffed briefcase, if they refused, is their account of the secrecy.
+- Rockstar's music team, which they name as **Ivan Pavlovich's**, taught them to hold back: the game can build for hours before a payoff, so cues are planted early rather than spent immediately.
+- The music is **modular**. They delivered loops and sequences that can be recombined, and say "you never hear the same loop twice". That is the clearest composer-side description so far of how the adaptive score was built.
+- They say they wrote **more music for this game than in 25 years of their career**, and that it is probably their first and last game score.
+- "Flower in a Hurricane" began as a demo they thought was merely "cool"; they describe it as a late-1960s and early-1970s rock idea pushed toward a flashier, Dire Straits-like hook once they saw the scene it scores.
+
+The interview does not give a complete runtime, a per-format tracklist or a trigger map. It is the composers' account of the process, not a specification.
+
 ## GTA 6 Justice score: formats and tracks
+
+**December 11 release check:** the album is out, and the format split is now concrete.
 
 | Format | What you get | Grade |
 | --- | --- | --- |
-| Physical (CD, vinyl) | 30 tracks | <span class="tag-confirmed">confirmed</span> |
-| Digital | 30 tracks plus "a number of digital bonus tracks" | <span class="tag-confirmed">confirmed</span> |
-| Interview scope | 50 pieces, per Billboard's November 23 feature; no full format-specific list | <span class="tag-reported">reported</span> |
+| Digital (streaming, download) | **50 tracks**, **3 hours 22 minutes** | <span class="tag-reported">reported</span> (release coverage) |
+| Triple vinyl (black, and an indie crystal-clear edition) | **30 tracks**, 20 digital cues left off | <span class="tag-reported">reported</span> |
 | Double CD | Sold on Rockstar's music page | <span class="tag-confirmed">confirmed</span> |
-| Limited triple crystal-clear vinyl | Sold on Rockstar's music page | <span class="tag-confirmed">confirmed</span> |
-| Labels | Ed Banger and Because Music | <span class="tag-reported">reported</span> |
+| Digital-only track | The Weeknd's "My Only Vice" is not on the vinyl tracklist | <span class="tag-reported">reported</span> |
+| Labels | Ed Banger, Because Music and Rockstar Games | <span class="tag-reported">reported</span> |
 
-Rockstar's own wording is "30 tracks, along with a number of digital bonus tracks". The older 50-track, roughly three-hour digital claim came through Wikipedia. The newer Billboard interview supports a 50-piece description, but not that exact runtime or a complete digital tracklist. The label attribution above retains its earlier Wikipedia route. Our first-party check establishes three singles, not every score-album track or bonus title.
+Rockstar's own wording has been "30 tracks, along with a number of digital bonus tracks", which fits the 50-track digital edition and the 30-track vinyl. Earlier we treated the 50-track, roughly three-hour digital claim cautiously because it came through Wikipedia; release coverage on December 11 now supports both the 50 tracks and the runtime. We have not counted the files ourselves, so the exact per-format list is reported rather than confirmed.
+
+### Who features on the score?
+
+| Track | Featured artist | Note |
+| --- | --- | --- |
+| Starting from Zero | Michael McDonald | Already released as a single |
+| Flower in a Hurricane | Tame Impala, SZA, King Gizzard & The Lizard Wizard | The game's theme song; released October 15 |
+| Pusher | Gesaffelstein | Released October 29; about seven minutes |
+| The Night's Coming | Djo | Released as a single on December 11 |
+| Checked Out | Boys Noize | Released as a single on December 11 |
+| My Only Vice | The Weeknd | Digital edition only |
+| Penthouse | Phil Collen of Def Leppard | Multi-part closing suite |
+
+That feature list comes from release coverage rather than Rockstar's product page. Track titles are not story detail, but a few are suggestive; we do not map them to scenes or chapters.
 
 ## The singles
 
@@ -131,13 +177,15 @@ Rockstar's own wording is "30 tracks, along with a number of digital bonus track
 | Starting from Zero | Michael McDonald | Listed on the Nov 22 check; separate single date not stated |
 | Flower in a Hurricane | Tame Impala, SZA, King Gizzard & The Lizard Wizard | Oct 15, 2026 |
 | Pusher | Gesaffelstein | Oct 29, 2026 |
+| The Night's Coming | Djo | Dec 11, 2026 |
+| Checked Out | Boys Noize | Dec 11, 2026 |
 
 Rockstar's November 22 page lists **Starting from Zero** featuring Michael McDonald, **Flower in a Hurricane** featuring Tame Impala, SZA and King Gizzard & The Lizard Wizard, and **Pusher** featuring Gesaffelstein as score singles. The first two also appear on [[music/gta-6-soundtrack-album|The Album]]. The current page does not supply a separate single-release date for Starting from Zero, so we do not infer one from its presence. <span class="tag-confirmed">confirmed</span>
 
 Billboard's Katie Bain wrote that "Pusher" recalls the Justice classics "Stress" and "Generator", with "darkly pummeling synths and pacing fit for an action sequence", as quoted by Wikipedia <span class="tag-reported">reported</span>.
 
-## Why does the score come out after the game?
+## Why did the score come out after the game?
 
-Rockstar hasn't said. The original Album was announced for November 19 and reported released November 20; the score album follows on December 11. One search summary in our research applied the December 11 date to the radio stations. That is wrong: the stations are in the game at launch, and December 11 is the score album only <span class="tag-debunked">debunked</span>.
+Rockstar hasn't said. The original Album was announced for November 19 and reported released November 20; the score album followed on December 11. One search summary in our research applied the December 11 date to the radio stations. That is wrong: the stations are in the game at launch, and December 11 is the score album only <span class="tag-debunked">debunked</span>.
 
 Justice were announced for *Grand Theft Auto VI: The Festival* at Mana Wynwood, Miami, on November 21, 2026, alongside Travis Scott, Cardi B and Metro Boomin <span class="tag-confirmed">confirmed</span>. That earlier announced bill is not a fresh check of event footage or every actual performer. The festival and other music dates are on the [[timeline/index|timeline]] and the [[music/index|music hub]].
