@@ -128,7 +128,7 @@ The feature discusses collaboration with **Gesaffelstein** and **Michael McDonal
 
 ### Is the score 30 tracks or 50 pieces?
 
-Billboard describes the score as **50 pieces of music**. Rockstar's current product page still says **30 tracks plus a number of digital bonus tracks**, with the album due **December 11**. Keep the reporting and product wording separate: the interview does not supply a complete 50-row release list or establish that every CD and vinyl has 50 tracks. We have not counted unreleased files or verified an exact digital runtime.
+Both numbers are right, for different formats. Billboard's November feature described the score as **50 pieces of music** before release. On release, coverage puts the **digital edition at 50 tracks and three hours 22 minutes**, and the **triple vinyl at 30 tracks**. Rockstar's own product wording, "30 tracks, along with a number of digital bonus tracks", matches that split rather than contradicting it. We have not counted the files ourselves, so the 50-track listing and the runtime stay reported rather than confirmed.
 
 ### What did Justice say on release day?
 
