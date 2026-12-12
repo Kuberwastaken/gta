@@ -2,14 +2,14 @@
 title: "GTA 6 PC release date: not announced, but a Q1 2027 report"
 seoTitle: "GTA 6 PC Release Date: Not Announced, Q1 2027 Report"
 shortTitle: "PC release date"
-description: "No official GTA 6 PC release is announced. Separate the Q1 2027 report from a reported Xbox-build leak and black-screen PC boot attempt, not a verified playable port."
+description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-09
-verified: 2026-12-09
+updated: 2026-12-12
+verified: 2026-12-12
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
-tldr: "**GTA 6 is not on PC on Nov 19**, and Rockstar has announced no PC version, store page or specs. GamesBeat reported on Oct 13, 2026, citing four unnamed sources, that **PC is planned for Q1 2027**. On December 9, 2026, players spotted more than 30 blank test-app entries on Rockstar North's Steam backend; outlets call an imminent PC reveal conjecture. Xbox Cloud Gaming does not stream it to PC, and unofficial downloads are not an official PC release."
+tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
 facts:
   - k: "PC at launch"
     v: "No"
@@ -18,7 +18,7 @@ facts:
   - k: "Reported target"
     v: "Q1 2027 (GamesBeat, Oct 13)"
   - k: "PC cloud streaming"
-    v: "No, not at launch"
+    v: "No PC option announced"
   - k: "Official PC specs"
     v: "None"
   - k: "Who announces it"
@@ -26,12 +26,14 @@ facts:
 faq:
   - q: "Was the unofficial GTA 6 Leonida PC project taken down?"
     a: "GitHub's published November 24 DMCA record says it processed a takedown against a network of 3,007 repositories. The notice claims to represent Take-Two. Publication is not a court ruling, an authentication of every allegation or proof that the project was playable."
+  - q: "Did Take-Two confirm GTA 6 for PC in a takedown notice?"
+    a: "December 1 notices published by GitHub and filed in Take-Two's name refer to a commercial release while discussing an unofficial PC build. The wording points toward a PC edition, but it is not a product announcement and gives no date, storefront or specs. Rockstar's public site still lists PS5 and Xbox Series X|S."
   - q: "Is a GTA 6 PC announcement imminent?"
     a: "Nobody outside Rockstar knows. On December 9, 2026, players found more than 30 unnamed ValveTestApp entries on Rockstar North's Steam backend, and outlets speculated about a PC reveal at The Game Awards. Insider Gaming itself calls that conjecture: the entries are blank internal placeholders. Rockstar has announced no PC version, date or store page."
   - q: "Is GTA 6 coming to PC?"
     a: "Not at launch, and not officially. GamesBeat's Oct 13, 2026 report, based on four unnamed sources, says Q1 2027, meaning January to March. Rockstar did not respond."
   - q: "Can I play GTA 6 on PC through Xbox Cloud Gaming?"
-    a: "No. Cloud streaming covers Xbox One and Series X|S consoles only. Dexerto reports Xbox's Matthew Ball confirmed there is no PC or browser option."
+    a: "No PC or browser route has been announced for GTA VI. Xbox added cloud play on select Samsung smart TVs on December 8. That's separate from its Xbox console support and does not add Windows or browser play."
   - q: "Are GTA 6 PC downloads real?"
     a: "There is no official PC release. GameSpot reports an Xbox-build leak and an unofficial PC boot attempt that stops at a black screen, not a verified playable port. Do not run unofficial installers or connect a crypto wallet to obtain access."
   - q: "What are the GTA 6 PC system requirements?"
@@ -41,6 +43,21 @@ sources:
     url: "https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/"
     publisher: "Insider Gaming / Grant Taylor-Hill"
     date: "Dec 9, 2026; checked Dec 9"
+  - title: "December 1 takedown notice and GitHub processing record"
+    url: "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md"
+    publisher: "GitHub DMCA archive; notice filed in Take-Two's name"
+    date: "Dec 1, 2026; checked Dec 12"
+    tier: "primary"
+  - title: "PC Gamer's reading of the commercial-release wording"
+    url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+    publisher: "PC Gamer / Jody Macgregor"
+    date: "Dec 3, 2026"
+    tier: "secondary"
+  - title: "Xbox Cloud Gaming on select Samsung smart TVs"
+    url: "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+    publisher: "Xbox Wire"
+    date: "Dec 8, 2026; checked Dec 12"
+    tier: "primary"
   - title: "November 24 DMCA notice and GitHub network-processing annotation"
     url: "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
     publisher: "GitHub DMCA archive; notice claims Take-Two authorship"
@@ -110,7 +127,7 @@ On the Aug 7, 2026 earnings call, Zelnick said PC can now be "40% or 50%" of sal
 
 ## Can I play GTA 6 on PC with Xbox Cloud Gaming?
 
-No. Cloud support at launch covers Xbox One and Xbox Series X|S consoles only, starting 1 AM ET on Nov 19. The fan aggregator gta6times reported on Oct 7 that PC streaming was off the table, and Dexerto reports Xbox's Matthew Ball confirmed it. <span class="tag-reported">reported</span> Details are on the [[release/gta-6-xbox-series-s-and-cloud-gaming|cloud gaming page]].
+No PC or browser route has been announced for GTA VI. Xbox Cloud Gaming launched for the game on Xbox consoles, and [Xbox Wire added select Samsung smart TVs on December 8](https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/). <span class="tag-confirmed">confirmed</span> (Samsung TV announcement) That's a console-free option for supported TVs, not an expansion to Windows or browsers. See the [[release/gta-6-xbox-series-s-and-cloud-gaming|cloud gaming guide]] for supported devices.
 
 ## Does the reported Xbox-build leak mean GTA 6 is playable on PC?
 
@@ -150,6 +167,12 @@ GitHub's [archive explanation](https://github.com/github/dmca/) explicitly says 
 
 This record does not authenticate the separate private CGBJ footage claim above, announce a Rockstar PC version, or justify predicting that a port is imminent. Rockstar's [out-now page](https://www.rockstargames.com/VI/out-now), rechecked November 25, still names PS5 and Xbox Series X|S. Our links here are to GitHub's legal archive and the official platform page, not the targeted code or alternative downloads.
 
+## What do the December 1 takedown notices say about PC?
+
+**December 12 source check:** [A December 1 notice published by GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md), filed in Take-Two's name, refers to a future commercial release while describing an unofficial PC build. Other notices in the same batch use the same wording. <span class="tag-confirmed">confirmed</span> (published wording, not an independently verified legal allegation)
+
+[PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/) reads that as confirmation that Take-Two intends to sell a PC edition. The PC context makes that a reasonable reading, but the notice is not a product announcement. It gives no date, store, price or specs, and it does not confirm GamesBeat's Q1 2027 report. [Rockstar's public out-now page](https://www.rockstargames.com/VI/out-now), rechecked December 12, still lists PS5 and Xbox Series X|S.
+
 ## What do the December 9 Steam backend listings mean?
 
 **December 9 source check:** [Insider Gaming's Grant Taylor-Hill](https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/) reports that players noticed **more than 30 blank ValveTestApp entries** appear under Rockstar North on Steam's backend that day, two of them apparently linked to Grand Theft Auto IV, and that some have read it as a sign of an imminent GTA VI PC reveal, possibly at The Game Awards. <span class="tag-rumour">rumour</span> The outlet calls the PC reading "mostly conjecture" and notes the entries are unnamed internal placeholders that do not have to be publicly identifiable.
@@ -162,7 +185,7 @@ Unknown. Rockstar has published none, and circulating spec sheets are invented. 
 
 ## Wait for PC or buy on console?
 
-To play this year you need a PS5, an Xbox Series X|S, or an Xbox One with cloud access. Standard costs $79.99 and Ultimate $99.99 on both console stores; see [[release/gta-6-price-and-editions|price and editions]]. PC players are looking at early 2027 at the soonest, with no confirmation. Switch 2 owners are in a worse spot: see [[release/gta-6-switch-2|Switch 2]].
+You can play on PS5 or Xbox Series X|S, or stream to an Xbox One or a supported Samsung smart TV. Standard costs $79.99 and Ultimate $99.99 on both console stores; see [[release/gta-6-price-and-editions|price and editions]]. Early 2027 is a reported PC target, not a confirmed window or the earliest possible date. Switch 2 owners are in a worse spot: see [[release/gta-6-switch-2|Switch 2]].
 
 ## What we're watching
 
