@@ -9,7 +9,7 @@ updated: 2026-12-11
 verified: 2026-12-11
 weight: 12
 tags: ["release", "reviews", "rumours"]
-tldr: "GTA 6 reviews went **live on November 18, 2026**, praising the detailed world and central relationship, with pacing among the reservations. On **December 1** Guinness World Records certified it the **most critically acclaimed video game ever**: the second game to reach 99 on Metacritic, across a far larger review pool than Ocarina of Time's. Critic snapshots are not user scores or performance guarantees, and Metacritic's own all-time ordering has since put the 1998 game back on top at the same 99. At The Game Awards 2026 on December 10 it won **eight of its nine categories**, including Game of the Year, losing only Best Art Direction."
+tldr: "GTA 6 reviews went **live on November 18, 2026**, praising the detailed world and central relationship, with pacing among the reservations. On **December 1** Guinness World Records certified it the **most critically acclaimed video game ever**: the second game to reach 99 on Metacritic, across a far larger review pool than Ocarina of Time's. Critic snapshots are not user scores or performance guarantees: Metacritic's own all-time ordering put the 1998 game back on top, and by **December 12** the aggregate had slipped to **98** after its first mixed review. At The Game Awards 2026 on December 10 it won **eight of its nine categories**, including Game of the Year, losing only Best Art Direction."
 facts:
   - k: "Reviews"
     v: "Published Nov 18, 2026"
@@ -23,8 +23,8 @@ facts:
     v: "Nov 18, 17:53 IST / 12:23 UTC; refreshed Dec 10"
   - k: "Guinness record"
     v: "Most critically acclaimed game, certified Dec 1, 2026"
-  - k: "Metacritic at Dec 10 check"
-    v: "99 from 159 critic reviews; 6.2 user score"
+  - k: "Metacritic at Dec 12 check"
+    v: "98 from 160 critic reviews; 6.2 user score"
   - k: "Certified review pool"
     v: "163 PS5 + 14 Xbox Series X (Guinness)"
   - k: "The Game Awards 2026"
@@ -41,11 +41,11 @@ faq:
   - q: "What is GTA 6's Metacritic score?"
     a: "At 17:53 IST / 12:23 UTC on Nov 18, Metacritic's main GTA VI page displayed 99; OpenCritic displayed a 98 Top Critic Average and 100% recommending. Platform views, review counts and averages can change. Neither number is a user score."
   - q: "Is GTA 6 the most critically acclaimed game ever?"
-    a: "Guinness World Records says so. It verified the title on December 1, 2026: GTA VI is the second game to score 99 on Metacritic, after The Legend of Zelda: Ocarina of Time (1998), and reached it across 163 PlayStation 5 and 14 Xbox Series X reviews at certification. Metacritic's own all-time list has since put Ocarina back in first place with both games still on 99, so the certified title and the site's live ordering are different things."
+    a: "Guinness World Records says so. It verified the title on December 1, 2026: GTA VI is the second game to score 99 on Metacritic, after The Legend of Zelda: Ocarina of Time (1998), and reached it across 163 PlayStation 5 and 14 Xbox Series X reviews at certification. Two things have moved since: Metacritic's own all-time list put Ocarina back in first place while both games sat on 99, and by December 12 the aggregate had slipped to 98 after a first mixed review. The certification is dated; the score is not frozen."
   - q: "Did GTA 6 win Game of the Year?"
     a: "Yes. At The Game Awards 2026, held on December 10, GTA VI won eight of its nine categories: Game of the Year, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez, Best Action/Adventure and the fan-voted Players' Voice. It lost Best Art Direction to The Legend of Zelda: Ocarina of Time. Winners were read at Variety, TheGamer and VGC. An award is a jury and fan vote, not a review score or a technical benchmark."
   - q: "Why is GTA 6's user score so much lower than its critic score?"
-    a: "Metacritic's main page showed a 99 critic Metascore and a 6.2 user score from about 128,000 ratings on December 10, 2026. Metacritic does not verify ownership before accepting a user rating, so that field counts anyone who chooses to rate rather than a sampled player consensus. The complaints there centre on the console frame-rate cap, frame drops and bugs, which belong with platform testing, not with criticism."
+    a: "Metacritic's main page showed a 98 critic Metascore from 160 reviews and a 6.2 user score from about 130,000 ratings on December 12, 2026. Metacritic does not verify ownership before accepting a user rating, so that field counts anyone who chooses to rate rather than a sampled player consensus. The complaints there centre on the console frame-rate cap, frame drops and bugs, which belong with platform testing, not with criticism."
   - q: "Do strong reviews prove GTA 6 runs perfectly on my console?"
     a: "No. A critic's overall verdict is not a frame-time benchmark for every console, build or display. Check the tested platform and separate performance evidence before deciding."
 sources:
@@ -98,6 +98,16 @@ sources:
     url: "https://www.thegamer.com/every-winner-at-the-game-awards-2026/"
     publisher: "TheGamer"
     date: "Dec 11, 2026; checked Dec 11"
+    tier: "secondary"
+  - title: "GTA 6 Metacritic Score Drops After Receiving Its Lowest Critic Rating So Far"
+    url: "https://comicbook.com/gaming/news/gta-6-review-metacritic-score/"
+    publisher: "ComicBook / Tyler Fischer"
+    date: "Dec 11, 2026"
+    tier: "secondary"
+  - title: "It's Officially the End of an Era for GTA 6"
+    url: "https://gamerant.com/gta-6-99-metacritic-score-gone/"
+    publisher: "Game Rant / Daniel Morris"
+    date: "Dec 11, 2026"
     tier: "secondary"
   - title: "GTA 6's Critical Acclaim Is Now Official"
     url: "https://www.thegamer.com/gta-6s-critical-acclaim-is-now-official/"
@@ -170,6 +180,10 @@ Both figures are **aggregator snapshots**, not Rockstar's own rating and not per
 
 Metacritic's user-review field was still unavailable at this check. OpenCritic showed a player-rating threshold rather than an established player consensus. Neither should be presented as a launch audience verdict. <span class="tag-confirmed">confirmed</span> (observed page state)
 
+**December 12 update: the score has moved to 98.** On a December 12 check, Metacritic's main page showed **98 from 160 critic reviews**: 159 positive and **1 mixed**, its first non-positive review. The mixed entry is a **7/10 from Jimquisition**, which criticises the game's emphasis on detail over design, its pacing and its controls. The user score read **6.2 from about 130,000 ratings**. <span class="tag-confirmed">confirmed</span> (observed page state; the 7/10 attribution is <span class="tag-reported">reported</span> by [ComicBook](https://comicbook.com/gaming/news/gta-6-review-metacritic-score/) and [Game Rant](https://gamerant.com/gta-6-99-metacritic-score-gone/))
+
+A single mixed review is enough to move a weighted average built on perfect scores, which is why the number drifts. ComicBook notes it could settle back at 99 as stragglers post, but expects 98. Either way, the platform tallies and the aggregate move independently of each other, so read the date on any score you quote.
+
 ## The Guinness record for the most critically acclaimed game
 
 On **December 1, 2026**, [Guinness World Records certified GTA VI as the most critically acclaimed video game ever](https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever). <span class="tag-confirmed">confirmed</span> (record-keeper's own announcement)
@@ -184,11 +198,13 @@ The record is about critic scores, not sales or player opinion. *The Legend of Z
 | Previous holder | Ocarina of Time (1998), 22 reviews |
 | Same-year comparison | Ocarina of Time's Switch 2 remake at 95 |
 
-**The certified title and Metacritic's live list are not the same thing.** By December 7, Metacritic's own "best games of all time" ordering had Ocarina back in first place, with both games still on 99 ([Game*Spark](https://en.gamespark.jp/article/2026/12/07/3053.html)). <span class="tag-reported">reported</span> Neither score moved; the ordering did, because Metacritic's weighted average shifts as reviews arrive. Treat the Guinness title as a dated certification, not a permanent rank, and expect review counts to keep differing between sources: Guinness counted 163 PS5 reviews at certification, and the site displayed 159 when we checked.
+**The 99 itself no longer stands.** Guinness certified the record on December 1, when the aggregate read 99. By December 12 Metacritic showed **98**, after its first mixed review. That does not undo the certification, which is a dated judgement about the score at the time, but it does mean the phrase "the second game to score 99" is now a historical statement rather than a current one. Guinness has not said whether it revisits the title. Ocarina of Time is again the only game sitting at 99.
 
-**Critic and player scores diverge sharply here.** On **December 10**, Metacritic's main page showed a **99 Metascore from 159 critic reviews** and a **6.2 user score from about 128,000 ratings**. <span class="tag-confirmed">confirmed</span> (observed page state) Metacritic does not check ownership before accepting a user rating, so that field counts anyone who chooses to rate. The recurring complaints in those ratings are the console frame-rate cap, frame drops and bugs, which belong with platform testing rather than with criticism; our [[release/gta-6-ps5-pro-performance|performance pages]] keep the two apart.
+**The certified title and Metacritic's live list are not the same thing.** By December 7, Metacritic's own "best games of all time" ordering had Ocarina back in first place, with both games still on 99 ([Game*Spark](https://en.gamespark.jp/article/2026/12/07/3053.html)). <span class="tag-reported">reported</span> Neither score moved; the ordering did, because Metacritic's weighted average shifts as reviews arrive. Treat the Guinness title as a dated certification, not a permanent rank, and expect review counts to keep differing between sources: Guinness counted 163 PS5 reviews at certification, and the site displayed 160 when we checked on December 12.
 
-None of this changes what a score can tell you about your own copy. A 99 describes a consensus of critics, not frame times on your display, a PC build that does not exist yet, or a multiplayer mode with no release date.
+**Critic and player scores diverge sharply here.** On **December 12**, Metacritic's main page showed a **98 Metascore from 160 critic reviews** and a **6.2 user score from about 130,000 ratings**. <span class="tag-confirmed">confirmed</span> (observed page state) Metacritic does not check ownership before accepting a user rating, so that field counts anyone who chooses to rate. The recurring complaints in those ratings are the console frame-rate cap, frame drops and bugs, which belong with platform testing rather than with criticism; our [[release/gta-6-ps5-pro-performance|performance pages]] keep the two apart.
+
+None of this changes what a score can tell you about your own copy. A 98 describes a consensus of critics, not frame times on your display, a PC build that does not exist yet, or a multiplayer mode with no release date.
 
 ## Spoiler-light verdicts from original reviews
 
