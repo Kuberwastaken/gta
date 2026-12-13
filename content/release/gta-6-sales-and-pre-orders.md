@@ -5,12 +5,14 @@ shortTitle: "Sales and pre-orders"
 description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea about 60M at 21 days, plus company day-one figures and retail charts."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-10
-verified: 2026-12-10
+updated: 2026-12-13
+verified: 2026-12-13
 weight: 16
 tags: ["release", "sales", "take-two"]
 tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
 facts:
+  - k: "PS4-to-PS5 upgrade activity"
+    v: "More than 350,000 in the November launch window (Ampere)"
   - k: "GameDiscoverCo November estimate"
     v: "58.5M copies, ~$5B gross (Dec 4 estimate)"
   - k: "GameDiscoverCo platform split"
@@ -54,6 +56,8 @@ facts:
   - k: "FY27 guide"
     v: "$8.0-8.2B net bookings"
 faq:
+  - q: "Did GTA 6 sell 350,000 PS5 consoles?"
+    a: "Ampere Analysis tracked more than 350,000 PS4 owners who upgraded to and played on PS5 during the roughly 12-day November launch window. That is console upgrade activity, not Sony retail sell-through, game copies or proof of why every person upgraded."
   - q: "How many copies did GTA 6 sell in Japan at launch?"
     a: "Famitsu estimates 200,759 PS5 retail copies in its November 16–22, 2026 chart, where GTA VI ranks No.1. Gematsu identifies the release as code-in-a-box. This is a Japanese retail estimate, not all digital-store purchases, an all-platform Japanese total or a new worldwide company disclosure."
   - q: "Did GTA 6 sell 58.5 million copies in November?"
@@ -81,6 +85,11 @@ faq:
   - q: "Did Take-Two's stock go up because of GTA 6?"
     a: "Shares rose about 8% after the Nov 9 report, even though quarterly bookings fell 18% and missed Take-Two's own guidance."
 sources:
+  - title: "GTA VI and PS4-to-PS5 upgrade activations during the November launch window"
+    url: "https://www.ampereanalysis.com/insight/gta-vi-drives-350000-playstation-5-upgrade-activations-in-two-weeks-despite-record-consol"
+    publisher: "Ampere Analysis / Katie Holt"
+    date: "Dec 10, 2026; checked Dec 13"
+    tier: "primary"
   - title: "Japan weekly estimated software and hardware sales, November 16–22"
     url: "https://www.famitsu.com/article/202611/95209"
     publisher: "Famitsu"
@@ -318,6 +327,19 @@ Sony also reports its largest single-day count of newly connected PS5 consoles o
 Sony labels the measure **unique players**, not purchases or sold units, and does not provide a method for converting players to copies. Do not add it to Take-Two's pre-release units, divide it by an older analyst platform split, derive an Xbox total or multiply it by one edition's price. The dates, platform scope and units differ.
 
 The disclosure also does not give a numerical simultaneous-player peak, a worldwide all-platform player total or a new cumulative retail-revenue result. It is useful evidence of PS5 engagement during a four-day window, separate from the November 19 retail-sales cutoff above. We have not independently audited SIE's data.
+
+## What did Ampere find about PS5 upgrades?
+
+**December 13 source check:** [Ampere Analysis's December 10 report](https://www.ampereanalysis.com/insight/gta-vi-drives-350000-playstation-5-upgrade-activations-in-two-weeks-despite-record-consol) tracked **more than 350,000 PS4 owners upgrading to and playing on PS5** during GTA VI's roughly 12-day November launch window. Upgrade activations were **70% higher** than in the equivalent period in both 2025 and 2024, according to Ampere. <span class="tag-reported">reported</span> (third-party tracking)
+
+| Ampere finding | What it measures |
+| --- | --- |
+| 63% of launch-window upgraders | Had not played on their PS4 since August 2026 |
+| 40% of those upgraders | Had not played on their PS4 in the preceding 12 months. These groups overlap. |
+| One in three PS5 GTA VI players | Played no other game during the first two weeks, according to Ampere |
+| 90% of launch-week players | Returned to GTA VI the following week, starting November 23, in Ampere's PS5 analysis |
+
+The activation count is **not 350,000 new PS5 retail sales**. The report measures people upgrading and playing, and its comparison does not isolate the game's effect from Black Friday or other reasons to upgrade. It is separate from Sony's four-day engagement disclosure above, NielsenIQ's UK hardware sales growth below and Take-Two's game sales.
 
 ## What did GTA VI earn at UK boxed retail?
 
