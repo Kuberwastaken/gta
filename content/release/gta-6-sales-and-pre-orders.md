@@ -11,6 +11,8 @@ weight: 16
 tags: ["release", "sales", "take-two"]
 tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
 facts:
+  - k: "US physical retail"
+    v: "No. 1 for 2026 through the week ending Nov 21 (Circana)"
   - k: "PS4-to-PS5 upgrade activity"
     v: "More than 350,000 in the November launch window (Ampere)"
   - k: "GameDiscoverCo November estimate"
@@ -56,6 +58,8 @@ facts:
   - k: "FY27 guide"
     v: "$8.0-8.2B net bookings"
 faq:
+  - q: "Was GTA 6 the best-selling physical game in the US?"
+    a: "Yes, for 2026 to date in Circana retail data through the week ending November 21. That counts the boxed download-code release, not discs, and is not a final full-year ranking or an all-channel sales figure."
   - q: "Did GTA 6 sell 350,000 PS5 consoles?"
     a: "Ampere Analysis tracked more than 350,000 PS4 owners who upgraded to and played on PS5 during the roughly 12-day November launch window. That is console upgrade activity, not Sony retail sell-through, game copies or proof of why every person upgraded."
   - q: "How many copies did GTA 6 sell in Japan at launch?"
@@ -85,6 +89,16 @@ faq:
   - q: "Did Take-Two's stock go up because of GTA 6?"
     a: "Shares rose about 8% after the Nov 9 report, even though quarterly bookings fell 18% and missed Take-Two's own guidance."
 sources:
+  - title: "US physical launch ranking, week ending November 21"
+    url: "https://bsky.app/profile/matpiscatella.bsky.social/post/3n3ozyams4c2i"
+    publisher: "Mat Piscatella / Circana Retail Tracking Service"
+    date: "Dec 2, 2026; checked Dec 13"
+    tier: "primary"
+  - title: "GTA VI's code-in-box launch in US physical retail"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/"
+    publisher: "GamesRadar+"
+    date: "Dec 2, 2026"
+    tier: "secondary"
   - title: "GTA VI and PS4-to-PS5 upgrade activations during the November launch window"
     url: "https://www.ampereanalysis.com/insight/gta-vi-drives-350000-playstation-5-upgrade-activations-in-two-weeks-despite-record-consol"
     publisher: "Ampere Analysis / Katie Holt"
@@ -340,6 +354,12 @@ The disclosure also does not give a numerical simultaneous-player peak, a worldw
 | 90% of launch-week players | Returned to GTA VI the following week, starting November 23, in Ampere's PS5 analysis |
 
 The activation count is **not 350,000 new PS5 retail sales**. The report measures people upgrading and playing, and its comparison does not isolate the game's effect from Black Friday or other reasons to upgrade. It is separate from Sony's four-day engagement disclosure above, NielsenIQ's UK hardware sales growth below and Take-Two's game sales.
+
+## How did GTA VI rank at US physical retail?
+
+**December 13 source check:** [Circana analyst Mat Piscatella](https://bsky.app/profile/matpiscatella.bsky.social/post/3n3ozyams4c2i) said GTA VI was already the **best-selling physical video game of 2026 to date in the United States** after its first week on sale, using Circana Retail Tracking Service data for the **week ending November 21**. He also called it the biggest US physical launch since *The Legend of Zelda: Tears of the Kingdom* (2023), in both **units and dollars**. <span class="tag-reported">reported</span> (Circana retail tracking)
+
+Here, **physical means a boxed retail product**, even though GTA VI's box contains a download code rather than a disc. [GamesRadar+ explains the distinction](https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/); see the [[release/gta-6-physical-copy-no-disc|boxed edition guide]] before buying. The post gives no exact US unit or dollar total. This is a dated US retail ranking, not a full-year result, an all-channel ranking or a reason to infer a US copy count by comparing it with another game's launch.
 
 ## What did GTA VI earn at UK boxed retail?
 
