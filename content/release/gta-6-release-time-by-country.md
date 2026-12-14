@@ -6,7 +6,7 @@ description: "GTA 6 unlocks at midnight store time on Nov 19, 2026: 11:00 UTC No
 status: "mixed"
 published: 2026-11-15
 popular: true
-updated: 2026-11-17
+updated: 2026-12-14
 verified: 2026-11-17
 weight: 1
 tags: ["release", "unlock-times", "ps5", "xbox"]
@@ -38,6 +38,21 @@ faq:
   - q: "What time does GTA 6 start on Xbox Cloud Gaming?"
     a: "1 AM ET on Nov 19, 2026, per Xbox Wire. On the US West Coast that is 10 PM PT on Nov 18, an hour after the US PS5 listing."
 sources:
+  - title: "Chorus network traffic ahead of the New Zealand unlock"
+    url: "https://www.rnz.co.nz/life/screens/games/grand-theft-auto-6-how-long-does-it-take-to-play-and-what-are-reviews-saying"
+    publisher: "RNZ, citing Chorus"
+    date: "Checked Dec 14, 2026"
+    tier: "secondary"
+  - title: "NBN launch-night network traffic record"
+    url: "https://www.linkedin.com/posts/nbn-co-limited_gtavi-activity-7528977682403864576-K_F6"
+    publisher: "NBN Australia"
+    date: "Nov 19, 2026; checked Dec 14"
+    tier: "primary"
+  - title: "Australian network peaks at boxed release and game launch"
+    url: "https://www.techradar.com/computing/wi-fi-broadband/no-gta-6-didnt-break-the-australian-internet-but-it-sure-did-break-records"
+    publisher: "TechRadar / Max Langridge"
+    date: "Nov 18–19, 2026"
+    tier: "secondary"
   - title: "Reports of suspended New Zealand PSN accounts; cause unconfirmed"
     url: "https://vgtimes.com/gaming-news/174859-gta-vi-early-access-trick-may-put-playstation-accounts-at-risk.html"
     publisher: "VGTimes"
@@ -176,6 +191,14 @@ Reports of suspended New Zealand accounts are circulating, but a suspension scre
 At 11:00 UTC on Wednesday, Nov 18 it is 3 AM in Los Angeles, 6 AM in New York, 11 AM in London, noon in Berlin and Paris, 4:30 PM in Mumbai, 8 PM in Tokyo and 10 PM in Sydney. Story footage can circulate for most of Wednesday in Europe and the Americas, the same day as the reported [[release/gta-6-reviews-and-review-embargo|review embargo]]. Clips from the [[leaks/gta-6-cyberleek-2026-leaks|CyberLeek leaks]] are still around too, so mute keywords on Nov 18.
 
 Before your unlock, confirm update 1.002.000 has installed (about 1.07 GB on PS5, 2.2 GB on Xbox; see [[release/gta-6-day-one-patch|day-one patch]]). Boxed buyers need to redeem the code first, because [[release/gta-6-physical-copy-no-disc|the box has no disc]]. The [[guides/gta-6-day-one-checklist|day-one checklist]] has the rest.
+
+## What happened to broadband traffic at launch?
+
+**New Zealand:** [RNZ reported, citing Chorus](https://www.rnz.co.nz/life/screens/games/grand-theft-auto-6-how-long-does-it-take-to-play-and-what-are-reviews-saying), that the fibre network hit a record **5.6 Tbps at 9:30 PM local time on November 18**, two and a half hours before the midnight unlock. Chorus also said the network carried **34.7 petabytes that day**, short of its 35-petabyte daily record. The peak rate broke a record; the daily total did not. <span class="tag-reported">reported</span> (network figures via RNZ)
+
+**Australia:** [NBN Australia reported a record peak of 36.54 Tbps](https://www.linkedin.com/posts/nbn-co-limited_gtavi-activity-7528977682403864576-K_F6) overnight heading into the November 19 launch. [TechRadar separately reported an earlier peak of 33.19 Tbps on November 12](https://www.techradar.com/computing/wi-fi-broadband/no-gta-6-didnt-break-the-australian-internet-but-it-sure-did-break-records), the day boxed download codes reached retailers, citing NBN Co. <span class="tag-confirmed">confirmed</span> (operator's launch-night figure) <span class="tag-reported">reported</span> (earlier peak via TechRadar)
+
+These are totals on two different broadband networks. They show when network traffic peaked, not how many people downloaded GTA VI, whether a particular store unlocked then, or whether the game accounted for all the traffic.
 
 ## What we're watching
 
