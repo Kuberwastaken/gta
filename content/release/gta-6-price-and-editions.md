@@ -6,8 +6,8 @@ description: "GTA 6 is $79.99 Standard or $99.99 Ultimate in the US, £69.99/£8
 status: "mixed"
 published: 2026-11-15
 popular: true
-updated: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-16
+verified: 2026-12-16
 weight: 3
 tags: ["release", "price", "editions"]
 tldr: "GTA 6 costs **$79.99 Standard or $99.99 Ultimate** in the US (£69.99/£89.99 UK, €79.99/€99.99 eurozone). Ultimate is **digital only** and adds 16 items; Standard owners can upgrade later for the difference, $20/£20/€20 on Xbox."
@@ -103,6 +103,10 @@ sources:
     url: "https://www.vice.com/en/article/gta-6-pre-order-bonuses-and-price-confirmed-all-ultimate-edition-rewards/"
     publisher: "VICE"
     date: "Jun 24, 2026"
+  - title: "'GTA 6' Ultimate Edition clothes keep getting removed by a popular Xbox feature"
+    url: "https://sea.mashable.com/games/57581/gta-6-ultimate-edition-clothes-keep-getting-removed-by-a-popular-xbox-feature"
+    publisher: "Mashable SEA"
+    date: "Dec 16, 2026"
   - title: "'GTA 6' Ultimate Edition: Everything Included"
     url: "https://www.itechpost.com/articles/237780/20261111/gta-6-ultimate-edition-everything-included-whether-its-worth-pre-order.htm"
     publisher: "iTech Post"
@@ -193,6 +197,8 @@ PC Gamer says the **main-menu store shows the individual bonus entries after mis
 | '95 Grotti Cheetah | Chapter 5, Pegassi Residences. PC Gamer points to an Exploration task in the map index. |
 
 The guides differ on a few labels and how much detail they give. PC Gamer calls the motorcycle **Dinka Endura**, while GameSpot calls it **Enduro**; this page does not settle the model spelling from those conflicting accounts. GameSpot's pistol paragraph also gives mixed timing, so the separate Jason/Chapter 1 and Lucia/Chapter 2 timing above follows PC Gamer and VGC. Chapter-only access warnings are attributed guide reports, not an independently tested recovery route if you have already passed them.
+
+**December 16 note: Xbox Quick Resume and missing Ultimate items.** [Mashable reports](https://sea.mashable.com/games/57581/gta-6-ultimate-edition-clothes-keep-getting-removed-by-a-popular-xbox-feature) that several players on Reddit say resuming GTA 6 from Xbox Quick Resume leaves Ultimate Edition clothes and vehicles missing until the game is restarted. <span class="tag-reported">reported</span> (player posts relayed by one outlet; the reporter plays on PS5 and had not reproduced it, and neither Microsoft nor Rockstar has commented) If items vanish this way, quit the game from the Xbox guide and relaunch before assuming anything is lost, and do not buy an upgrade again. Mashable also notes Xbox lets you switch Quick Resume off for a single game, which avoids the resume path entirely. This is separate from the chapter unlocks above.
 
 These are **Ultimate bonuses**, separate from the [[release/gta-6-pre-order-bonuses|Vintage Vice City Pack and GTA+ offer]]. A store entitlement, a chapter unlock and collecting an item are different steps. Do not buy the game or upgrade again merely because a later reward is not visible yet.
 
