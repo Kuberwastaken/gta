@@ -5,12 +5,12 @@ shortTitle: "Cheapest way to play"
 description: "Current US console prices plus GTA 6, used Xbox One cloud costs, free-ad limits and India caveats. A dated cost comparison, not a promise of $10 GTA 6."
 status: "mixed"
 published: 2026-11-16
-updated: 2026-12-09
-verified: 2026-12-09
+updated: 2026-12-16
+verified: 2026-12-16
 weight: 12
 heroImage: "jason-and-lucia-01"
 tags: ["guides", "buying", "xbox", "cloud", "performance"]
-tldr: "**GTA VI itself is not $10.** US Standard costs **$79.99**. If you already own a supported Xbox, cloud access may avoid buying newer hardware, but game ownership, eligible cloud access and region/device support still matter. A new Series S starts at **$499.99**, or **$579.98 with the game before tax**. Sony's listed refurbished PS5 Digital at **$499** gives a similar **$578.99** baseline. Prices checked November 16, 2026; stock and tax vary."
+tldr: "**GTA VI itself is not $10.** US Standard costs **$79.99**. If you already own a supported Xbox, cloud access may avoid buying newer hardware, but game ownership, eligible cloud access and region/device support still matter. A new Series S starts at **$499.99**, or **$579.98 with the game before tax**. Sony's listed refurbished PS5 Digital at **$499** gives a similar **$578.99** baseline. Prices checked November 16, 2026; stock and tax vary. The first discount we found is a $69.99 PS5 code at Woot, $10 below the US standard price (checked December 16)."
 facts:
   - k: "Console-free route"
     v: "2021+ Samsung TV, from Dec 8, 2026"
@@ -22,6 +22,8 @@ facts:
     v: "$579.98 before tax"
   - k: "Used prices"
     v: "Seller snapshots, not sold-price averages"
+  - k: "First discount seen"
+    v: "$69.99 at Woot, reported Dec 12"
 faq:
   - q: "Can I play GTA 6 for $10?"
     a: "Not from scratch. The US game costs $79.99 before any hardware or cloud access. A cheap streaming-hours pack is not a copy of GTA VI."
@@ -96,6 +98,19 @@ sources:
     url: "https://store.playstation.com/en-in/product/EP1004-PPSA01547_00-GTAVISTANDARD001/"
     publisher: "PlayStation Store India"
     tier: "primary"
+  - title: "Grand Theft Auto VI - PlayStation 5 (Digital Code)"
+    url: "https://electronics.woot.com/offers/rockstar-gta6-ps5-digital-code-grand-theft-auto-vi-pla-0"
+    publisher: "Woot"
+    date: "Checked Dec 16, 2026"
+    tier: "primary"
+  - title: "First deal hits Grand Theft Auto VI on PS5, now nearly 15% off"
+    url: "https://9to5toys.com/2026/12/12/first-deal-grand-theft-auto-vi-now-live-ps5/"
+    publisher: "9to5Toys"
+    date: "Dec 12, 2026"
+  - title: "Grand Theft Auto VI on PS5 is discounted for the first time"
+    url: "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale"
+    publisher: "The Verge"
+    date: "Dec 15, 2026"
 related: ["release/gta-6-xbox-series-s-and-cloud-gaming", "release/gta-6-price-and-editions", "guides/gta-6-storage-space-guide", "release/gta-6-ps5-pro-performance", "guides/gta-6-launch-livestreams"]
 ---
 
@@ -114,6 +129,14 @@ An Xbox One owner has a different route. [Microsoft confirms](https://news.xbox.
 Since **December 8, 2026**, [Xbox Wire](https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/) and [Samsung](https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required) say GTA VI streams through the Xbox app in Samsung Gaming Hub on select Samsung TVs from 2021 onward. <span class="tag-confirmed">confirmed</span> For this route the hardware cost can be **zero**: $79.99 for the game plus a Bluetooth controller you may already own, in the 28 listed regions (India, the UK, Canada, Australia, New Zealand, the US and most of the EU are named; Japan is not).
 
 That does not make it the cheapest route for everyone. It needs a supported TV, an Xbox account and a Samsung account, and about 20 Mbps. Availability, supported models and features vary by market. The three streaming methods Xbox lists for the TV route are Game Pass monthly cloud playtime, purchased playtime without a subscription, and ad-supported streaming at no extra cost; each still assumes you own the game. The [[release/gta-6-xbox-series-s-and-cloud-gaming#can-i-play-gta-6-on-a-samsung-smart-tv-without-a-console|cloud gaming guide]] has the full list.
+
+## The game itself: the first discount
+
+Standard GTA VI held its **$79.99** US price through its first three weeks. The first reduction we found is **$69.99** for a PS5 digital code at [Woot](https://electronics.woot.com/offers/rockstar-gta6-ps5-digital-code-grand-theft-auto-vi-pla-0), checked **December 16**: 13% below the $79.99 reference price on the same listing, code only, with no case or disc. <span class="tag-confirmed">confirmed</span> (retailer listing)
+
+Two details matter more than the $10. Woot sends the redemption code as the **tracking number** of the purchase, in a shipment email that usually arrives one to two business days later, so the code is not instant and that email is the key. And a clearance offer can sell out or end without notice, so treat this as a dated snapshot rather than a standing price. [9to5Toys reported the offer on December 12](https://9to5toys.com/2026/12/12/first-deal-grand-theft-auto-vi-now-live-ps5/), and [The Verge called it the first discount on December 15](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale). <span class="tag-reported">reported</span>
+
+This does not change the advice below. $69.99 is still a $69.99 game, the listing is a US retailer's, and a saving on the game does not make an unnecessary console purchase cheap. The India PlayStation price further down is unaffected.
 
 ## Buying hardware in the US: current baselines
 
