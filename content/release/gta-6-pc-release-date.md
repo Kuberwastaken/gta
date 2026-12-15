@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-12
-verified: 2026-12-12
+updated: 2026-12-15
+verified: 2026-12-15
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -39,6 +39,11 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "Bitdefender research on malware posing as a GTA VI PC port"
+    url: "https://www.bitdefender.com/en-us/blog/hotforsecurity/gta-vi-pc-port-github-malware"
+    publisher: "Bitdefender"
+    date: "Checked Dec 15, 2026"
+    tier: "primary"
   - title: "GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates"
     url: "https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/"
     publisher: "Insider Gaming / Grant Taylor-Hill"
@@ -150,6 +155,12 @@ A console build is not a released PC port. The group's confidence and the articl
 **November 24 correction:** our earlier blanket wording that no build existed to leak and every purported file was necessarily fake or malware went beyond what we could verify. The accurate safety advice is to avoid unofficial installers and wallet requests, not to pretend we have inspected every file. There is no official PC release established here. See the [[leaks/gta-6-cyberleek-2026-leaks#what-changed-in-the-november-24-build-report|dated leak-report update]] and [[about/corrections|corrections log]].
 
 Do not run a purported GTA VI executable from an unofficial source or connect a crypto wallet to get access. A leak claim, boot clip or promised deadline does not establish safety, legitimacy or a working game. We provide no download links, setup steps or file mirrors.
+
+## Can a fake GTA 6 PC download contain malware?
+
+**December 15 source check:** [Bitdefender researchers found a fake GTA VI PC project](https://www.bitdefender.com/en-us/blog/hotforsecurity/gta-vi-pc-port-github-malware) that directed visitors to a download containing a backdoor. <span class="tag-reported">reported</span> (security researchers' analysis) The project page looked like a software repository, but that did not make the download safe. This is a documented example, not a claim that every unofficial file contains malware.
+
+Do not run unofficial GTA VI installers or turn off security protection to get one working. If you already ran a suspected installer, disconnect that computer from the network, run a scan with trusted security software and change potentially exposed passwords from a different, trusted device. Rockstar has not announced an official PC store page.
 
 ## What does the Leonida GitHub takedown establish?
 

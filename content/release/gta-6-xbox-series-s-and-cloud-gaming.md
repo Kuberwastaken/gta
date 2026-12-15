@@ -5,8 +5,8 @@ shortTitle: "Series S and cloud gaming"
 description: "GTA 6 on Series S, Xbox One cloud and Samsung smart TVs: Digital Foundry's lag test, ownership rules, and the console-free TV route."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-14
-verified: 2026-12-14
+updated: 2026-12-15
+verified: 2026-12-15
 weight: 9
 tags: ["release", "xbox", "platforms", "performance"]
 tldr: "GTA 6 runs **natively on Xbox Series S** at the same 30 fps target as Series X, but Digital Foundry now finds more frequent drops on Series S. Xbox One owners can stream it through **Xbox Cloud Gaming from 1 AM ET on Nov 19**, an hour after the native US unlock, but only if they buy the game. It is not in Game Pass, and PC or browser streaming is not available at launch. **PlayStation now also lists PS5 and PS Portal cloud streaming with Premium**; that is separate from Xbox access and is not a PS4 version. Since **December 8, 2026** it also streams on **Samsung Smart TVs through the Xbox app**, no console needed, in 28 listed regions."
@@ -27,7 +27,7 @@ facts:
     v: "No, not at launch"
 faq:
   - q: "Did Xbox fix the GTA 6 achievement suspensions?"
-    a: "Microsoft told Windows Central on December 14 that it issued a fix and began removing incorrect suspensions linked to automatically shared achievements. It did not say every affected account had been restored. If your restriction is still active, check Xbox Enforcement History."
+    a: "Microsoft told Windows Central on December 14 that it issued a fix and began removing incorrect suspensions linked to automatically shared achievements. On December 15, GamesRadar+ reported that The Verge's Tom Warren said he received another activity-feed suspension. Microsoft had not confirmed whether the issue recurred more widely. If your restriction is still active, check Xbox Enforcement History."
   - q: "How much input lag does GTA 6 add over Xbox Cloud Gaming?"
     a: "Digital Foundry measured 184.5ms end-to-end through Xbox One cloud versus 175.2ms locally on Series S, roughly 9ms extra in its wired fibre setup. That is not 9ms total latency or a promise for every connection. The cloud test also found worse frame pacing."
   - q: "Can I play GTA 6 on a Samsung Smart TV without a console?"
@@ -45,6 +45,11 @@ faq:
   - q: "Can I cloud-stream GTA 6 on PlayStation Portal?"
     a: "The current US PlayStation listing supports PS5 and PS Portal cloud streaming with Premium. Push Square reports a working UK PS5 test, says you must own the game and notes it is not included in the Premium catalogue. This is different from Remote Play from your own PS5."
 sources:
+  - title: "Reported repeat Xbox activity-feed suspension"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/"
+    publisher: "GamesRadar+"
+    date: "Checked Dec 15, 2026"
+    tier: "secondary"
   - title: "Microsoft statement on incorrect Xbox suspensions after automatic achievement sharing"
     url: "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update"
     publisher: "Windows Central / Jez Corden"
@@ -228,6 +233,8 @@ Not at launch. Dexerto reports that Xbox's Matthew Ball confirmed no PC or brows
 ## Xbox achievement suspensions: Microsoft issued a fix
 
 **December 14 update:** A Microsoft spokesperson [told Windows Central](https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update) that Xbox incorrectly suspended some accounts after achievements with profanity in their names were automatically shared online. Microsoft said it had **issued a fix and begun removing the suspensions**. <span class="tag-confirmed">confirmed</span> (Microsoft statement to Windows Central) That does not mean every affected account has been restored. The statement concerns automatic sharing, not a rule against earning the achievement, and it is not a GTA VI patch announcement.
+
+**December 15 follow-up:** [GamesRadar+ reported](https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/) that The Verge reporter Tom Warren said he received another two-day Xbox activity-feed suspension after Microsoft's fix announcement. <span class="tag-reported">reported</span> (one firsthand account via GamesRadar+) Microsoft had not publicly addressed that follow-up when the outlet reported it. This does not establish a wider recurrence or a new cause.
 
 If you still see a restriction, sign in to [Xbox Enforcement History](https://support.xbox.com/en-US/help/family-online-safety/enforcement/enforcement-history) to check its status. Xbox says only some actions qualify for a [case review](https://support.xbox.com/en-US/help/family-online-safety/enforcement/how-to-submit-a-case-review); its customer support team does not have access to enforcement details. You do not need to know the achievement name or any story details to check your own account.
 
