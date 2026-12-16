@@ -5,11 +5,11 @@ shortTitle: "Jason and Lucia relationship"
 description: "Jason and Lucia's romance is optional and can fall apart, Rob Nelson says, but they stay partners in crime. Switching, marriage and ending claims, graded."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-26
-verified: 2026-11-26
+updated: 2026-12-17
+verified: 2026-12-17
 weight: 5
 tags: ["jason", "lucia", "story", "characters"]
-tldr: "Jason and Lucia start out wanting to be together, but **the romance is 'yours to keep or yours to lose'** (Rob Nelson to Edge). If it fades, **they stay partners in crime**. Nelson's November 25 Critical Hits interview names the relationship among the factors in the result, and Nelson would not say whether they can marry."
+tldr: "Jason and Lucia start out wanting to be together, but **the romance is 'yours to keep or yours to lose'** (Rob Nelson to Edge). If it fades, **they stay partners in crime**. Nelson's November 25 Critical Hits interview names the relationship among the factors in the result, and Nelson would not say whether they can marry. In a December 13 GamesRadar+ interview he calls centring an earnest love story 'a bit of a rebellious act. Which is actually very Grand Theft Auto.'"
 facts:
   - k: "Framing"
     v: "'A Bonnie and Clyde-type narrative' (Rockstar)"
@@ -37,6 +37,10 @@ faq:
   - q: "Do Jason and Lucia die at the end?"
     a: "This guide does not describe story outcomes. Do not treat old fan theories as evidence; the November 25 developer interview discusses multiple factors without supplying a complete outcome formula here."
 sources:
+  - title: "GTA 6's earnest love story is 'actually very Grand Theft Auto,' Rockstar boss says"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/"
+    publisher: "GamesRadar+ / Kaan Serin"
+    date: "Dec 13, 2026"
   - title: "Rob Nelson direct interview, Portuguese publication"
     url: "https://criticalhits.com.br/games/rob-nelson-da-rockstar-fala-a-critical-hits-sobre-o-tom-de-gta-6-os-dois-protagonistas-o-ritmo-da-campanha-e-os-finais/"
     publisher: "Critical Hits / Eric Arrache"
@@ -125,6 +129,10 @@ Rockstar has not shown it. The official bios treat the relationship as underway 
 | Relationship status can be checked in-game, alongside your bank balance | Nelson, Famitsu (via GTAVice.net, GameFront) | <span class="tag-confirmed">confirmed</span> |
 | "But what if these characters want something else?" (the story follows what they want, not just money) | Nelson, Edge | <span class="tag-confirmed">confirmed</span> |
 | Marriage: neither confirmed nor denied | Nelson, Edge preview | <span class="tag-reported">reported</span> (GTAVice.net summary) |
+| "Putting an earnest love story at the centre of it, in some ways, feels like a bit of a rebellious act. Which is actually very Grand Theft Auto." | Nelson, GamesRadar+ (Dec 13) | <span class="tag-confirmed">confirmed</span> |
+| Hopes players remember how the systems "complimented the narrative", with missions not overpaying so you have to use the open world | Nelson, GamesRadar+ (Dec 13) | <span class="tag-confirmed">confirmed</span> |
+
+**December 13 interview:** asked how you satirise a world that has gone beyond satire, [Nelson tells GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/) that the earnest love story was the answer: "Where was there for us to go?" On how he hopes the game is remembered, he points to the parts holding together, missions that do not pay too much so the open world stays the way you make money, and the pull between "selfishness versus selflessness" giving "some emotional resonance which we haven't maybe had in a GTA before". That is design intent. It is not a statement about endings, marriage or how the relationship is scored.
 
 ## How does the relationship system work?
 
