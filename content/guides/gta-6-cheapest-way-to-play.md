@@ -10,7 +10,7 @@ verified: 2026-12-16
 weight: 12
 heroImage: "jason-and-lucia-01"
 tags: ["guides", "buying", "xbox", "cloud", "performance"]
-tldr: "**GTA VI itself is not $10.** US Standard costs **$79.99**. If you already own a supported Xbox, cloud access may avoid buying newer hardware, but game ownership, eligible cloud access and region/device support still matter. A new Series S starts at **$499.99**, or **$579.98 with the game before tax**. Sony's listed refurbished PS5 Digital at **$499** gives a similar **$578.99** baseline. Prices checked November 16, 2026; stock and tax vary. The first discount we found is a $69.99 PS5 code at Woot, $10 below the US standard price (checked December 16)."
+tldr: "**GTA VI itself is not $10.** US Standard costs **$79.99**. If you already own a supported Xbox, cloud access may avoid buying newer hardware, but game ownership, eligible cloud access and region/device support still matter. A new Series S starts at **$499.99**, or **$579.98 with the game before tax**. Sony's listed refurbished PS5 Digital at **$499** gives a similar **$578.99** baseline. Prices checked November 16, 2026; stock and tax vary. The first discount we found was a $69.99 PS5 code at Woot, $10 below standard; that listing showed Sold Out on December 16, so plan around the standard price."
 facts:
   - k: "Console-free route"
     v: "2021+ Samsung TV, from Dec 8, 2026"
@@ -23,7 +23,7 @@ facts:
   - k: "Used prices"
     v: "Seller snapshots, not sold-price averages"
   - k: "First discount seen"
-    v: "$69.99 at Woot, reported Dec 12"
+    v: "$69.99 at Woot, reported Dec 12; sold out Dec 16"
 faq:
   - q: "Can I play GTA 6 for $10?"
     a: "Not from scratch. The US game costs $79.99 before any hardware or cloud access. A cheap streaming-hours pack is not a copy of GTA VI."
@@ -103,6 +103,10 @@ sources:
     publisher: "Woot"
     date: "Checked Dec 16, 2026"
     tier: "primary"
+  - title: "GTA 6 on PS5 just got its first price cut less than a month after release"
+    url: "https://www.tomsguide.com/gaming/playstation/gta-6-on-ps5-just-got-its-first-price-cut-less-than-a-month-after-release"
+    publisher: "Tom's Guide"
+    date: "Dec 16, 2026"
   - title: "First deal hits Grand Theft Auto VI on PS5, now nearly 15% off"
     url: "https://9to5toys.com/2026/12/12/first-deal-grand-theft-auto-vi-now-live-ps5/"
     publisher: "9to5Toys"
@@ -132,11 +136,11 @@ That does not make it the cheapest route for everyone. It needs a supported TV, 
 
 ## The game itself: the first discount
 
-Standard GTA VI held its **$79.99** US price through its first three weeks. The first reduction we found is **$69.99** for a PS5 digital code at [Woot](https://electronics.woot.com/offers/rockstar-gta6-ps5-digital-code-grand-theft-auto-vi-pla-0), checked **December 16**: 13% below the $79.99 reference price on the same listing, code only, with no case or disc. <span class="tag-confirmed">confirmed</span> (retailer listing)
+Standard GTA VI held its **$79.99** US price through its first three weeks. The first reduction we found was **$69.99** for a PS5 digital code at [Woot](https://electronics.woot.com/offers/rockstar-gta6-ps5-digital-code-grand-theft-auto-vi-pla-0): 13% below the $79.99 reference price on the same listing, code only, with no case or disc. <span class="tag-confirmed">confirmed</span> (retailer listing, December 16) The same listing then showed **Sold Out** when we rechecked it on the evening of December 16, so the $10 saving was not open to a new buyer at that point. It is the first discount the game got, not a price to count on.
 
-Two details matter more than the $10. Woot sends the redemption code as the **tracking number** of the purchase, in a shipment email that usually arrives one to two business days later, so the code is not instant and that email is the key. And a clearance offer can sell out or end without notice, so treat this as a dated snapshot rather than a standing price. [9to5Toys reported the offer on December 12](https://9to5toys.com/2026/12/12/first-deal-grand-theft-auto-vi-now-live-ps5/), and [The Verge called it the first discount on December 15](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale). <span class="tag-reported">reported</span>
+Two details matter more than the $10 if the offer returns. Woot sends the redemption code as the **tracking number** of the purchase, in a shipment email that usually arrives one to two business days later, so the code is not instant and that email is the key. And a clearance offer can sell out or end without notice; this one did, on the same day [Tom's Guide recommended it](https://www.tomsguide.com/gaming/playstation/gta-6-on-ps5-just-got-its-first-price-cut-less-than-a-month-after-release). <span class="tag-reported">reported</span> [9to5Toys reported the offer on December 12](https://9to5toys.com/2026/12/12/first-deal-grand-theft-auto-vi-now-live-ps5/), and [The Verge called it the first discount on December 15](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale).
 
-This does not change the advice below. $69.99 is still a $69.99 game, the listing is a US retailer's, and a saving on the game does not make an unnecessary console purchase cheap. The India PlayStation price further down is unaffected.
+This does not change the advice below. $69.99 was still a $69.99 game, the listing is a US retailer's, and a saving on the game does not make an unnecessary console purchase cheap. The India PlayStation price further down is unaffected.
 
 ## Buying hardware in the US: current baselines
 
