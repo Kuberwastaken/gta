@@ -9,7 +9,7 @@ updated: 2026-12-16
 verified: 2026-12-16
 weight: 3
 tags: ["music", "soundtrack"]
-tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced *Vice City Dreamin'* on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date or tracklist yet. Apple also lists a separate one-track Real Dimez single, **F**K THESE HOES**, dated December 14, 2026."
+tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced Vice City Dreamin' on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date or tracklist yet. Apple also lists a separate one-track Real Dimez single, F**K THESE HOES, dated December 14, 2026."
 facts:
   - k: "CircoLoco album"
     v: "Vice City Dreamin', March 2027 (announced)"
