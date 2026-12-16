@@ -5,11 +5,11 @@ shortTitle: "How long to beat"
 description: "Insider Gaming reports a roughly 50-hour GTA 6 story and estimates 200 hours for completionists. Neither is official or a measured player average."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-16
-verified: 2026-11-16
+updated: 2026-12-17
+verified: 2026-12-17
 weight: 5
 tags: ["guides", "story", "gameplay"]
-tldr: "Rockstar has published **no official runtime**. Insider Gaming reports **around 50 hours for the campaign** and estimates **around 200 for Platinum/Mythic completion**. Those are pre-release source claims, not measured player averages. Rob Nelson's reported 80-hour run included optional goals, so the figures do not describe the same route."
+tldr: "Rockstar has published **no official runtime**. Insider Gaming reports **around 50 hours for the campaign** and estimates **around 200 for Platinum/Mythic completion**. Those are pre-release source claims, not measured player averages. Rob Nelson's reported 80-hour run included optional goals, so the figures do not describe the same route. The fastest verified run so far is **21:38:06** on the speedrun.com Any% board, a routing floor rather than a typical playtime."
 facts:
   - k: "Official length"
     v: "Not announced"
@@ -21,16 +21,29 @@ facts:
     v: "~200 hours (Insider Gaming)"
   - k: "Mission count"
     v: "Nearly 100 (reported; unconfirmed)"
+  - k: "Fastest verified run"
+    v: "21:38:06 Any%, Dec 16"
   - k: "201-mission claim"
     v: "Rumour"
 faq:
   - q: "How many hours is GTA 6?"
     a: "No official runtime is published. Insider Gaming reports around 50 hours for the story and estimates around 200 for Platinum/Mythic completion. Rob Nelson's reported 80-hour run included optional goals; none is a measured first-time-player average."
+  - q: "What is the fastest GTA 6 completion?"
+    a: "The speedrun.com Any% leaderboard lists a verified run of 21:38:06, set and verified on December 16, 2026, the first completion under 24 hours. Any% means finishing the story by any route with side content ignored, so it is a floor set by routing and skips, not a typical playtime. The next two runs on the board are 24:41:58 and 29:48:04."
   - q: "How many missions are in GTA 6?"
     a: "Rockstar has published no mission count. Insider Gaming reports nearly 100 missions across five chapters. That is unconfirmed, as is the older 201-mission claim covered by Forbes."
   - q: "Is GTA 6 longer than GTA 5?"
     a: "Rockstar has not compared runtimes. It has compared maps: about twice GTA V's size by Rockstar's statements to press, which says nothing reliable about story length."
 sources:
+  - title: "Grand Theft Auto VI Any% leaderboard"
+    url: "https://www.speedrun.com/gtavi?h=any&x=vdowg91k"
+    publisher: "speedrun.com"
+    date: "Checked Dec 17, 2026"
+    tier: "primary"
+  - title: "GTA 6 Has Already Been Beaten in Under 24 Hours"
+    url: "https://in.ign.com/grand-theft-auto-vi/279834/gta-6-has-already-beaten-in-under-24-hours"
+    publisher: "IGN / Rhiannon Bevan"
+    date: "Dec 16, 2026"
   - title: "How Long Will It Take to Complete GTA 6? Platinum Trophy & Mythic Achievement Time Explained"
     url: "https://insider-gaming.com/how-long-to-complete-gta/"
     publisher: "Insider Gaming (Tom Henderson)"
@@ -107,3 +120,9 @@ The relationship adds its own track. Partner activities raise Jason and Lucia's 
 Rockstar has compared map size, not runtime. A map twice GTA V's size doesn't mean a story twice as long, and Rockstar has given no mission count to compare against either game.
 
 Before your first session, read [[guides/gta-6-tips-before-you-start|tips before you start]]; quick answers are in the [[guides/gta-6-faq|GTA 6 FAQ]], and the rest of launch prep is in the [[guides/index|guides hub]].
+
+## How fast has GTA 6 been beaten?
+
+**December 17 source check:** the [speedrun.com leaderboard for the game](https://www.speedrun.com/gtavi?h=any&x=vdowg91k) lists a verified **Any%** run of **21:38:06**, dated December 16 and verified the same day: the first completion under 24 hours. <span class="tag-confirmed">confirmed</span> (leaderboard entry) [IGN reported the run](https://in.ign.com/grand-theft-auto-vi/279834/gta-6-has-already-beaten-in-under-24-hours) the same day, naming the runner as **English_Ben**, who streamed it on Twitch, and putting the time at 21:38:14. The moderators have since retimed it, and the two runs behind it too: IGN's 24:44:02 now reads 24:41:58 on the board, with a third at 29:48:04. <span class="tag-reported">reported</span> (runner name and route detail)
+
+Any% means finishing the story by any route with side content ignored. That makes it a floor set by routing and skips, not a typical playtime. It does not revise the roughly 50-hour campaign report above, and it is not a first-time-player average. For scale, GTA V's Any% record has had years of route work behind it and sits at 5:36:54. The board lists no 100% category yet.
