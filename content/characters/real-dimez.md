@@ -5,8 +5,8 @@ shortTitle: "Real Dimez"
 description: "Real Dimez are Bae-Luxe and Roxy, GTA 6's rap duo signed to Only Raw Records five years after a hit with DWNPLY. Their bio, pull quotes and stated influences."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-24
-verified: 2026-11-24
+updated: 2026-12-16
+verified: 2026-12-16
 weight: 24
 tags: ["characters", "music", "vice-city", "phone"]
 tldr: "Real Dimez are **Bae-Luxe and Roxy**, high school friends who turned shaking down local dealers into **rap tracks and a social media following**. An early single with **DWNPLY** made them; five years later they are **signed to Only Raw Records**. Dazed says their story runs partly through **in-game viral posts**."
@@ -25,6 +25,8 @@ facts:
     v: "Trailer 2 bios (May 6, 2025)"
   - k: "Voice actors"
     v: "Hood Brat; Krissy Celess (confirmed)"
+  - k: "Single released"
+    v: "F**K THESE HOES, Dec 14, 2026 (Apple)"
 faq:
   - q: "Who are Real Dimez in GTA 6?"
     a: "A rap duo, Bae-Luxe and Roxy, friends since high school. They are signed to Only Raw Records, run by Dre'Quan Priest and Boobie Ike."
@@ -40,6 +42,19 @@ sources:
     publisher: "Rockstar Games"
     date: "Checked Nov 24, 2026"
     tier: "primary"
+  - title: "F**K THESE HOES - Single, Real Dimez"
+    url: "https://music.apple.com/us/album/f-k-these-hoes-single/6845298935"
+    publisher: "Apple Music catalogue"
+    date: "Released Dec 14, 2026; checked Dec 16"
+    tier: "primary"
+  - title: "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg"
+    url: "https://in.ign.com/grand-theft-auto-vi/279796/rockstar-releases-gta-6s-nsfw-real-dimez-song-with-a-fun-easter-egg-that-makes-one-version-of-the-ly"
+    publisher: "IGN / Rhiannon Bevan"
+    date: "Dec 16, 2026"
+  - title: "Fan-favourite rap song from Grand Theft Auto 6 officially released"
+    url: "https://www.independent.co.uk/bulletin/culture/grand-theft-auto-vi-real-dimez-b3103899.html"
+    publisher: "The Independent / Greg Evans"
+    date: "Dec 16, 2026"
   - title: "Grand Theft Auto VI official credits"
     url: "https://www.rockstargames.com/VI/credits"
     publisher: "Rockstar Games"
@@ -110,6 +125,10 @@ Real Dimez are why outlets disagree. PCGamesN's guide has said Rockstar confirme
 ## Who voices Real Dimez?
 
 [Rockstar's official credits](https://www.rockstargames.com/VI/credits) name **Hood Brat** as Bae-Luxe and **Krissy Celess** as Roxy Rashad. <span class="tag-confirmed">confirmed</span> This replaces the pre-launch unknown on this page. See [[characters/gta-6-voice-actors-and-cast|voice actors and cast]].
+
+## Is their single out on streaming?
+
+**December 16 check:** Apple's catalogue lists a one-track single, **F\*\*K THESE HOES** by Real Dimez, dated **December 14, 2026**, credited to Only Raw Records and filed under the same Apple artist entry as their Cooties (Remix). <span class="tag-confirmed">confirmed</span> (Apple catalogue entry) [IGN](https://in.ign.com/grand-theft-auto-vi/279796/rockstar-releases-gta-6s-nsfw-real-dimez-song-with-a-fun-easter-egg-that-makes-one-version-of-the-ly) and [The Independent](https://www.independent.co.uk/bulletin/culture/grand-theft-auto-vi-real-dimez-b3103899.html) report it as Rockstar's release and note the credits list Jason Duval as creative director and lyricist, with Dre'Quan Priest as producer. <span class="tag-reported">reported</span> No Rockstar announcement was posted at our check, and The Independent says it is not on Spotify yet. The song itself and the streaming details are on [[music/gta-6-soundtrack-album|the album page]].
 
 ## Open questions
 

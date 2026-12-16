@@ -5,11 +5,11 @@ shortTitle: "The Album (soundtrack)"
 description: "Rockstar lists 57 GTA VI Deluxe Album tracks. Compare the list with four reported iTunes exclusives, the Justice score and the March 2027 CircoLoco album."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-09
-verified: 2026-12-09
+updated: 2026-12-16
+verified: 2026-12-16
 weight: 3
 tags: ["music", "soundtrack"]
-tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced *Vice City Dreamin'* on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date or tracklist yet."
+tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced *Vice City Dreamin'* on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date or tracklist yet. Apple also lists a separate one-track Real Dimez single, **F**K THESE HOES**, dated December 14, 2026."
 facts:
   - k: "CircoLoco album"
     v: "Vice City Dreamin', March 2027 (announced)"
@@ -23,6 +23,8 @@ facts:
     v: "September 17, 2026"
   - k: "Official singles"
     v: "10"
+  - k: "Real Dimez single"
+    v: "F**K THESE HOES, Dec 14, 2026"
   - k: "Formats"
     v: "Digital, CD, standard and exclusive vinyl"
 faq:
@@ -38,6 +40,8 @@ faq:
     a: "Yes, one announced. CircoLoco Records, the label Rockstar runs with the Ibiza club brand, announced Vice City Dreamin' on December 4, 2026: a compilation of the CircoLoco Records Radio music from the game, due in March 2027. No exact date, tracklist or physical edition has been announced. One track, Addicted by Larry Latenight, is out now and pre-saves are open."
   - q: "How many songs are on GTA 6: The Album?"
     a: "Rockstar lists 34 original tracks plus 23 Deluxe additions, for 57. Billboard reports four more iTunes-exclusive songs on November 24, for 61; the Rockstar page and US Apple Deluxe listing checked here still show 57. We have not verified the specific 61-track storefront offer."
+  - q: "Has Rockstar released the Real Dimez song?"
+    a: "Apple's catalogue lists a one-track single, F**K THESE HOES by Real Dimez, dated December 14, 2026 and credited to Only Raw Records, the in-game label. IGN and The Independent report it as Rockstar's release and note that the credits list Jason Duval as creative director and lyricist. Rockstar has not posted an announcement we could find, and The Independent says it is not on Spotify yet."
   - q: "Is Dua Lipa on the GTA 6 soundtrack?"
     a: "Yes. Rockstar's current music page lists Go Easy by Dua Lipa on the 34-track Album. This is now first-party confirmation, not just the earlier packaging report."
   - q: "Is the GTA 6 album the same as the radio?"
@@ -45,6 +49,19 @@ faq:
   - q: "Is there a physical GTA 6 soundtrack?"
     a: "Yes. Rockstar lists CD and vinyl formats. This is a format summary, not a current stock, price or shipping check. Several outlets noted the irony that the album gets physical formats while the game's boxed edition has no disc."
 sources:
+  - title: "F**K THESE HOES - Single, Real Dimez"
+    url: "https://music.apple.com/us/album/f-k-these-hoes-single/6845298935"
+    publisher: "Apple Music catalogue"
+    date: "Released Dec 14, 2026; checked Dec 16"
+    tier: "primary"
+  - title: "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon"
+    url: "https://in.ign.com/grand-theft-auto-vi/279796/rockstar-releases-gta-6s-nsfw-real-dimez-song-with-a-fun-easter-egg-that-makes-one-version-of-the-ly"
+    publisher: "IGN / Rhiannon Bevan"
+    date: "Dec 16, 2026"
+  - title: "Fan-favourite rap song from Grand Theft Auto 6 officially released"
+    url: "https://www.independent.co.uk/bulletin/culture/grand-theft-auto-vi-real-dimez-b3103899.html"
+    publisher: "The Independent / Greg Evans"
+    date: "Dec 16, 2026"
   - title: "Vice City Dreamin' album announcement"
     url: "https://nitter.gq/CircolocoRecs/status/2128866921428726064"
     publisher: "CircoLoco Records (@CircolocoRecs), December 4, 2026 post, read through a public mirror"
@@ -340,3 +357,9 @@ Spotify's [November 20 announcement](https://newsroom.spotify.com/2026-11-20/gra
 - [Open the linked Grand Theft Auto Official Playlist](https://open.spotify.com/playlist/37i9dQZF1DX6RSJAsEDz7H), which we opened and checked on November 22. It mixes music beyond an individual Album edition, so its playlist length is not the Album's track count.
 
 The announcement does not list the 33 markets. We have not verified availability for every country, account or subscription tier. A live playlist can change; no fixed playlist runtime or song count is promised here. The December 11 [[music/gta-6-justice-score|score album]] remains a separate release, even though some score singles are already available.
+
+## Was the Real Dimez song released on streaming?
+
+**December 16 source check:** Apple's own catalogue lists a one-track single, **F\*\*K THESE HOES** by **Real Dimez**, dated **December 14, 2026**: explicit, 2 minutes 6 seconds, credited to **Only Raw Records**, the in-game label. <span class="tag-confirmed">confirmed</span> (Apple catalogue entry) It is filed under the same Apple artist entry that carries the duo's **Cooties (Remix)** from *GTAVI: The Album*, not a same-name upload. [IGN](https://in.ign.com/grand-theft-auto-vi/279796/rockstar-releases-gta-6s-nsfw-real-dimez-song-with-a-fun-easter-egg-that-makes-one-version-of-the-ly) and [The Independent](https://www.independent.co.uk/bulletin/culture/grand-theft-auto-vi-real-dimez-b3103899.html) report it as Rockstar's own release, and both describe the credits: Bae-Luxe and Roxy Rashad as the performers, **Jason Duval as creative director and lyricist**, Dre'Quan Priest as producer. <span class="tag-reported">reported</span>
+
+The song is the one the duo record in the record-label side-quest, where the player picks between two sets of lyrics. The released cut is one of those two versions, which is what the outlets mean by canonising a lyric; we have not compared the audio against both in-game variants. There is no Rockstar Newswire post or music-page entry for the single at this check, and The Independent reports it is not on Spotify yet. That makes it a streaming release, not a new Album edition, a score track or a game patch. The duo's profile is at [[characters/real-dimez|Real Dimez]].
