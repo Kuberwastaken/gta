@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-15
-verified: 2026-12-15
+updated: 2026-12-16
+verified: 2026-12-16
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -52,6 +52,11 @@ sources:
     url: "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md"
     publisher: "GitHub DMCA archive; notice filed in Take-Two's name"
     date: "Dec 1, 2026; checked Dec 12"
+    tier: "primary"
+  - title: "December 15 takedown notice naming 12 repositories"
+    url: "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md"
+    publisher: "GitHub DMCA archive; notice filed in Take-Two's name"
+    date: "Dec 15, 2026; checked Dec 16"
     tier: "primary"
   - title: "PC Gamer's reading of the commercial-release wording"
     url: "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
@@ -183,6 +188,14 @@ This record does not authenticate the separate private CGBJ footage claim above,
 **December 12 source check:** [A December 1 notice published by GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md), filed in Take-Two's name, refers to a future commercial release while describing an unofficial PC build. Other notices in the same batch use the same wording. <span class="tag-confirmed">confirmed</span> (published wording, not an independently verified legal allegation)
 
 [PC Gamer](https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/) reads that as confirmation that Take-Two intends to sell a PC edition. The PC context makes that a reasonable reading, but the notice is not a product announcement. It gives no date, store, price or specs, and it does not confirm GamesBeat's Q1 2027 report. [Rockstar's public out-now page](https://www.rockstargames.com/VI/out-now), rechecked December 12, still lists PS5 and Xbox Series X|S.
+
+## What does the December 15 takedown add?
+
+**December 16 source check:** [a December 15 notice in GitHub's DMCA archive](https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md), filed in Take-Two's name, asks GitHub to disable **12 named repositories and all their forks**. Two are described as carrying more than **1,600** and more than **500** forks. <span class="tag-confirmed">confirmed</span> (published notice; the fork counts are the notice's own)
+
+The filing argues that telling users to bring their own game files does not separate a project from the leak, because the files a user must supply are the unauthorised console builds. It says third parties have been decompiling, translating and recompiling leaked Xbox and PlayStation 5 builds into a working PC version since about November 20, and it cites the DMCA's anti-circumvention section alongside reproduction and derivative-work claims. GitHub's page carries its standard annotation that it processed the notice on allegations of secondary infringement. <span class="tag-reported">reported</span> (submitter's allegations, not an adjudicated finding)
+
+This is still not a Rockstar announcement. It does not give a PC date, store or price, does not establish that every unofficial project is gone, and says nothing about whether any build is playable, stable or safe. We link GitHub's legal archive rather than the targeted code. [Rockstar's out-now page](https://www.rockstargames.com/VI/out-now), rechecked December 16, still lists PS5 and Xbox Series X|S.
 
 ## What do the December 9 Steam backend listings mean?
 
