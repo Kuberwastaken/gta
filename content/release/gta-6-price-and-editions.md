@@ -107,6 +107,10 @@ sources:
     url: "https://sea.mashable.com/games/57581/gta-6-ultimate-edition-clothes-keep-getting-removed-by-a-popular-xbox-feature"
     publisher: "Mashable SEA"
     date: "Dec 16, 2026"
+  - title: "GTA 6 Xbox Quick Resume bug removes Ultimate Edition items, players report"
+    url: "https://www.notebookcheck.net/GTA-6-Xbox-Quick-Resume-bug-removes-Ultimate-Edition-items-players-report.1480472.0.html"
+    publisher: "Notebookcheck"
+    date: "Dec 16, 2026"
   - title: "'GTA 6' Ultimate Edition: Everything Included"
     url: "https://www.itechpost.com/articles/237780/20261111/gta-6-ultimate-edition-everything-included-whether-its-worth-pre-order.htm"
     publisher: "iTech Post"
@@ -198,7 +202,7 @@ PC Gamer says the **main-menu store shows the individual bonus entries after mis
 
 The guides differ on a few labels and how much detail they give. PC Gamer calls the motorcycle **Dinka Endura**, while GameSpot calls it **Enduro**; this page does not settle the model spelling from those conflicting accounts. GameSpot's pistol paragraph also gives mixed timing, so the separate Jason/Chapter 1 and Lucia/Chapter 2 timing above follows PC Gamer and VGC. Chapter-only access warnings are attributed guide reports, not an independently tested recovery route if you have already passed them.
 
-**December 16 note: Xbox Quick Resume and missing Ultimate items.** [Mashable reports](https://sea.mashable.com/games/57581/gta-6-ultimate-edition-clothes-keep-getting-removed-by-a-popular-xbox-feature) that several players on Reddit say resuming GTA 6 from Xbox Quick Resume leaves Ultimate Edition clothes and vehicles missing until the game is restarted. <span class="tag-reported">reported</span> (player posts relayed by one outlet; the reporter plays on PS5 and had not reproduced it, and neither Microsoft nor Rockstar has commented) If items vanish this way, quit the game from the Xbox guide and relaunch before assuming anything is lost, and do not buy an upgrade again. Mashable also notes Xbox lets you switch Quick Resume off for a single game, which avoids the resume path entirely. This is separate from the chapter unlocks above.
+**December 16 note: Xbox Quick Resume and missing Ultimate items.** Players on Xbox Series X|S report that resuming GTA 6 from Quick Resume can leave Ultimate Edition content missing: clothes, weapons and vehicles, plus the hair salons, customisation garages and premium shops tied to the edition, which can drop off the map and stay unusable even when a player stands outside them. Some exclusive vehicles stay listed in the in-game app but cannot be delivered. [Mashable](https://sea.mashable.com/games/57581/gta-6-ultimate-edition-clothes-keep-getting-removed-by-a-popular-xbox-feature) and [Notebookcheck](https://www.notebookcheck.net/GTA-6-Xbox-Quick-Resume-bug-removes-Ultimate-Edition-items-players-report.1480472.0.html) both report the complaints from player posts. <span class="tag-reported">reported</span> (player reports relayed by two outlets; neither Rockstar nor Microsoft has confirmed a link to Quick Resume, and Mashable's reporter had not reproduced it) A complete quit and relaunch restores the items for some players but not all, per Notebookcheck, so do not count on a restart and do not buy an upgrade again. Xbox lets you switch Quick Resume off for a single game, which avoids the resume path entirely, and Rockstar's December 8 patch notes do not mention the issue. This is separate from the chapter unlocks above.
 
 These are **Ultimate bonuses**, separate from the [[release/gta-6-pre-order-bonuses|Vintage Vice City Pack and GTA+ offer]]. A store entitlement, a chapter unlock and collecting an item are different steps. Do not buy the game or upgrade again merely because a later reward is not visible yet.
 
