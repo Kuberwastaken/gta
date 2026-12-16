@@ -197,6 +197,8 @@ The filing argues that telling users to bring their own game files does not sepa
 
 This is still not a Rockstar announcement. It does not give a PC date, store or price, does not establish that every unofficial project is gone, and says nothing about whether any build is playable, stable or safe. We link GitHub's legal archive rather than the targeted code. [Rockstar's out-now page](https://www.rockstargames.com/VI/out-now), rechecked December 16, still lists PS5 and Xbox Series X|S.
 
+**December 16 status check:** all 12 named repositories now return GitHub's legal-block response to an API request, including one that redirects to a renamed copy before reporting the block. <span class="tag-confirmed">confirmed</span> (our own check of each named repository, not a GitHub statement) That shows the request was acted on for the repositories it named. It does not show that unnamed projects are gone, that mirrors or copies elsewhere have stopped, or that no further filing will follow. It also says nothing about the software's quality or safety, which we have not tested.
+
 ## What do the December 9 Steam backend listings mean?
 
 **December 9 source check:** [Insider Gaming's Grant Taylor-Hill](https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/) reports that players noticed **more than 30 blank ValveTestApp entries** appear under Rockstar North on Steam's backend that day, two of them apparently linked to Grand Theft Auto IV, and that some have read it as a sign of an imminent GTA VI PC reveal, possibly at The Game Awards. <span class="tag-rumour">rumour</span> The outlet calls the PC reading "mostly conjecture" and notes the entries are unnamed internal placeholders that do not have to be publicly identifiable.
