@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-16
-verified: 2026-12-16
+updated: 2026-12-18
+verified: 2026-12-18
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -39,6 +39,10 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "Nexus Mods has a message for GTA 6's eager modding community: chill"
+    url: "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/"
+    publisher: "GameSpot"
+    date: "Dec 18, 2026"
   - title: "Bitdefender research on malware posing as a GTA VI PC port"
     url: "https://www.bitdefender.com/en-us/blog/hotforsecurity/gta-vi-pc-port-github-malware"
     publisher: "Bitdefender"
@@ -198,6 +202,14 @@ The filing argues that telling users to bring their own game files does not sepa
 This is still not a Rockstar announcement. It does not give a PC date, store or price, does not establish that every unofficial project is gone, and says nothing about whether any build is playable, stable or safe. We link GitHub's legal archive rather than the targeted code. [Rockstar's out-now page](https://www.rockstargames.com/VI/out-now), rechecked December 16, still lists PS5 and Xbox Series X|S.
 
 **December 16 status check:** all 12 named repositories now return GitHub's legal-block response to an API request, including one that redirects to a renamed copy before reporting the block. <span class="tag-confirmed">confirmed</span> (our own check of each named repository, not a GitHub statement) That shows the request was acted on for the repositories it named. It does not show that unnamed projects are gone, that mirrors or copies elsewhere have stopped, or that no further filing will follow. It also says nothing about the software's quality or safety, which we have not tested.
+
+## What do the big mod sites say about the unofficial ports?
+
+**December 18 source check:** [Nexus Mods](https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/), the largest PC mod repository, published a statement reported by GameSpot on December 18 telling members to wait for the official PC version. <span class="tag-reported">reported</span> (Nexus Mods statement, via GameSpot)
+
+The statement says videos and posts claiming GTA 6 is already running on PC are unofficial and based on leaked console files, that Take-Two has already had some of those projects removed from GitHub, and that Nexus will host mods for the official release rather than for unofficial ports. It also points to Rockstar's mod guidelines, which the studio can change at any time, and to warnings from cybersecurity firms that port downloads carry infostealers, trojans and backdoors.
+
+That is a moderation policy from a third-party site, not a Rockstar or Take-Two statement, and it does not change the PC status: no announcement, no date, no store page. It does mean the largest mod host is telling people to stay away from the leaked builds, which is consistent with the malware warnings above and the December 15 takedown.
 
 ## What do the December 9 Steam backend listings mean?
 

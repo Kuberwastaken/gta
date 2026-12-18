@@ -5,12 +5,16 @@ shortTitle: "Sales and pre-orders"
 description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea about 61.4M at 25 days, plus company day-one figures and retail charts."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-17
-verified: 2026-12-17
+updated: 2026-12-18
+verified: 2026-12-18
 weight: 16
 tags: ["release", "sales", "take-two"]
 tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Its **December 15 post** puts **61.4M copies and about $5.4B**. Circana's December 17 November report, via The Verge and VGC, calls it the **biggest US launch by dollar sales** and the best-selling game to date on both PS5 and Xbox Series. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
 facts:
+  - k: "Newzoo console ranking"
+    v: "No. 1 by monthly active users and revenue in November (Dec 17)"
+  - k: "Ampere switching finding"
+    v: "Most migrating players kept playing both games (Dec 17)"
   - k: "US launch record"
     v: "Biggest US launch by dollar sales (Circana, Dec 17)"
   - k: "US physical retail"
@@ -93,6 +97,15 @@ faq:
   - q: "Did Take-Two's stock go up because of GTA 6?"
     a: "Shares rose about 8% after the Nov 9 report, even though quarterly bookings fell 18% and missed Take-Two's own guidance."
 sources:
+  - title: "Is GTA VI stealing players or sharing them?"
+    url: "https://ampereanalysis.com/insight/is-gta-vi-stealing-players-or-sharing-them"
+    publisher: "Ampere Analysis"
+    date: "Dec 17, 2026"
+    tier: "primary"
+  - title: "GTA VI tops console charts as Fortnite takes PC crown, Newzoo data says"
+    url: "https://gamesbeat.com/gta-vi-tops-console-charts-as-fortnite-takes-pc-crown-newzoo-data-says/"
+    publisher: "GamesBeat"
+    date: "Dec 17, 2026"
   - title: "GTA VI had the biggest game launch in US history"
     url: "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us"
     publisher: "The Verge / Andrew Webster, citing Circana"
@@ -405,6 +418,31 @@ Here, **physical means a boxed retail product**, even though GTA VI's box contai
 The month around it: US video game spending reached a November record of **$7.14 billion, up 31%** year on year, above the previous November high of $6.97 billion in 2020, the month the PS5 and Xbox Series launched in a pandemic. Hardware rose **56% to $1.1 billion**, with Switch 2 leading both units and dollars. *The Legend of Zelda: Ocarina of Time*'s remake was November's No. 2 game and GTA V ninth. Those are Circana analyst Mat Piscatella's own posts as quoted by both outlets; Bloomberg's summary of the same briefing used $7.13 billion, so treat the exact total as reported rather than settled, and Circana's own monthly chart page still showed September data at our check.
 
 **Scope limits.** US only, dollar sales, November calendar month. This is not a global figure, not a unit count, and not comparable with Take-Two's $3.79 billion day-one worldwide estimate above. "Best-selling on PS5 and Xbox Series" is a lifetime platform ranking in that US tracking, not a copy total.
+
+## Where did GTA 6's players come from?
+
+**December 18 source check:** [Ampere Analysis's December 17 insight](https://ampereanalysis.com/insight/is-gta-vi-stealing-players-or-sharing-them) looks at which games GTA VI's players came from, and finds that across most of its largest source audiences people were **more likely to keep playing both games than to switch exclusively**. <span class="tag-reported">reported</span> (Ampere Games Title Analytics)
+
+| Ampere finding | Number |
+| --- | --- |
+| Fortnite players on PS and Xbox in October who then played GTA VI in November | 10.3 million |
+| Of those, still playing Fortnite in November | 8.3 million |
+| Of those, stopped playing Fortnite that month | About 2 million |
+| Share of migrating players still active in both games, for Call of Duty HQ, EA Sports FC 27 and NBA 2K27 | About 80% |
+| Share of migrating Minecraft players who switched rather than played both | 53% |
+| Same figure for Roblox players | 27% |
+
+Minecraft was the largest source of players who switched exclusively, which Ampere calls surprising given how much audience overlap other titles had. The 26-point gap between Minecraft and Roblox, two similar sandbox games, is Ampere's argument that genre alone does not predict how a launch takes players from a rival.
+
+This is panel tracking of console accounts, not a census, and "switched" means Ampere did not see that account play the other game in November, which is not the same as quitting it.
+
+## What does Newzoo's November ranking show?
+
+**December 18 source check:** [GamesBeat reports Newzoo's November data](https://gamesbeat.com/gta-vi-tops-console-charts-as-fortnite-takes-pc-crown-newzoo-data-says/): GTA VI **topped the global console charts for both monthly active users and revenue** in November, with only 12 days on sale, and also leads Newzoo's new-games revenue ranking for January to November. <span class="tag-reported">reported</span> (Newzoo data, via GamesBeat)
+
+The rest of the console top 10 by monthly active users stayed in almost the same order as October, each moving down one place: Fortnite second, then Roblox and Call of Duty HQ. Newzoo's own quote in the report is that "November belonged to one launch on console".
+
+That is a ranking from panel data, not a player count, and it does not measure copies sold. It sits alongside the unit estimates above rather than replacing them.
 
 ## What did GTA VI earn at UK boxed retail?
 
