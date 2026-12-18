@@ -5,11 +5,11 @@ shortTitle: "News"
 description: "Dated GTA 6 news before the Nov 19, 2026 launch: pre-load at 212 GB, update 1.002, Take-Two Q2 earnings, the Collector's Box map leak and 39 new screenshots."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-18
-verified: 2026-11-18
+updated: 2026-12-18
+verified: 2026-12-18
 weight: 1
 tags: ["news", "release", "leaks"]
-tldr: "**The phased GTA VI launch has begun in New Zealand**, with player interviews and independent console tests now available. Start with the [[news/2026-11-18-gta-6-new-zealand-launch-first-player-reports|spoiler-free launch report]], then check your own store countdown. Earlier launch-week reporting remains below."
+tldr: "**r/GirlsGTA passed 800,000 members by December 18**, the clearest signal that GTA VI brought new women players into the series. Start with the [[news/2026-12-18-gta-6-women-players-and-girlsgta|audience report on what the numbers do and do not show]], then the [[news/2026-11-18-gta-6-new-zealand-launch-first-player-reports|spoiler-free launch report]]. Earlier launch-week reporting remains below."
 sources:
   - title: "Take-Two Q2 FY2027 earnings release (8-K)"
     url: "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026072175/ttwo2q27earningsrelease.htm"
@@ -35,7 +35,11 @@ Yes. The 2027 slip rumours are graded debunked in the [[leaks/gta-6-another-dela
 
 Grades follow [[about/how-we-grade|how we grade]]: confirmed for Rockstar, Take-Two, Sony or Microsoft, reported for credible press, rumour for leaks and insiders. The [[leaks/index|leaks ledger]] tracks every notable claim since 2022. We describe leaks and never link to leaked material.
 
-## Latest: launch begins, November 18
+## Latest: who is playing, December 18
+
+[[news/2026-12-18-gta-6-women-players-and-girlsgta|Women players, r/GirlsGTA and the polling]]: the subreddit's member count checked directly, the Economist/YouGov numbers on who has played, the Guardian's interviews, and the one feature Rockstar confirmed it removed.
+
+## Earlier: launch begins, November 18
 
 [[news/2026-11-18-gta-6-new-zealand-launch-first-player-reports|First player reports and launch checks]], with named New Zealand interviews, original community provenance, measured Xbox results and practical settings. No story outcomes or new mission details.
 

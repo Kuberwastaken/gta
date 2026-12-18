@@ -5,8 +5,8 @@ shortTitle: "First female protagonist?"
 description: "Lucia is GTA's first non-optional female lead and the first woman to headline a 3D-era mainline GTA. GTA (1997) and GTA 2 on GBC offered female picks first."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-15
-verified: 2026-11-15
+updated: 2026-12-18
+verified: 2026-12-18
 weight: 6
 tags: ["lucia", "characters", "story", "debunked"]
 tldr: "Mostly yes, with one caveat. Lucia Caminos is **the series' first non-optional female protagonist** and the first woman to lead a 3D-era mainline GTA. She is **not** the first playable woman: the original **GTA (1997)** and **GTA 2 on Game Boy Color** offered selectable female characters, and GTA Online lets you create a female avatar."
@@ -82,6 +82,8 @@ related: ["characters/lucia-caminos", "characters/jason-and-lucia-relationship",
 Lucia Caminos is GTA's first non-optional female protagonist and the first woman to lead a 3D-era mainline GTA. She is not the first woman you could play as: the original Grand Theft Auto (1997) and GTA 2 on Game Boy Color let you pick female characters, and GTA Online lets you build a female avatar.
 
 The wording we use: Lucia is "the first female protagonist of a 3D-era mainline GTA, and the series' first non-optional female lead."
+
+For how that has played out with players, including the growth of r/GirlsGTA and the polling on who has played, see the [[news/2026-12-18-gta-6-women-players-and-girlsgta|December 18 audience report]].
 
 ## Which "first" claims hold up?
 
