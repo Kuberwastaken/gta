@@ -11,6 +11,8 @@ weight: 16
 tags: ["release", "sales", "take-two"]
 tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Its **December 15 post** puts **61.4M copies and about $5.4B**. Circana's December 17 November report, via The Verge and VGC, calls it the **biggest US launch by dollar sales** and the best-selling game to date on both PS5 and Xbox Series. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
 facts:
+  - k: "Share of players' gaming time, week three"
+    v: "55% (Open World, Dec 18)"
   - k: "Newzoo console ranking"
     v: "No. 1 by monthly active users and revenue in November (Dec 17)"
   - k: "Ampere switching finding"
@@ -97,6 +99,10 @@ faq:
   - q: "Did Take-Two's stock go up because of GTA 6?"
     a: "Shares rose about 8% after the Nov 9 report, even though quarterly bookings fell 18% and missed Take-Two's own guidance."
 sources:
+  - title: "GTA 6 still accounts for 55% of players' gaming time three weeks after launch"
+    url: "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data"
+    publisher: "GamesIndustry.biz"
+    date: "Dec 18, 2026"
   - title: "Is GTA VI stealing players or sharing them?"
     url: "https://ampereanalysis.com/insight/is-gta-vi-stealing-players-or-sharing-them"
     publisher: "Ampere Analysis"
@@ -443,6 +449,25 @@ This is panel tracking of console accounts, not a census, and "switched" means A
 The rest of the console top 10 by monthly active users stayed in almost the same order as October, each moving down one place: Fortnite second, then Roblox and Call of Duty HQ. Newzoo's own quote in the report is that "November belonged to one launch on console".
 
 That is a ranking from panel data, not a player count, and it does not measure copies sold. It sits alongside the unit estimates above rather than replacing them.
+
+## How much of players' time does GTA 6 still take?
+
+**December 18 source check:** [GamesIndustry.biz reports follow-up research from consultancy Open World](https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data), which tracked **22,585 GTA 6 players** with recorded pre-launch play across **30 games** between November 18 and December 8. <span class="tag-reported">reported</span> (Open World data, via GamesIndustry.biz)
+
+| Open World finding | Number |
+| --- | --- |
+| GTA 6's share of its players' total gaming time, three weeks in | 55% |
+| Fall in those players' overall gaming hours against pre-launch | 39% |
+| Pre-launch hours rival games won back, on average | 44% |
+| Median game's hours among GTA 6 launch-week players | 42% of pre-launch |
+| Rainbow Six Siege | 99% of its hours, with about two-thirds of its weekly audience |
+| Fortnite | Won back almost 46% of the players it lost |
+| Call of Duty | 25% of pre-launch hours, despite new content |
+| The Division 2 | 30% |
+
+Two details keep this from being a simple "GTA 6 is eating the industry" story. Playtime rose in 26 of the 30 tracked games two and three weeks after launch, so the recovery is real, just slow. And Fortnite's mini-season rebound did not last: Open World says its daily audience by the following weekend was nearly half what it was on finale day, December 5.
+
+This is a panel of players who had logged play in the tracked games before launch, not a sample of all players, and hours are not copies sold. It measures who kept playing what, which is a different question from the sales estimates above.
 
 ## What did GTA VI earn at UK boxed retail?
 
