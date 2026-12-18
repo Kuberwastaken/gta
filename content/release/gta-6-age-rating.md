@@ -5,8 +5,8 @@ shortTitle: "Age rating"
 description: "GTA 6 is rated ESRB M (Mature 17+), PEGI 18, CERO Z, R18+ in Australia, 19+ in Korea and 21+ in Saudi Arabia and the UAE. Descriptors and the deleted PEGI text."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-10
-verified: 2026-12-10
+updated: 2026-12-18
+verified: 2026-12-18
 weight: 13
 tags: ["release", "rating"]
 tldr: "GTA 6 is rated **ESRB M (Mature 17+)** in North America and **PEGI 18** in Europe, 18+ in Germany, Japan, Australia and Brazil, 19+ in South Korea and 21+ in Saudi Arabia and the UAE. The ESRB listing has an In-Game Purchases notice but no \"Users Interact\" label, which fits a game with no online mode at launch."
@@ -15,6 +15,8 @@ facts:
     v: "M (Mature 17+), live Oct 1, 2026"
   - k: "Iraq"
     v: "Banned Dec 9, 2026; 30M dinar fines"
+  - k: "China"
+    v: "No import licence; livestreams removed Dec 12"
   - k: "PEGI (Europe)"
     v: "18"
   - k: "USK (Germany)"
@@ -27,7 +29,7 @@ facts:
     v: "19+ (adults only)"
 faq:
   - q: "Has any country banned GTA 6?"
-    a: "Iraq has. Its Communications and Media Commission announced a ban on December 9, 2026, with fines of 30 million dinars (about $20,000) per violation for selling or distributing the game. Egypt's parliament has a committee recommendation and Jordan's regulator says it is working towards a block, but neither has announced a completed ban. In Qatar, Kuwait, Bahrain, Oman and Lebanon the game is absent from PlayStation storefronts without a formal ban being announced."
+    a: "Iraq has. Its Communications and Media Commission announced a ban on December 9, 2026, with fines of 30 million dinars (about $20,000) per violation for selling or distributing the game. Egypt's parliament has a committee recommendation and Jordan's regulator says it is working towards a block, but neither has announced a completed ban. China has no import licence for the game and, from December 12, 2026, livestreams of it were removed from major Chinese platforms; that is a platform restriction, not an announced government ban. In Qatar, Kuwait, Bahrain, Oman and Lebanon the game is absent from PlayStation storefronts without a formal ban being announced."
   - q: "Is GTA 6 different in Australia and New Zealand?"
     a: "IGN and The Sydney Morning Herald report that the Australian version lacks an optional cocaine-inventory stamina-buff mechanic. Reports also cover New Zealand, with IGN qualifying that part as reported. This is not a complete regional-content audit or a new ratings-board order."
   - q: "What is GTA 6 rated?"
@@ -39,6 +41,14 @@ faq:
   - q: "Does GTA 6 have microtransactions? Why does the rating say In-Game Purchases?"
     a: "Rob Nelson of Rockstar North told Kinda Funny in late August 2026 that single-player has no real-money purchases. The notice most likely covers the $20 Ultimate upgrade and GTA+."
 sources:
+  - title: "Grand Theft Auto VI broadcasts removed from Chinese livestreaming platforms"
+    url: "https://nikopartners.com/niko-analysis-grand-theft-auto-vi-broadcasts-removed-from-chinese-livestreaming-platforms/"
+    publisher: "Niko Partners"
+    date: "Dec 16, 2026; checked Dec 18"
+  - title: "China's GTA 6 ban expands after Taiwan flag controversy"
+    url: "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
+    publisher: "GameSpot / Darryn Bonthuys"
+    date: "Dec 17, 2026"
   - title: "Iraq bans Grand Theft Auto VI over violent content"
     url: "https://f.aa.com.tr/en/middle-east/iraq-bans-grand-theft-auto-vi-over-violent-content/4153531"
     publisher: "Anadolu Agency / Halis Sunnetci, citing the Iraqi News Agency"
@@ -160,10 +170,13 @@ The Herald says Rockstar was contacted for comment, but supplies no Rockstar res
 | Egypt | Parliamentary committee recommendation to block, with regulators reviewing content | A recommendation and review, not an announced ban |
 | Jordan | Regulator says it is working towards a formal block and monitoring tools | Stated intention, not a completed ban |
 | Qatar, Kuwait, Bahrain, Oman, Lebanon | Absent from PlayStation storefronts and regional promotions | No formal ban announced; storefront absence is not proof of a legal block |
+| China | No import licence; livestreams removed from major platforms from December 12, 2026 | No official sales channel; a platform and streaming restriction, not an announced government ban on the game |
 | UAE | Rated 21+, with parental advisories | Regulation rather than prohibition |
 | Saudi Arabia | No blanket ban announced | The 21+ rating stands |
 
 The regulator cited crime, assault, violence and material it says violates public decency, and said blocking was "not its first option but the best measure available after studying alternatives". We read the agency reports, not the commission's own published statement, and we have not checked Iraqi storefronts ourselves. A ban in one country does not change the game's ratings elsewhere or the [[release/gta-6-release-time-by-country|release timing]] in markets where it is sold.
+
+**December 18 source check:** China has no import licence for GTA VI, so there is no official sales channel there. From **December 12, 2026**, livestreams of the game disappeared from major Chinese platforms including **Bilibili, Douyin, Huya, Douyu and Xiaohongshu**. [Niko Partners](https://nikopartners.com/niko-analysis-grand-theft-auto-vi-broadcasts-removed-from-chinese-livestreaming-platforms/) reported the removals across those five platforms, [Global Times](https://www.globaltimes.cn/page/202612/1376226.shtml) tied them to the game lacking domestic publication approval, [Lianhe Zaobao](https://www.zaobao.com.sg/en/news/china/gta-6-banned-livestreaming-several-chinese-platforms) reported the same, and [GameSpot](https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/) notes the game can still be bought through overseas accounts. Chinese business outlets also link the tightening to a dispute over how a flag is depicted in the game. <span class="tag-reported">reported</span> (outlet reporting on platform behaviour) This is a platform and livestreaming restriction, not an announced government ban on the game itself, and we did not check the platforms ourselves.
 
 ## Is GTA 6 OK for kids?
 
