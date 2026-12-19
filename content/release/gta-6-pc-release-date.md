@@ -39,6 +39,10 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands"
+    url: "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html"
+    publisher: "Notebookcheck / Adam Corsetti"
+    date: "Dec 19, 2026"
   - title: "GTA 6's Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More"
     url: "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775"
     publisher: "Kotaku / Zack Zwiezen"
@@ -214,6 +218,16 @@ The filing argues that telling users to bring their own game files does not sepa
 This is still not a Rockstar announcement. It does not give a PC date, store or price, does not establish that every unofficial project is gone, and says nothing about whether any build is playable, stable or safe. We link GitHub's legal archive rather than the targeted code. [Rockstar's out-now page](https://www.rockstargames.com/VI/out-now), rechecked December 16, still lists PS5 and Xbox Series X|S.
 
 **December 16 status check:** all 12 named repositories now return GitHub's legal-block response to an API request, including one that redirects to a renamed copy before reporting the block. <span class="tag-confirmed">confirmed</span> (our own check of each named repository, not a GitHub statement) That shows the request was acted on for the repositories it named. It does not show that unnamed projects are gone, that mirrors or copies elsewhere have stopped, or that no further filing will follow. It also says nothing about the software's quality or safety, which we have not tested.
+
+## Have the takedowns moved beyond GitHub?
+
+**December 19 source check:** [Notebookcheck's Adam Corsetti](https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html) reported on December 19 that Take-Two has moved from GitHub takedown notices to **cease-and-desist letters sent to individual developers**, and that two developers on one project, Whiplash, left it after being contacted. <span class="tag-reported">reported</span> (the project's own social post, relayed by the outlet)
+
+The account comes from the project's side: a message to its followers saying the two had stepped away rather than face a lawsuit. No letter has been published, and neither Take-Two nor Rockstar has commented, so the recipients, the claims in the letters and the identity of the sender are all unverified here.
+
+The same article gives repository totals for the December rounds, including 7,900 for one batch and about 14,000 overall. We have not adopted those numbers: the only figure this page can check is GitHub's own record of the November 24 network, which states 3,007 repositories. A tally from a community tracker counts what its author could see, not a platform-wide total.
+
+What this changes is the shape of the campaign, not the status of the game. Notices to a host ask it to remove files; letters to people threaten the individuals behind them. It is still not a Rockstar PC announcement, gives no date or store page, and does not establish that the projects have stopped.
 
 ## What do the big mod sites say about the unofficial ports?
 
