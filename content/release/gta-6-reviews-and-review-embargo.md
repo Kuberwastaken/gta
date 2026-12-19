@@ -5,8 +5,8 @@ shortTitle: "Reviews and embargo"
 description: "GTA 6 reviews: spoiler-light verdicts, Metacritic snapshots, the Dec 1 Guinness record and eight wins at The Game Awards 2026."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-11
-verified: 2026-12-11
+updated: 2026-12-19
+verified: 2026-12-19
 weight: 12
 tags: ["release", "reviews", "rumours"]
 tldr: "GTA 6 reviews went **live on November 18, 2026**, praising the detailed world and central relationship, with pacing among the reservations. On **December 1** Guinness World Records certified it the **most critically acclaimed video game ever**: the second game to reach 99 on Metacritic, across a far larger review pool than Ocarina of Time's. Critic snapshots are not user scores or performance guarantees: Metacritic's own all-time ordering put the 1998 game back on top, and by **December 12** the aggregate had slipped to **98** after its first mixed review. At The Game Awards 2026 on December 10 it won **eight of its nine categories**, including Game of the Year, losing only Best Art Direction."
@@ -49,6 +49,11 @@ faq:
   - q: "Do strong reviews prove GTA 6 runs perfectly on my console?"
     a: "No. A critic's overall verdict is not a frame-time benchmark for every console, build or display. Check the tested platform and separate performance evidence before deciding."
 sources:
+  - title: "PS Blog Game of the Year 2026: The Winners"
+    url: "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/"
+    publisher: "PlayStation.Blog / Sony Interactive Entertainment"
+    date: "Dec 18, 2026"
+    tier: "primary"
   - title: "Grand Theft Auto 6 review"
     url: "https://www.gamespot.com/reviews/grand-theft-auto-6-review/"
     publisher: "GameSpot"
@@ -257,6 +262,28 @@ It is also the first Game of the Year for Rockstar, whose closest previous call 
 **An award is a jury and fan vote, not a score.** Winning Game of the Year does not change the Metacritic and OpenCritic figures above, and it does not establish a PC release date, a 60 fps mode or a multiplayer launch window. Treat it as recognition, not a specification.
 
 **Manni L. Perez** won Best Performance. Variety's report identifies her as playing [[characters/lucia-caminos|Lucia Caminos]], and she is the second Rockstar lead to win the category after Roger Clark for *Red Dead Redemption 2*. The awards pages themselves name the performer, not the character, so treat the casting line as the outlet's reporting.
+
+## What did PlayStation players vote for in 2026?
+
+**December 19 source check:** Sony published the [PS Blog Game of the Year 2026 winners](https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/) on December 18, after polls ran from December 1 across 19 categories. GTA VI took the platinum trophy in **nine** of them, and Rockstar-related wins reach eleven once GTA Online and the studio award are counted. <span class="tag-confirmed">confirmed</span> (Sony's own results page)
+
+| Category | Platinum winner |
+| --- | --- |
+| Best PS5 Game | Grand Theft Auto VI |
+| Best New Character | Lucia Caminos (Grand Theft Auto VI) |
+| Best Story | Grand Theft Auto VI |
+| Best Graphical Showcase | Grand Theft Auto VI |
+| Best Art Direction | Grand Theft Auto VI |
+| Best Audio Design | Grand Theft Auto VI |
+| Best Soundtrack | Grand Theft Auto VI |
+| Best Accessibility Features | Grand Theft Auto VI |
+| Best Use of DualSense | Grand Theft Auto VI |
+| Best Ongoing Game | GTA Online |
+| Studio of the Year | Rockstar Games |
+
+Jason Duval took the gold in Best New Character behind Lucia. The categories GTA VI did not win went to *The Witcher 3* remaster for Best Rerelease, *Call of Duty: Modern Warfare 4* for Best Multiplayer Experience, *Ghost of Yōtei: Echoes of Sekigahara* for Best Expansion, *Star Wars: Galactic Racer* for Best Sports Game, *Hades II* for Best Independent Game, *Microsoft Flight Simulator 2024* for Best PS VR2 Game, *God of War Sons of Sparta* for Best PS4 Game, and *The Witcher 4* as Most Anticipated.
+
+These are fan votes on Sony's blog, not a jury. They carry no weighting against the Metacritic and OpenCritic figures above, and the count differs from The Game Awards because the categories and voters are different: nine here, eight there, and the PlayStation list includes platform and accessibility categories the TGAs do not.
 
 ## How to read reviews without spoiling launch
 
