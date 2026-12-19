@@ -39,6 +39,10 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
+    url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+    publisher: "CNBC / Shikhar Gupta"
+    date: "Dec 19, 2026"
   - title: "GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands"
     url: "https://www.notebookcheck.net/GTA-6-PC-port-devs-receive-cease-and-desist-as-Take-Two-escalates-legal-demands.1483345.0.html"
     publisher: "Notebookcheck / Adam Corsetti"
@@ -179,6 +183,16 @@ The article credits AI coding tools for the progress. It describes mods that add
 
 What this changes: it is the strongest public claim so far that a leaked console build runs at something like console performance, and it comes from a mainstream outlet rather than a project's own channel. What it does not change: we have not downloaded, run or linked any of it, and cannot confirm frame rates, stability or completeness. The December 15 takedown shows Take-Two is pursuing the projects, and the malware warnings above still apply, because a build that runs is not a build that is safe. Nothing here is a Rockstar PC announcement, and the official position is unchanged.
 
+### December 19: CNBC measures one of the builds
+
+**December 19 source check:** [CNBC's Shikhar Gupta](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html) reported on December 19 that a bootleg build ran at **just under 30 fps**, close to the console versions, on a PC with an RTX 4070 Super, a Ryzen 7 7800X3D and 32 GB of RAM, and that the player got through a robbery mission and a shootout. <span class="tag-reported">reported</span> (the outlet's own test on one machine)
+
+This is the first performance figure from an outlet that says it watched and measured the thing itself rather than relaying a project's clip, and it is a much more modest number than the 60 fps claims circulating. It is also one machine, one build and one session, so it does not establish that most PCs can run this, or that a given build is stable, complete or safe.
+
+Two analysts told CNBC they expect the bootlegs to have little effect on eventual PC sales, partly because players who want Rockstar's online multiplayer will still need the official game. TD Cowen's Doug Creutz expects spending in that online mode to eventually account for most of the game's revenue. Those are expectations about a market, not a Rockstar statement.
+
+CNBC also reports that the December 15 GitHub notices targeted builds including ones called LARP and Foxhound, which matches the published notice, and that **neither Take-Two nor Rockstar responded to its request for comment**. The status of the game is unchanged: no PC version announced, no date, no store page.
+
 Do not run a purported GTA VI executable from an unofficial source or connect a crypto wallet to get access. A leak claim, boot clip or promised deadline does not establish safety, legitimacy or a working game. We provide no download links, setup steps or file mirrors.
 
 ## Can a fake GTA 6 PC download contain malware?
@@ -249,7 +263,7 @@ Unknown. Rockstar has published none, and circulating spec sheets are invented. 
 
 ## Wait for PC or buy on console?
 
-You can play on PS5 or Xbox Series X|S, or stream to an Xbox One or a supported Samsung smart TV. Standard costs $79.99 and Ultimate $99.99 on both console stores; see [[release/gta-6-price-and-editions|price and editions]]. Early 2027 is a reported PC target, not a confirmed window or the earliest possible date. Switch 2 owners are in a worse spot: see [[release/gta-6-switch-2|Switch 2]].
+You can play on PS5 or Xbox Series X|S, or stream to an Xbox One or a supported Samsung smart TV. Standard costs $79.99 and Ultimate $99.99 on both console stores; see [[release/gta-6-price-and-editions|price and editions]]. Early 2027 is a reported PC target, not a confirmed window or the earliest possible date. One thing the bootleg builds cannot give you is Rockstar's online multiplayer, which analysts expect to be where most of the game's long-term spending happens, so waiting on a PC version still means waiting on the official one. Switch 2 owners are in a worse spot: see [[release/gta-6-switch-2|Switch 2]].
 
 ## What we're watching
 
