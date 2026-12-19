@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-18
-verified: 2026-12-18
+updated: 2026-12-19
+verified: 2026-12-19
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -39,6 +39,10 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "GTA 6's Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More"
+    url: "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775"
+    publisher: "Kotaku / Zack Zwiezen"
+    date: "Dec 18, 2026"
   - title: "Nexus Mods has a message for GTA 6's eager modding community: chill"
     url: "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/"
     publisher: "GameSpot"
@@ -162,6 +166,14 @@ That means the earlier GameSpot black-screen account should not be read as the l
 A console build is not a released PC port. The group's confidence and the article's suggestion that this could pressure Rockstar are not evidence that the official schedule has changed. The older **Q1 2027** report remains separate and unconfirmed. Rockstar's [current out-now page](https://www.rockstargames.com/VI/out-now), rechecked November 24, names PS5 and Xbox Series X|S, not PC.
 
 **November 24 correction:** our earlier blanket wording that no build existed to leak and every purported file was necessarily fake or malware went beyond what we could verify. The accurate safety advice is to avoid unofficial installers and wallet requests, not to pretend we have inspected every file. There is no official PC release established here. See the [[leaks/gta-6-cyberleek-2026-leaks#what-changed-in-the-november-24-build-report|dated leak-report update]] and [[about/corrections|corrections log]].
+
+### December 18 report: builds running and being modded
+
+**December 19 source check:** [Kotaku's Zack Zwiezen](https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775) reported on December 18 that unofficial PC builds, all derived from the leaked Xbox build, now run well enough that some reach **60 fps without frame generation**, and that people are already modding them. <span class="tag-reported">reported</span> (one outlet's reporting, drawing on players' own clips)
+
+The article credits AI coding tools for the progress. It describes mods that add dance emotes nearby NPCs copy, Minecraft enemies, Star Wars ships, buyable and customisable homes with pet adoption, web-swinging and early multiplayer work. It also says Take-Two and Rockstar have been issuing takedown notices without stopping the files from spreading.
+
+What this changes: it is the strongest public claim so far that a leaked console build runs at something like console performance, and it comes from a mainstream outlet rather than a project's own channel. What it does not change: we have not downloaded, run or linked any of it, and cannot confirm frame rates, stability or completeness. The December 15 takedown shows Take-Two is pursuing the projects, and the malware warnings above still apply, because a build that runs is not a build that is safe. Nothing here is a Rockstar PC announcement, and the official position is unchanged.
 
 Do not run a purported GTA VI executable from an unofficial source or connect a crypto wallet to get access. A leak claim, boot clip or promised deadline does not establish safety, legitimacy or a working game. We provide no download links, setup steps or file mirrors.
 
