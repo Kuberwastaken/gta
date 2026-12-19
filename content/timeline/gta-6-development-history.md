@@ -5,8 +5,8 @@ shortTitle: "Development history"
 description: "GTA 6 work began around 2014-15, scaled up after RDR2 and hit full production in 2020. The studios, the leads, Dan Houser's exit and the undisclosed budget."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-15
-verified: 2026-11-15
+updated: 2026-12-19
+verified: 2026-12-19
 weight: 4
 tags: ["development", "rockstar", "timeline"]
 tldr: "GTA 6's preliminary work began around **2014-2015** with pre-production on 'Project Americas', early development followed **Red Dead Redemption 2 in late 2018**, and principal production started in **2020**. Rockstar North leads, with studios including San Diego, Toronto and a new Los Angeles team. It is the first mainline GTA story since 1997 without **Dan Houser**, who left in 2020. See the dated record on the [[timeline/index|GTA 6 timeline]]."
@@ -35,6 +35,27 @@ faq:
   - q: "Is GTA 6 development finished?"
     a: "Yes, per executives on Take-Two's November 9, 2026 earnings call, as reported by GamesBeat. Pre-load opened November 10, and update 1.002.000 was reported on November 13."
 sources:
+  - title: "La BnF accueille GTAVI dans ses collections"
+    url: "https://www.bnf.fr/fr/actualites/la-bnf-accueille-gtavi-dans-ses-collections"
+    publisher: "Bibliothèque nationale de France"
+    date: "Dec 7, 2026"
+    tier: "primary"
+  - title: "Hugo, Camus... GTA? French national library expands collection"
+    url: "https://www.afp.com/en/hugo-camus-gta-french-national-library-expands-collection"
+    publisher: "AFP"
+    date: "Dec 3, 2026"
+  - title: "Rockstar donates GTA VI development archive to French national library, with researcher access planned for 2027"
+    url: "https://www.techspot.com/news/114857-rockstar-donates-gta-vi-development-archive-french-national.html"
+    publisher: "TechSpot"
+    date: "Dec 7, 2026"
+  - title: "Rockstar just preserved GTA 6's development in an unprecedented way"
+    url: "https://www.polygon.com/gta-6-national-library-of-france-archive/"
+    publisher: "Polygon"
+    date: "Dec 5, 2026"
+  - title: "Grand Theft Auto VI made video game history. Now, the French National Library will preserve its development materials"
+    url: "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/"
+    publisher: "Smithsonian Magazine"
+    date: "Dec 18, 2026"
   - title: "Grand Theft Auto VI"
     url: "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
     publisher: "Wikipedia"
@@ -146,6 +167,21 @@ In late September 2025 Houser said GTA VI is "not going to be a story I wrote" a
 | Aug-Oct 2026 | CyberLeek leaks of gameplay and a map | <span class="tag-confirmed">confirmed</span> (leak happened) |
 
 The two 2026 workplace reports come via Wikipedia's citations; we have not read the original articles. The big three have their own pages: [[timeline/gta-6-2022-leak|the 2022 leak]], [[timeline/gta-6-delays|the delays]] and [[timeline/rockstar-uk-firings-and-union|the firings and union fight]].
+
+## Where are GTA 6's development archives kept?
+
+**December 19 source check:** On **December 3, 2026**, Rockstar handed the **Bibliothèque nationale de France** (BnF) a hard drive holding the game itself plus traces of how it was designed, and the library announced the partnership on December 7. <span class="tag-confirmed">confirmed</span> (BnF announcement, AFP)
+
+The BnF's own notice calls it the first time a video game developer has entrusted a work's production archives to the library, and says the collection is reserved **exclusively for researchers, by prior authorisation request**. BnF chief Philippe Lonné told AFP the donation covers "the intermediate stages, sketches, and working versions of the game", and that these are internal documents never shown or made public. TechSpot reports the library is working to open the digital archive to researchers in **early 2027**.
+
+| What the BnF received | Detail |
+| --- | --- |
+| The game | A copy of GTA VI itself |
+| Design traces | Sketches, drafts, intermediate and working versions from development |
+| Access | Researchers only, by prior authorisation |
+| Reported opening | Early 2027 (TechSpot) |
+
+The library holds roughly 40 million items, from Victor Hugo manuscripts to Mozart's scores, which is the point of the comparison the BnF and the coverage both make. The archive does not include story material published anywhere, and nothing from it has been released to the public. Rockstar has not posted its own announcement of the deposit.
 
 ## How much did GTA 6 cost to make?
 
