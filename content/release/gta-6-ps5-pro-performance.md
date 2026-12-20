@@ -36,11 +36,18 @@ faq:
     a: "The Pro keeps the same 30 fps target but Digital Foundry's November 24 comparison finds it the most stable of the four tested consoles, with sharper PSSR imagery and ray-traced shadows. Stability is not a higher-frame-rate mode, and stress tests can still cause drops."
   - q: "Does GTA 6 have ray tracing on base PS5?"
     a: "Yes. Marc Chambers tells Kotaku the base presentation uses ray-traced reflections and global illumination. PS5 Pro adds ray-traced shadows and PSSR. This direct statement supersedes our earlier lack of confirmation for base ray tracing."
+  - q: "Can a mod give consoles 60 fps or more?"
+    a: "Only on a jailbroken PS5 or PS5 Pro. A December 19 community frame-generation mod, FGNG 1.0, is reported to turn 30 fps into 60 on the standard PS5 and 40 into 120 on Pro. Frame generation inserts interpolated frames rather than making the game simulate faster, the numbers are the developers' own, and jailbreaking voids warranties and risks accounts. Rockstar has announced no such mode."
   - q: "Will GTA 6 get a 40 fps or 60 fps patch?"
     a: "Do not expect one on current consoles. Kotaku directly asked Rockstar about future 40 or 60 fps modes; Marc Chambers says even the PS5 Pro CPU is not powerful enough for the complex simulation at higher frame rates. This is a current-console developer position, not a benchmark or an announcement about PC or future hardware."
   - q: "Can I play GTA 6 on PlayStation Portal?"
     a: "Yes. Remote Play uses your own PS5. The current US PlayStation listing also supports PS5 and PS Portal cloud streaming with Premium; Push Square reports that you must own the game and it is not included in the Premium catalogue. Availability and eligibility need checking on your account."
 sources:
+  - title: "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation mod"
+    url: "https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod"
+    publisher: "VideoCardz / WhyCry"
+    date: "Dec 20, 2026"
+    tier: "secondary"
   - title: "How GTA 6's Graphics Evolved from Pre-Release Trailers to the Final Game"
     url: "https://www.digitalfoundry.net/features/how-gta-6s-graphics-evolved-from-pre-release-trailers-to-the-final-game"
     publisher: "Digital Foundry / William Judd; Oliver Mackenzie comparison"
@@ -267,6 +274,12 @@ That is stronger evidence than our earlier launch-only wording or file-based spe
 Chambers also explicitly identifies **ray-traced reflections and global illumination in the base presentation**, with **ray-traced shadows and PSSR added on PS5 Pro**. That replaces our earlier uncertainty about whether the advertised Pro shadows established the base ray-tracing features. It is a developer description, separate from the measured Xbox samples above.
 
 Notebookcheck's earlier 120 Hz output and PSSR-file references remain file-based reports, not proof of a hidden or forthcoming 40 fps mode. Patch downloads without official notes likewise do not establish a new mode; see [[release/gta-6-day-one-patch|patch and firmware tracking]].
+
+### Could a mod unlock higher frame rates on console?
+
+**December 20 source check:** on December 19, 2026, developers **Sword** and **bsk193** released **FGNG 1.0**, a free frame-generation mod for GTA VI that runs on **jailbroken** PS5 and PS5 Pro consoles, replacing an earlier ps5-mvfg project. [VideoCardz](https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod) reports the published defaults: **30 to 60 fps** on the standard PS5, **40 to 120 fps** on PS5 Pro, plus a 60-to-120 mode, generated either from the game's own motion vectors and depth data or through **AMD FSR 3.1**, switchable during play. It needs a jailbroken console and game version **01.002.001**. A second build runs Lossless Scaling's LSFG 4.0 model, and users have to own Lossless Scaling to supply files the project does not redistribute. <span class="tag-reported">reported</span> (the developers' own announcement, read through VideoCardz; we have not run it)
+
+Frame generation inserts interpolated frames between rendered ones. The figures therefore describe what a modified console can **display**, not the simulation running at 60 or 120 fps, and they leave Rockstar's CPU explanation above untouched. They are also the developers' own numbers, not an independent measurement. Jailbreaking voids warranties and puts accounts at risk, and Rockstar supports neither modified consoles nor the mod. This is not a performance mode, a patch or an announcement; it is a community workaround on hardware outside the supported configuration.
 
 ## PlayStation Portal, cloud streaming and PC
 
