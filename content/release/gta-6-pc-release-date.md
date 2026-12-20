@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-19
-verified: 2026-12-19
+updated: 2026-12-20
+verified: 2026-12-20
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -36,9 +36,16 @@ faq:
     a: "No PC or browser route has been announced for GTA VI. Xbox added cloud play on select Samsung smart TVs on December 8. That's separate from its Xbox console support and does not add Windows or browser play."
   - q: "Are GTA 6 PC downloads real?"
     a: "There is no official PC release. GameSpot reports an Xbox-build leak and an unofficial PC boot attempt that stops at a black screen, not a verified playable port. Do not run unofficial installers or connect a crypto wallet to obtain access."
+  - q: "Can GTA 6 run on a Steam Deck or other handheld PC?"
+    a: "Not officially. There is no PC version, so Valve has nothing to ship and Rockstar supports no handheld. Community projects have produced Linux builds that a community tracker rates as partly playable at around 30 to 35 fps on AMD hardware, which is why outlets raise handhelds. Those are volunteer test reports on unofficial builds, they come with legal and malware risk, and we provide no links or setup steps."
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "Unofficial GTA 6 Linux port clears 30 FPS"
+    url: "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable"
+    publisher: "Tom's Hardware / Jowi Morales"
+    date: "Dec 20, 2026"
+    tier: "secondary"
   - title: "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI"
     url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
     publisher: "CNBC / Shikhar Gupta"
@@ -194,6 +201,14 @@ Two analysts told CNBC they expect the bootlegs to have little effect on eventua
 CNBC also reports that the December 15 GitHub notices targeted builds including ones called LARP and Foxhound, which matches the published notice, and that **neither Take-Two nor Rockstar responded to its request for comment**. The status of the game is unchanged: no PC version announced, no date, no store page.
 
 Do not run a purported GTA VI executable from an unofficial source or connect a crypto wallet to get access. A leak claim, boot clip or promised deadline does not establish safety, legitimacy or a working game. We provide no download links, setup steps or file mirrors.
+
+### December 20: a Linux-focused build tops a community tracker
+
+**December 20 source check:** [Tom's Hardware's Jowi Morales](https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable) reports that a Linux-only project called **PengVIn** now leads **PortWatch VI**, a community-run tracker of the unofficial builds, at a **97.2% playable** rating, with about half of its submitted tests reaching roughly **35 fps** on desktop AMD graphics cards and Nvidia support promised later. The project states that Windows is not and will not be supported. The two projects behind it, **vodka** (Windows and Linux) and **larp-more-better** (Windows, Nvidia), both sit at **93.6%** with averages around **29 fps**. <span class="tag-reported">reported</span> (volunteer tester results on a community leaderboard, read through one outlet)
+
+A leaderboard of self-submitted test runs is not a benchmark: the ratings and averages come from whoever chose to submit them, on hardware they chose, and nobody has audited them. The legal and safety position is unchanged. Take-Two is still pursuing these projects, and the malware warning below still applies, because a build that runs is not a build that is safe.
+
+The new part is the direction of travel. The build targets AMD's RDNA graphics on Linux, which is why the outlet raises AMD-powered handheld gaming PCs as a possible route to running the game on the move. That is the outlet's inference from the hardware, not a tested result, and it would still be an unofficial build on unsupported hardware. We have not run it.
 
 ## Can a fake GTA 6 PC download contain malware?
 
