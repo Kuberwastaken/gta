@@ -5,8 +5,8 @@ shortTitle: "Sales and pre-orders"
 description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea about 61.4M at 25 days, plus company day-one figures and retail charts."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-18
-verified: 2026-12-18
+updated: 2026-12-20
+verified: 2026-12-20
 weight: 16
 tags: ["release", "sales", "take-two"]
 tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Its **December 15 post** puts **61.4M copies and about $5.4B**. Circana's December 17 November report, via The Verge and VGC, calls it the **biggest US launch by dollar sales** and the best-selling game to date on both PS5 and Xbox Series. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
@@ -99,6 +99,16 @@ faq:
   - q: "Did Take-Two's stock go up because of GTA 6?"
     a: "Shares rose about 8% after the Nov 9 report, even though quarterly bookings fell 18% and missed Take-Two's own guidance."
 sources:
+  - title: "PlayStation Store: November 2026's top downloads"
+    url: "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/"
+    publisher: "PlayStation.Blog"
+    date: "Dec 7, 2026"
+    tier: "primary"
+  - title: "[Asia] PlayStation Store: November 2026's top downloads"
+    url: "https://blog.playstation.com/2026/12/10/20261211-top"
+    publisher: "PlayStation.Blog"
+    date: "Dec 10, 2026"
+    tier: "primary"
   - title: "GTA 6 still accounts for 55% of players' gaming time three weeks after launch"
     url: "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data"
     publisher: "GamesIndustry.biz"
@@ -397,6 +407,20 @@ Sony also reports its largest single-day count of newly connected PS5 consoles o
 Sony labels the measure **unique players**, not purchases or sold units, and does not provide a method for converting players to copies. Do not add it to Take-Two's pre-release units, divide it by an older analyst platform split, derive an Xbox total or multiply it by one edition's price. The dates, platform scope and units differ.
 
 The disclosure also does not give a numerical simultaneous-player peak, a worldwide all-platform player total or a new cumulative retail-revenue result. It is useful evidence of PS5 engagement during a four-day window, separate from the November 19 retail-sales cutoff above. We have not independently audited SIE's data.
+
+## Where did GTA 6 land on PlayStation's November download chart?
+
+**December 20 source check:** Sony's own monthly PlayStation Store charts, published on [December 7 for the US/Canada and EU charts](https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/) and [December 10 for Asia](https://blog.playstation.com/2026/12/10/20261211-top), put **Grand Theft Auto VI at No. 1 on the PS5 download chart in all three regions for November**, a month in which it was on sale for 12 days. <span class="tag-confirmed">confirmed</span> (first-party platform chart)
+
+| Region | Chart order |
+| --- | --- |
+| US/Canada | Grand Theft Auto VI, then Call of Duty Modern Warfare 4, then EA Sports FC 27 |
+| EU | Grand Theft Auto VI, then EA Sports FC 27, then Call of Duty Modern Warfare 4 |
+| Asia | Grand Theft Auto VI, then Phantom Blade Zero, then Final Fantasy VII Rebirth |
+
+Rockstar's back catalogue moved with it. **Grand Theft Auto V** placed in the PS5 top ten in both Western charts, 10th in the US/Canada and 6th in the EU, and **Red Dead Redemption 2** was No. 1 on the PS4 chart in all three regions. Sony charted free-to-play games separately, where Call of Duty Warzone led.
+
+Read the chart for what it is: paid downloads through the PlayStation Store in one month, digital only. It is not a unit total, not revenue, not worldwide across platforms, and it excludes boxed copies. Sony's own footnotes say product naming can differ by region and that upgrades are not included. It tells you the game led its platform's digital chart in its first partial month, not how many copies that was.
 
 ## What did Ampere find about PS5 upgrades?
 
