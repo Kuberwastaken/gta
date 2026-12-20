@@ -47,6 +47,10 @@ sources:
     url: "https://www.arabnews.com/middle-east/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-3017133"
     publisher: "AFP via Arab News"
     date: "Dec 20, 2026"
+  - title: "Iran bans sale of GTA 6 over violence and nudity"
+    url: "https://www.bbc.com/news/articles/ckddd77d0769o"
+    publisher: "BBC News"
+    date: "Dec 20, 2026"
   - title: "Iran bans GTA 6 over violent, explicit content"
     url: "https://en.royanews.tv/news/77437/Iran-bans-GTA-6-over-violent%2C-explicit-content"
     publisher: "Roya News"
@@ -190,9 +194,9 @@ Treat this as a researcher's reading of file differences, not an official edit l
 
 ## Which countries have banned or restricted GTA 6?
 
-**December 20 source check:** Iran's **National Foundation for Computer Games** announced on Saturday, **December 19, 2026**, that the game is banned. Deputy director for supervision **Reza Ahmadi** said the Committee for Determining Instances of Criminal Content "has declared the release and publication of this game on websites and by retailers prohibited", citing what he described as intense and realistic violence, adult jokes and language, nudity, sexual content, drug and alcohol use and criminal activity. <span class="tag-reported">reported</span> (AFP report from Tehran, read directly; corroborated by Roya News and by ANI's copy)
+**December 20 source check:** Iran's **National Foundation for Computer Games** announced on Saturday, **December 19, 2026**, that the game is banned. Deputy director for supervision **Reza Ahmadi** said the Committee for Determining Instances of Criminal Content "has declared the release and publication of this game on websites and by retailers prohibited", citing what he described as intense and realistic violence, adult jokes and language, nudity, sexual content, drug and alcohol use, criminal activity and "unconventional relationships", and said the regulator would work to prevent disruption to the economic activities of gaming businesses. <span class="tag-reported">reported</span> (AFP report from Tehran, read directly; corroborated by [the BBC](https://www.bbc.com/news/articles/ckddd77d0769o), Roya News and ANI's copy)
 
-Two limits matter. The order covers **websites and retailers** in Iran, and reporting notes the game remains reachable through console digital stores, so this is a distribution ban rather than a technical block. And it changes nothing about the game itself: Iran has restricted earlier instalments on the same grounds, and this does not change any rating or the release schedule anywhere else.
+The Committee for Determining Instances of Criminal Content is the government body that filters what reaches Iranian users; the US Treasury has sanctioned it. Two limits matter. The order covers **websites and retailers** in Iran, and reporting notes the game remains reachable through console digital stores, so this is a distribution ban rather than a technical block. And it changes nothing about the game itself: Iran has restricted earlier instalments on the same grounds, and this does not change any rating or the release schedule anywhere else.
 
 **December 10 source check:** Iraq's Communications and Media Commission announced a ban on **December 9, 2026**, with fines of **30 million dinars (about $20,000) per violation** for anyone selling or distributing the game, according to the Iraqi News Agency statement reported by [Anadolu Agency](https://f.aa.com.tr/en/middle-east/iraq-bans-grand-theft-auto-vi-over-violent-content/4153531) and [The National](https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/). <span class="tag-reported">reported</span> (regulator statement read through agency reporting)
 
