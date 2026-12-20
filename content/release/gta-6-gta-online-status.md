@@ -5,8 +5,8 @@ shortTitle: "GTA Online status"
 description: "GTA 6 remains listed as single-player. What Schreier says about faster content, why that is not a DLC or online date, and where optional GTA+ story perks fit."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-10
-verified: 2026-12-10
+updated: 2026-12-20
+verified: 2026-12-20
 weight: 15
 tags: ["release", "gta-online", "gta-plus", "rumours"]
 tldr: "**GTA 6 is listed as single-player**, with **1 player** on the PlayStation Store checked November 30. Schreier reports Rockstar expects faster work using its existing technology, teams and pipeline, but his comments do not announce story DLC, a map expansion or an online release date. GTA+ already has optional console story benefits, separate from multiplayer. Kotaku reported on December 9, citing multiple unnamed sources, that an online mode is still in development and likely will not arrive until **summer 2027 or later**; Rockstar has announced nothing."
@@ -110,6 +110,7 @@ An ESRB descriptor is not a release roadmap. Our older source reported no Users 
 | Online "next year" | Reported comment from Twitch's CEO | <span class="tag-rumour">rumour</span> |
 | "32-player" lobbies | From Rockstar tribunal documents; unverified | <span class="tag-rumour">rumour</span> |
 | Online sold separately | TweakTown's June read of the "single player" wording | <span class="tag-speculation">speculation</span> |
+| Crossplay, a second premium currency, casino gambling, a subscription | From an unverified December 20 datamine, disputed | <span class="tag-rumour">rumour</span> |
 
 Rob Nelson, co-head of Rockstar North, told Kinda Funny in late August that single-player has no real-money purchases and that generative AI was not used in development. Rockstar declined to discuss the next GTA Online in the same interview. <span class="tag-reported">reported</span> The full rumour trail is on [[leaks/gta-6-online-at-launch-rumour|the online-at-launch rumour page]].
 
@@ -127,6 +128,14 @@ Rob Nelson, co-head of Rockstar North, told Kinda Funny in late August that sing
 Rockstar has announced no online mode, no name and no date, and did not respond to Kotaku before publication. The report's own framing is that nobody is confident it arrives sooner than summer. Players have also noticed in-game banners on apartment buildings mentioning "Summer"; the outlet floats that as a possible hint, which remains speculation rather than evidence. <span class="tag-speculation">speculation</span>
 
 Treat this as the best available reporting, not a release date. It does not confirm a beta, a name, pricing, a platform list, character transfers from GTA Online or how an online mode would sit alongside the single-player story.
+
+### December 20: an unverified Online datamine
+
+**December 20 source check:** a post on the GamingLeaksAndRumours subreddit, relayed by [Vice's Brent Koepp](https://www.vice.com/en/article/gta-6-online-crossplay-ps5-xbox-datamine/), claims a datamine of the Xbox Series version shows an online mode with **crossplay between PS5 and Xbox**, a second premium currency alongside Shark cards, casino gambling and a subscription. [Notebookcheck](https://www.notebookcheck.net/GTA-6-Online-leak-includes-PS5-Xbox-crossplay-gambling-and-subscription-on-release-date.1484592.0.html) relays the same claims from a dataminer credited as Roro. <span class="tag-rumour">rumour</span> (an unverified datamine, relayed second-hand)
+
+Vice's own reporting is the strongest caution here: it says the authenticity has not been verified, that the post did not come from an established Rockstar source, and that some users accused the "datamine" of being AI-written. Notebookcheck's account adds specifics such as file names and counts, which we cannot check without the files themselves and would not repeat as fact.
+
+Nothing in this changes the timing above. Rockstar has announced no online mode and did not comment. What would settle it is a published file dump that other dataminers can reproduce, a Rockstar statement, or a store page; a Reddit post relayed through social accounts is none of those.
 
 ## Does sideways expansion confirm story DLC or a bigger map?
 

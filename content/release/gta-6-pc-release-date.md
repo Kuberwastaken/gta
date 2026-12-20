@@ -41,6 +41,11 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "Take-Two's takedowns of a \"functioning PC build\" of GTA 6 now cover about 17,000 GitHub repositories"
+    url: "https://steamdb.com/en/home/take-two-dmca-gta-6-pc-port"
+    publisher: "SteamDB editorial / Joseph K."
+    date: "Dec 20, 2026"
+    tier: "secondary"
   - title: "Unofficial GTA 6 Linux port clears 30 FPS"
     url: "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable"
     publisher: "Tom's Hardware / Jowi Morales"
@@ -257,6 +262,16 @@ The account comes from the project's side: a message to its followers saying the
 The same article gives repository totals for the December rounds, including 7,900 for one batch and about 14,000 overall. We have not adopted those numbers: the only figure this page can check is GitHub's own record of the November 24 network, which states 3,007 repositories. A tally from a community tracker counts what its author could see, not a platform-wide total.
 
 What this changes is the shape of the campaign, not the status of the game. Notices to a host ask it to remove files; letters to people threaten the individuals behind them. It is still not a Rockstar PC announcement, gives no date or store page, and does not establish that the projects have stopped.
+
+### December 20: what the 22 notices add up to
+
+**December 20 source check:** [SteamDB's editorial team](https://steamdb.com/en/home/take-two-dmca-gta-6-pc-port) read every Take-Two notice in the November and December folders of GitHub's public DMCA repository and counted **22 notices since November 24**, naming **80 repositories by address** and covering **about 17,000 once their forks are included**. Their method is stated: they added the network size GitHub reports for each notice through December 3 (**13,890 repositories**, some figures rounded) to the fork counts Take-Two states in the December 15 notice (**9 projects and at least 3,169 forks**), for which GitHub publishes no total. <span class="tag-reported">reported</span> (a count published with its method, not a GitHub figure)
+
+That is why this number is treated differently from the 7,900 and 14,000 figures above: it is built from published notices and GitHub's own stated network sizes rather than an estimate of what a tracker could see. It is still not a total of every unofficial project: it counts repositories named in these filings plus the forks GitHub says it disabled, not mirrors hosted elsewhere, copies nobody has filed against, or anything about whether a build works.
+
+The same reading adds two details. Take-Two's first notice, dated November 24, says stolen files from an **Xbox Series** build were publicly distributed on November 20, and from December 1 the letters describe unauthorised distribution of **both Xbox and PlayStation 5** builds. That is the publisher's own account, not an independently verified one, and it is broader than the "derived from the leaked Xbox build" description in the earlier reporting cited above. GitHub also did not accept the anti-circumvention part of the claim: on 19 of the 20 notices from December 1 and 3 its annotation says it found insufficient information for a valid anti-circumvention claim and acted on other copyright claims, and on December 15 it cites secondary infringement. <span class="tag-reported">reported</span> (GitHub's own annotations, read through SteamDB's account)
+
+None of this is a Rockstar announcement. There is still no PC date, store page or system requirement, and no filing tells you whether any build is playable, stable or safe.
 
 ## What do the big mod sites say about the unofficial ports?
 
