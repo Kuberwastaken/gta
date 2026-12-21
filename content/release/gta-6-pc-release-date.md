@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-20
-verified: 2026-12-20
+updated: 2026-12-21
+verified: 2026-12-21
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -37,10 +37,15 @@ faq:
   - q: "Are GTA 6 PC downloads real?"
     a: "There is no official PC release. GameSpot reports an Xbox-build leak and an unofficial PC boot attempt that stops at a black screen, not a verified playable port. Do not run unofficial installers or connect a crypto wallet to obtain access."
   - q: "Can GTA 6 run on a Steam Deck or other handheld PC?"
-    a: "Not officially. There is no PC version, so Valve has nothing to ship and Rockstar supports no handheld. Community projects have produced Linux builds that a community tracker rates as partly playable at around 30 to 35 fps on AMD hardware, which is why outlets raise handhelds. Those are volunteer test reports on unofficial builds, they come with legal and malware risk, and we provide no links or setup steps."
+    a: "Not officially. There is no PC version, so Valve has nothing to ship and Rockstar supports no handheld. Community projects have produced Linux builds that a community tracker rates as partly playable, and a December 20 Reddit clip claims one of them, PengVIn, reaches 30 to 45 fps on a Steam Deck at 1024 x 640 with frame generation and most settings low. That is one player's clip and settings list, not a measured result, and outlets say it is unclear whether the run is fully playable. Those builds carry legal and malware risk, and we provide no links or setup steps."
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "GTA VI Reportedly Runs on Steam Deck at 30 to 45 FPS via Unofficial PC Build"
+    url: "https://twistedvoxel.com/gta-vi-steam-deck-unofficial-pc-build/"
+    publisher: "TwistedVoxel / Salal Awan"
+    date: "Dec 21, 2026"
+    tier: "secondary"
   - title: "Take-Two's takedowns of a \"functioning PC build\" of GTA 6 now cover about 17,000 GitHub repositories"
     url: "https://steamdb.com/en/home/take-two-dmca-gta-6-pc-port"
     publisher: "SteamDB editorial / Joseph K."
@@ -214,6 +219,10 @@ Do not run a purported GTA VI executable from an unofficial source or connect a 
 A leaderboard of self-submitted test runs is not a benchmark: the ratings and averages come from whoever chose to submit them, on hardware they chose, and nobody has audited them. The legal and safety position is unchanged. Take-Two is still pursuing these projects, and the malware warning below still applies, because a build that runs is not a build that is safe.
 
 The new part is the direction of travel. The build targets AMD's RDNA graphics on Linux, which is why the outlet raises AMD-powered handheld gaming PCs as a possible route to running the game on the move. That is the outlet's inference from the hardware, not a tested result, and it would still be an unofficial build on unsupported hardware. We have not run it.
+
+**December 21 update:** the handheld question now has footage behind it. [TwistedVoxel](https://twistedvoxel.com/gta-vi-steam-deck-unofficial-pc-build/) and [VG Times](https://vgtimes.com/gaming-news/178377-gta-vi-reportedly-hits-30-45-fps-on-steam-deck-through-unofficial-build.html) report a Reddit video posted on December 20 showing the same PengVIn build running on a **Steam Deck** at a claimed **30 to 45 fps** with 2x frame generation. The poster's own settings list is the useful part: a custom Xbox Series S-derived preset, **1024 x 640** resolution, FSR 4 in Ultra Performance, Intel XeFG frame generation, ray tracing off and texture and level-of-detail settings at 0.25. <span class="tag-reported">reported</span> (one player's clip and settings list, relayed by two outlets)
+
+Read that as a demonstration, not a benchmark. The frame rate is a claimed range on a single clip at a very low internal resolution with generated frames included, both outlets say it is unclear whether the run is fully playable, and nothing about it has been independently measured or reproduced. It does not change the status of the game, the legal position or the malware warnings, and it is still an unofficial build on unsupported hardware. We have not run it.
 
 ## Can a fake GTA 6 PC download contain malware?
 
