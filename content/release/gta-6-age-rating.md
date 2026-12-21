@@ -31,7 +31,7 @@ facts:
     v: "19+ (adults only)"
 faq:
   - q: "Has any country banned GTA 6?"
-    a: "Iraq and Iran have. Iraq's Communications and Media Commission announced a ban on December 9, 2026, with fines of 30 million dinars (about $20,000) per violation for selling or distributing the game. Iran's National Foundation for Computer Games announced on December 19, 2026 that websites and retailers there may not release or distribute it, though console digital stores remain reachable. Egypt's parliament has a committee recommendation and Jordan's regulator says it is working towards a block, but neither has announced a completed ban. China has no import licence for the game and, from December 12, 2026, livestreams of it were removed from major Chinese platforms; that is a platform restriction, not an announced government ban. In Qatar, Kuwait, Bahrain, Oman and Lebanon the game is absent from PlayStation storefronts without a formal ban being announced."
+    a: "Iraq and Iran have. Iraq's Communications and Media Commission announced a ban on December 9, 2026, with fines of 30 million dinars (about $20,000) per violation for selling or distributing the game. Iran's National Foundation for Computer Games announced on December 19, 2026 that websites and retailers there may not release or distribute it, though console digital stores remain reachable. Tajikistan barred distribution of the GTA series and Counter-Strike in November 2024, before this game existed, and no GTA VI-specific order has been reported. Egypt's parliament has a committee recommendation and Jordan's regulator says it is working towards a block, but neither has announced a completed ban. China has no import licence for the game and, from December 12, 2026, livestreams of it were removed from major Chinese platforms; that is a platform restriction, not an announced government ban. In Qatar, Kuwait, Bahrain, Oman and Lebanon the game is absent from PlayStation storefronts without a formal ban being announced."
   - q: "Is GTA 6 different in Australia and New Zealand?"
     a: "IGN and The Sydney Morning Herald report that the Australian version lacks an optional cocaine-inventory stamina-buff mechanic. Reports also cover New Zealand, with IGN qualifying that part as reported. This is not a complete regional-content audit or a new ratings-board order."
   - q: "What is GTA 6 rated?"
@@ -43,6 +43,16 @@ faq:
   - q: "Does GTA 6 have microtransactions? Why does the rating say In-Game Purchases?"
     a: "Rob Nelson of Rockstar North told Kinda Funny in late August 2026 that single-player has no real-money purchases. The notice most likely covers the $20 Ultimate upgrade and GTA+."
 sources:
+  - title: "Tajikistan bans Counter-Strike, GTA and plans raids on gaming centers"
+    url: "https://therecord.media/tajikistan-bans-video-games-gta-cs-plans-raids-on-sellers"
+    publisher: "The Record (Recorded Future News) / Daryna Antoniuk"
+    date: "Nov 1, 2024"
+    tier: "secondary"
+  - title: "GTA and Counter-Strike Banned in Tajikistan"
+    url: "https://timesca.com/gta-and-counter-strike-banned-in-tajikistan/"
+    publisher: "The Times of Central Asia / Vagit Ismailov"
+    date: "Nov 1, 2024"
+    tier: "secondary"
   - title: "Iran bans GTA VI over violence, nudity: gaming regulator"
     url: "https://www.arabnews.com/middle-east/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-3017133"
     publisher: "AFP via Arab News"
@@ -210,6 +220,11 @@ The Committee for Determining Instances of Criminal Content is the government bo
 | China | No import licence; livestreams removed from major platforms from December 12, 2026 | No official sales channel; a platform and streaming restriction, not an announced government ban on the game |
 | UAE | Rated 21+, with parental advisories | Regulation rather than prohibition |
 | Saudi Arabia | No blanket ban announced | The 21+ rating stands |
+| Tajikistan | Series-level distribution ban since November 2024 | Police barred clubs and shops from distributing GTA and Counter-Strike; no GTA VI-specific order reported |
+
+**December 22 source check: Tajikistan.** Round-ups of the December bans, including the [Indian Express](https://indianexpress.com/article/world/iran-bans-gta-6-grand-theft-auto-vi-violence-nudity-iraq-tajikistan-jordan-11014131/) and [ETV Bharat](https://www.etvbharat.com/en/technology/iran-bans-gta-6-violence-adult-content-iraq-tajikistan-restricted-game-rockstar-games-enn26122103964), list Tajikistan alongside Iraq and Iran. The underlying decision is older and broader than GTA VI: in **November 2024** Dushanbe police, citing a Ministry of Culture "historical and cultural expertise", barred game clubs and shops from distributing **Grand Theft Auto and Counter-Strike** and said officers would raid venues that sold them, as [The Record](https://therecord.media/tajikistan-bans-video-games-gta-cs-plans-raids-on-sellers) and [The Times of Central Asia](https://timesca.com/gta-and-counter-strike-banned-in-tajikistan/) reported at the time. <span class="tag-reported">reported</span> (a police statement relayed by two outlets in 2024)
+
+That is a series-level distribution restriction that predates the game, not a decision about GTA VI. We found no Tajik announcement naming this instalment, and the December round-ups give no date or issuer for one. Treat Tajikistan as a country where the series was already barred rather than as a new GTA VI ban.
 
 The regulator cited crime, assault, violence and material it says violates public decency, and said blocking was "not its first option but the best measure available after studying alternatives". We read the agency reports, not the commission's own published statement, and we have not checked Iraqi storefronts ourselves. A ban in one country does not change the game's ratings elsewhere or the [[release/gta-6-release-time-by-country|release timing]] in markets where it is sold.
 
