@@ -39,6 +39,16 @@ faq:
   - q: "What does GTA 6 update 1.002 change?"
     a: "The November 23 notes list seven fixes including autosave, progression phone calls and crashes. Earlier November 13/16 builds are separate and do not gain a fix list retroactively. No new frame-rate mode is announced in the notes."
 sources:
+  - title: "GTA VI Update 1.004 Is Not Out: Fake Notes Warning"
+    url: "https://voxelupdates.com/articles/gta-vi-update-1-004-fake-patch-notes-not-out/"
+    publisher: "VoxelUpdates"
+    date: "Dec 21, 2026"
+    tier: "secondary"
+  - title: "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker"
+    url: "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html"
+    publisher: "GamePro"
+    date: "Dec 21, 2026"
+    tier: "secondary"
   - title: "GTA 6 PS5 gamer risked losing PlayStation Store digital license after avoiding updates"
     url: "https://www.notebookcheck.net/GTA-6-PS5-gamer-risked-losing-PS-Store-digital-license-after-avoiding-updates.1483867.0.html"
     publisher: "Notebookcheck / Adam Corsetti"
@@ -290,6 +300,16 @@ The November 13 and 16 downloads above were pre-launch updates. The November 23 
 ## What happened to the 50 GB day-one patch?
 
 Before pre-load opened, guesses of a 15 to 50 GB day-one patch circulated. None came from Rockstar, and the actual pre-launch update is 1 to 2 GB. <span class="tag-debunked">debunked</span> (for 1.002) The base game is the big download: Rockstar says up to 212 GB, and Timesaver suggests clearing about 250 GB to leave room for updates. See [[release/gta-6-preload-and-file-size|pre-load and file size]] and the [[guides/gta-6-storage-space-guide|storage guide]].
+
+## Is update 1.004 out?
+
+**No.** [Rockstar's title-update notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/) still open with the **December 8** entry (01.003.001), rechecked December 21, and nothing newer has been published. <span class="tag-confirmed">confirmed</span> (Rockstar's own notes page, read directly)
+
+**"1.004" is not a Rockstar version number.** It is community shorthand for a possible fourth update, and [GamePro](https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html) is running a live ticker on the expectation rather than on a release. The weekly rhythm of November 23, November 30 and December 8 led players to expect another build around December 14 or 15; those dates passed without one.
+
+Lists labelled "1.004 patch notes" are circulating, and [VoxelUpdates](https://voxelupdates.com/articles/gta-vi-update-1-004-fake-patch-notes-not-out/) points out the tell: they repeat this page's December 8 fixes, including the duplicate mission listing, the photograph and whiteboard problems and the missing explosive bags, under a new date. Others are wish-lists about sleeping in motels, extra garage slots or a hairstyle mirror. <span class="tag-reported">reported</span> (a fan outlet's analysis, which matches what we can check against Rockstar's notes)
+
+To check your own copy, highlight GTA VI on PS5, press Options and choose Check for Update, or use My games and apps on Xbox. **01.003.001** on PS5 and **1.0.3.1** on Xbox are the current builds. Anyone offering a "1.004" file for PC is offering something that cannot exist as an official download, because there is no PC version.
 
 ## How to get update 1.002 manually
 
