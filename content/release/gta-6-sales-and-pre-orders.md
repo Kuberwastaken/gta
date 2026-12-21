@@ -5,8 +5,8 @@ shortTitle: "Sales and pre-orders"
 description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea about 61.4M at 25 days, plus company day-one figures and retail charts."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-20
-verified: 2026-12-20
+updated: 2026-12-22
+verified: 2026-12-22
 weight: 16
 tags: ["release", "sales", "take-two"]
 tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Its **December 15 post** puts **61.4M copies and about $5.4B**. Circana's December 17 November report, via The Verge and VGC, calls it the **biggest US launch by dollar sales** and the best-selling game to date on both PS5 and Xbox Series. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
@@ -99,6 +99,11 @@ faq:
   - q: "Did Take-Two's stock go up because of GTA 6?"
     a: "Shares rose about 8% after the Nov 9 report, even though quarterly bookings fell 18% and missed Take-Two's own guidance."
 sources:
+  - title: "Take-Two wins target raise on GTA6 success"
+    url: "https://www.cantechletter.com/2026/12/take-two-wins-target-raise-on-gta6-success/"
+    publisher: "Cantech Letter / Rod Weatherbie, on Roth Capital's Dec 10 note"
+    date: "Dec 17, 2026"
+    tier: "secondary"
   - title: "PlayStation Store: November 2026's top downloads"
     url: "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/"
     publisher: "PlayStation.Blog"
@@ -600,6 +605,11 @@ These are earlier forecasts, not updated forecasts made after the November 20 co
 | DFC Intelligence | 40M in year one (~$3.2B); 100M by year five |
 | Morningstar | 60–70M in FY27 |
 | Konvoy (outlier) | 85M units and $7.6B in 60 days |
+| Roth Capital (post-launch revision, Dec 10) | 65M units in FY27, up from its own 37.5M |
+
+**December 22 source check:** the first post-launch revision we can read in full is Roth Capital's. Analyst **Eric Handler** raised his price target to **$296** from $272 in a December 10 report, writing that "fueled by unprecedented demand, we now estimate GTA VI will sell **65mn units in FY27**, far outpacing our prior 37.5mn forecast". His model now has **60M units in the fiscal third quarter** (from 28.5M) and **5M in the fourth** (from 7.5M), because he thinks purchases arrived earlier than he had assumed, with FY27 bookings of **$10.4B** and earnings per share of $9.21. [Cantech Letter](https://www.cantechletter.com/2026/12/take-two-wins-target-raise-on-gta6-success/) reports the note. <span class="tag-reported">reported</span> (a sell-side analyst's model, read through one outlet)
+
+Handler's reasoning is worth separating from his number. He expects a new GTA Online by **mid-2027** contributing more than **$1B a year** in recurrent spending, with an upper estimate of $1.5B, and he treats the eventual PC release as further upside. Those are forecasts built on the company's public results, not Take-Two guidance, and the 65M figure is a full-fiscal-year estimate rather than a count of copies sold. Treat the row above as the post-launch revision it is, and keep it separate from Take-Two's own 32.5M pre-release units and $3.79B first-day retail sales.
 
 Short-term calls are wider. Newzoo forecasts $3.25–5.2B in first-week revenue, day-one unit projections run from 15M to 46M, and Niko Partners expects more than $1.2B in first-day sell-through. The benchmark is GTA V, which sold 11.21M copies in its first 24 hours in 2013 and passed 235M units as of Sept 30, 2026, per GamesBeat. <span class="tag-reported">reported</span>
 
