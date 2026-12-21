@@ -5,8 +5,8 @@ shortTitle: "Day-one patch"
 description: "Rockstar's official notes for the December 8 and November 30 GTA 6 updates: mission blockers, autosave, heat haze and weather; reported sizes kept separate."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-11
-verified: 2026-12-11
+updated: 2026-12-21
+verified: 2026-12-21
 weight: 14
 tags: ["release", "preload", "ps5", "xbox"]
 tldr: "**Rockstar has published official notes for the December 8 update (1.003.001) and the November 30 update (930.087.001)**: mission blockers, autosave, the heat-haze effect, player models, Wanted levels and LOD pops in December, then a long November list across progression, weather, stability and behaviour. Versions and sizes (**~600 MB PS5 / 1.77 GB Xbox** in December; **1.178 GB / 2.34 GB** in November) remain outlet-reported. Older builds stay below."
@@ -39,6 +39,16 @@ faq:
   - q: "What does GTA 6 update 1.002 change?"
     a: "The November 23 notes list seven fixes including autosave, progression phone calls and crashes. Earlier November 13/16 builds are separate and do not gain a fix list retroactively. No new frame-rate mode is announced in the notes."
 sources:
+  - title: "GTA 6 PS5 gamer risked losing PlayStation Store digital license after avoiding updates"
+    url: "https://www.notebookcheck.net/GTA-6-PS5-gamer-risked-losing-PS-Store-digital-license-after-avoiding-updates.1483867.0.html"
+    publisher: "Notebookcheck / Adam Corsetti"
+    date: "Dec 19, 2026"
+    tier: "secondary"
+  - title: "Sony clarifies recent PlayStation DRM update"
+    url: "https://www.gamefile.news/p/sony-30-day-playstation-check-in-explained"
+    publisher: "Game File / Stephen Totilo"
+    date: "Apr 29, 2026"
+    tier: "primary"
   - title: "GTA 6 Stash Bag Money Exploit Is Patched After 19 Days"
     url: "https://theloadout.com/gta-6-stash-bag-money-exploit-patched"
     publisher: "The Loadout / Liam Hartley"
@@ -225,6 +235,16 @@ The [November 18 post from @PS_Support_US](https://x.com/PS_Support_US/status/21
 [Sony's GTA VI support page](https://www.playstation.com/en-us/support/games/gta-vi-support/) separately directs players to **Settings > System > System Software > System Software Update and Settings** and says to keep system software up to date. It also lists automatic game updates and staying connected in rest mode as separate settings. <span class="tag-confirmed">confirmed</span> (Sony support guidance)
 
 Check the console's current system-update screen as well as GTA VI's game-update screen. **Firmware is not a GTA VI game update such as 01.002.002**. We are not assigning an unverified firmware version or promising that rest mode installs every update. No primary source recovered here explains a GTA-specific security purpose, so jailbreak and anti-piracy theories remain speculation.
+
+## Can I stay offline to avoid updates?
+
+**December 21 source check:** [Notebookcheck's Adam Corsetti](https://www.notebookcheck.net/GTA-6-PS5-gamer-risked-losing-PS-Store-digital-license-after-avoiding-updates.1483867.0.html) reported on December 19 that a PS5 player who had installed the day-one patch and then kept the console offline to avoid later updates was shown a message that the game **would expire in 15 minutes**. The player reconnected long enough to verify the purchase, then pulled the cable again before the patch finished installing. <span class="tag-reported">reported</span> (the player's own account, relayed by one outlet)
+
+That countdown is a licence check, not evidence that digital copies of GTA VI stop working after a month. Since April 2026, newly purchased PS4 and PS5 digital games carry a **one-time online check**: a PlayStation representative told [Game File](https://www.gamefile.news/p/sony-30-day-playstation-check-in-explained) that "a one-time online check is required after purchase to confirm the game's license, after which no further check-ins are needed", and [VGC](https://www.videogameschronicle.com/news/playstation-finally-explains-30-day-timer-for-digital-games-says-its-only-a-one-time-check/) reported the same clarification. <span class="tag-confirmed">confirmed</span> (Sony's statement to Game File, reported independently by VGC)
+
+The most likely reading of this case is that the purchase had not completed that one check before the console went offline, which is why the console warned about expiry. We have not reproduced it, and we are not promising that every offline console behaves the same way. What follows from it is simple: connect once so the licence registers, and then treat staying offline as a separate choice about updates, with its own cost, because the later patches carry the fixes listed above.
+
+Avoiding updates to keep a particular build is not something this page walks through. Sony's support guidance above is the place to start for update and rest-mode settings, and any behaviour you see on your own console is worth checking against your own library rather than a report about someone else's.
 
 ## November 16: a second pre-launch update is reported
 
