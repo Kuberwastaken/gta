@@ -5,8 +5,8 @@ shortTitle: "GTA Online status"
 description: "GTA 6 remains listed as single-player. What Schreier says about faster content, why that is not a DLC or online date, and where optional GTA+ story perks fit."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-20
-verified: 2026-12-20
+updated: 2026-12-21
+verified: 2026-12-21
 weight: 15
 tags: ["release", "gta-online", "gta-plus", "rumours"]
 tldr: "**GTA 6 is listed as single-player**, with **1 player** on the PlayStation Store checked November 30. Schreier reports Rockstar expects faster work using its existing technology, teams and pipeline, but his comments do not announce story DLC, a map expansion or an online release date. GTA+ already has optional console story benefits, separate from multiplayer. Kotaku reported on December 9, citing multiple unnamed sources, that an online mode is still in development and likely will not arrive until **summer 2027 or later**; Rockstar has announced nothing."
@@ -37,6 +37,11 @@ faq:
   - q: "Will my GTA Online character or money transfer to GTA 6?"
     a: "Rockstar has said nothing about carrying over characters, GTA$, property, vehicles or GTA+ to a GTA VI online mode."
 sources:
+  - title: "GTA 6 Online leak debunked as insider reveals Rockstar has \"hidden\" everything"
+    url: "https://www.dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377/"
+    publisher: "Dexerto / Connor Bennett"
+    date: "Dec 21, 2026"
+    tier: "secondary"
   - title: "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027"
     url: "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
     publisher: "Kotaku / Zack Zwiezen"
@@ -110,7 +115,7 @@ An ESRB descriptor is not a release roadmap. Our older source reported no Users 
 | Online "next year" | Reported comment from Twitch's CEO | <span class="tag-rumour">rumour</span> |
 | "32-player" lobbies | From Rockstar tribunal documents; unverified | <span class="tag-rumour">rumour</span> |
 | Online sold separately | TweakTown's June read of the "single player" wording | <span class="tag-speculation">speculation</span> |
-| Crossplay, a second premium currency, casino gambling, a subscription | From an unverified December 20 datamine, disputed | <span class="tag-rumour">rumour</span> |
+| Crossplay, a second premium currency, casino gambling, a subscription | From a December 20 datamine that Tex2 debunked on December 21 | <span class="tag-rumour">rumour</span> (debunked) |
 
 Rob Nelson, co-head of Rockstar North, told Kinda Funny in late August that single-player has no real-money purchases and that generative AI was not used in development. Rockstar declined to discuss the next GTA Online in the same interview. <span class="tag-reported">reported</span> The full rumour trail is on [[leaks/gta-6-online-at-launch-rumour|the online-at-launch rumour page]].
 
@@ -136,6 +141,10 @@ Treat this as the best available reporting, not a release date. It does not conf
 Vice's own reporting is the strongest caution here: it says the authenticity has not been verified, that the post did not come from an established Rockstar source, and that some users accused the "datamine" of being AI-written. Notebookcheck's account adds specifics such as file names and counts, which we cannot check without the files themselves and would not repeat as fact.
 
 Nothing in this changes the timing above. Rockstar has announced no online mode and did not comment. What would settle it is a published file dump that other dataminers can reproduce, a Rockstar statement, or a store page; a Reddit post relayed through social accounts is none of those.
+
+**December 21 update: it has been debunked.** The dataminer **Tex2** answered it on GTAForums, and [Dexerto's Connor Bennett](https://www.dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377/) reports the response: "It's BS. There are no config files, no Shark Cards, and no gold bars." The strings the leak leaned on, such as `CrossNetworkFriend` and `MatchmakingService` plus a store-balance query call, are part of **Xbox's GDK** and confirm nothing about a GTA VI online mode. Tex2 adds that Rockstar kept the online material well hidden, including character models, animations, blips and scripts, and that references suggesting **32 players** are leftovers from Red Dead Redemption 2 rather than a specification. <span class="tag-reported">reported</span> (a dataminer's own forum post, relayed by one outlet)
+
+So the crossplay, gold-bar and subscription claims should not be repeated as likely features, and the disputed post is the reason this page graded them as a rumour rather than reporting them. The timing section above is unaffected: summer 2027 remains Kotaku's reported window, not a schedule, and Rockstar has still announced nothing.
 
 ## Does sideways expansion confirm story DLC or a bigger map?
 
