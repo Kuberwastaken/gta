@@ -6,8 +6,8 @@ description: "GTA 6 pre-load opened Nov 10, 2026: PS5 at midnight local, Xbox at
 status: "mixed"
 published: 2026-11-15
 popular: true
-updated: 2026-11-17
-verified: 2026-11-17
+updated: 2026-12-22
+verified: 2026-12-22
 weight: 2
 tags: ["release", "preload", "ps5", "xbox"]
 tldr: "Pre-load opened on **Nov 10, 2026** (PS5 at midnight local, Xbox at 00:00 GMT worldwide). Rockstar says you need **up to 212 GB** free. Xbox's store shows 225.34 GB, but that is the same download counted in decimal units."
@@ -161,3 +161,11 @@ Yes. Update 1.002.000 started rolling out on Nov 13: about 1.07 GB on PS5, stagg
 A second update, **01.002.001**, began reaching pre-loads on November 16: about 602.5 MB on PS5 and 1.6 GB on Xbox, according to the reports collected on our [[release/gta-6-day-one-patch|patch tracker]]. The PS5 rollout was staged. These download sizes and rollout times are reported, not official patch notes. <span class="tag-reported">reported</span>
 
 Auto-download settings alone do not prove the latest update installed. Open your console's download queue and check for updates before following the [[guides/gta-6-day-one-checklist|day-one checklist]]. What 212 GB buys you is on [[world/gta-6-map-size|map size]]; other launch questions are on the [[release/index|release hub]].
+
+## How much data did the preload actually move?
+
+**December 22 source check:** [Akamai](https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch), the delivery network behind the console downloads, published its own figures on December 22. Between preloads opening on **November 9** and the unlock on **November 19** it delivered more than **1,990 petabytes** of the game to consoles, which it rounds to nearly **2 exabytes**, or about 400 million HD films. Traffic peaked near **55 Tbps** when preloads opened and reached **65 Tbps** on launch day. More than **99%** came from its edge rather than origin, 99.1% or higher on both platforms, and it says several denial-of-service attacks during the window were absorbed without interrupting downloads, the largest peaking at **471 Gbps**. <span class="tag-confirmed">confirmed</span> (the delivery network's own post)
+
+The post also repeats two third-party measurements rather than its own: DE-CIX's record of **33 Tbps** across its internet exchanges when preloads began, and record UK broadband traffic at Virgin Media. Rockstar's senior vice president of online services, Tom Shepherd, is quoted praising the delivery partnership, which is a company statement rather than a measurement.
+
+Delivery volume is not a sales figure. On our arithmetic, 1,990 petabytes works out to roughly **10 million downloads** of a 200 GB game, and that counts every download the network carried, including re-downloads and patches, not people or purchases. It is a useful check that the 212 GB figure above is in the right range, nothing more.
