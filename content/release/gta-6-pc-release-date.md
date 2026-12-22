@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-21
-verified: 2026-12-21
+updated: 2026-12-22
+verified: 2026-12-22
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -261,6 +261,10 @@ The filing argues that telling users to bring their own game files does not sepa
 This is still not a Rockstar announcement. It does not give a PC date, store or price, does not establish that every unofficial project is gone, and says nothing about whether any build is playable, stable or safe. We link GitHub's legal archive rather than the targeted code. [Rockstar's out-now page](https://www.rockstargames.com/VI/out-now), rechecked December 16, still lists PS5 and Xbox Series X|S.
 
 **December 16 status check:** all 12 named repositories now return GitHub's legal-block response to an API request, including one that redirects to a renamed copy before reporting the block. <span class="tag-confirmed">confirmed</span> (our own check of each named repository, not a GitHub statement) That shows the request was acted on for the repositories it named. It does not show that unnamed projects are gone, that mirrors or copies elsewhere have stopped, or that no further filing will follow. It also says nothing about the software's quality or safety, which we have not tested.
+
+**December 22 recheck:** we went back through the same notice to count what it actually states, after a December 22 write-up summarised it. The filing lists **12 repository addresses**, and ten of the twelve carry a stated fork count; those counts alone add to **more than 3,400 copies** in this one filing, before counting the repositories themselves. Each entry repeats that Take-Two's investigation is ongoing and that it reserves its rights, and each asks GitHub to disable the repository and all associated forks. <span class="tag-confirmed">confirmed</span> (the published notice, read directly)
+
+The notice is a set of allegations, not a court finding, and none of this changes the PC status: no announcement, no date, no store page. It does show the publisher is still working through the projects one filing at a time rather than treating the December 15 round as finished.
 
 ## Have the takedowns moved beyond GitHub?
 
