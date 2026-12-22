@@ -5,8 +5,8 @@ shortTitle: "How long to beat"
 description: "Insider Gaming reports a roughly 50-hour GTA 6 story and estimates 200 hours for completionists. Neither is official or a measured player average."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-22
-verified: 2026-12-22
+updated: 2026-12-23
+verified: 2026-12-23
 weight: 5
 tags: ["guides", "story", "gameplay"]
 tldr: "Rockstar has published **no official runtime**. Insider Gaming reports **around 50 hours for the campaign** and estimates **around 200 for Platinum/Mythic completion**. Those are pre-release source claims, not measured player averages. Rob Nelson's reported 80-hour run included optional goals, so the figures do not describe the same route. The fastest verified run so far is **21:38:06** on the speedrun.com Any% board, a routing floor rather than a typical playtime. A month after launch, **11.0% of tracked PlayStation profiles** had the trophy for completing the final mission."
@@ -119,8 +119,11 @@ None of these numbers is a sample of ordinary players timed after release. If yo
 | Nearly 100 missions / five chapters | Insider Gaming, Nov 15 | <span class="tag-reported">reported</span> |
 | 90-110 main missions | Fan and press estimates (GTA Intel) | <span class="tag-rumour">rumour</span> |
 | 201 missions | Circulating claim, covered by Forbes on Oct 30 | <span class="tag-rumour">rumour</span> |
+| 150 hours to finish the storyline | One critic's own count, Complex, Dec 22 | <span class="tag-reported">reported</span> |
 
-A story-only figure has now been reported, but no official runtime or post-release player average is available. We will separate timed player runs from these pre-release claims once the November 19 launch allows them to be checked.
+The 150-hour entry is not a campaign length. It is [one critic's own playtime](https://www.complex.com/pop-culture/a/kevin-wong/gta-vi-complex-review-150-hours-total-playtime), written up in three parts after 30 hours, after 90 more, and at the end, with another 70 hours of exploring afterwards. That is a thorough player's pace across a month, and it sits at the top of the range rather than describing the story alone.
+
+Launch has now allowed some of this to be checked, which is why the 150-hour entry above sits in the same table as the pre-release claims: the trophy data further down shows how far players have got, and the critic's count is a real post-release playthrough. What still does not exist is an official runtime or a measured average across players.
 
 ## What makes the length hard to call?
 
