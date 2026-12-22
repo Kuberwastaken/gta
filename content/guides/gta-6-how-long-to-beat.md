@@ -5,11 +5,11 @@ shortTitle: "How long to beat"
 description: "Insider Gaming reports a roughly 50-hour GTA 6 story and estimates 200 hours for completionists. Neither is official or a measured player average."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-17
-verified: 2026-12-17
+updated: 2026-12-22
+verified: 2026-12-22
 weight: 5
 tags: ["guides", "story", "gameplay"]
-tldr: "Rockstar has published **no official runtime**. Insider Gaming reports **around 50 hours for the campaign** and estimates **around 200 for Platinum/Mythic completion**. Those are pre-release source claims, not measured player averages. Rob Nelson's reported 80-hour run included optional goals, so the figures do not describe the same route. The fastest verified run so far is **21:38:06** on the speedrun.com Any% board, a routing floor rather than a typical playtime."
+tldr: "Rockstar has published **no official runtime**. Insider Gaming reports **around 50 hours for the campaign** and estimates **around 200 for Platinum/Mythic completion**. Those are pre-release source claims, not measured player averages. Rob Nelson's reported 80-hour run included optional goals, so the figures do not describe the same route. The fastest verified run so far is **21:38:06** on the speedrun.com Any% board, a routing floor rather than a typical playtime. A month after launch, **11.0% of tracked PlayStation profiles** had the trophy for completing the final mission."
 facts:
   - k: "Official length"
     v: "Not announced"
@@ -23,6 +23,8 @@ facts:
     v: "Nearly 100 (reported; unconfirmed)"
   - k: "Fastest verified run"
     v: "21:38:06 Any%, Dec 16"
+  - k: "Players who finished the story"
+    v: "11.0% PS, 11.8% Xbox (Dec 21)"
   - k: "201-mission claim"
     v: "Rumour"
 faq:
@@ -30,6 +32,8 @@ faq:
     a: "No official runtime is published. Insider Gaming reports around 50 hours for the story and estimates around 200 for Platinum/Mythic completion. Rob Nelson's reported 80-hour run included optional goals; none is a measured first-time-player average."
   - q: "What is the fastest GTA 6 completion?"
     a: "The speedrun.com Any% leaderboard lists a verified run of 21:38:06, set and verified on December 16, 2026, the first completion under 24 hours. Any% means finishing the story by any route with side content ignored, so it is a floor set by routing and skips, not a typical playtime. The next two runs on the board are 24:41:58 and 29:48:04."
+  - q: "How many players have finished GTA 6?"
+    a: "Around 11% of the PlayStation profiles PSNProfiles tracks had the trophy for completing the final mission on December 21, 2026, a month after launch, and IGN reports 11.77% on Xbox from TrueAchievements. These are third-party trackers counting accounts, not Rockstar or Sony statistics."
   - q: "How many missions are in GTA 6?"
     a: "Rockstar has published no mission count. Insider Gaming reports nearly 100 missions across five chapters. That is unconfirmed, as is the older 201-mission claim covered by Forbes."
   - q: "Is GTA 6 longer than GTA 5?"
@@ -44,6 +48,19 @@ sources:
     url: "https://in.ign.com/grand-theft-auto-vi/279834/gta-6-has-already-beaten-in-under-24-hours"
     publisher: "IGN / Rhiannon Bevan"
     date: "Dec 16, 2026"
+  - title: "Grand Theft Auto VI Trophies"
+    url: "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi"
+    publisher: "PSNProfiles (player-tracked trophy data)"
+    date: "Checked Dec 22, 2026"
+    tier: "primary"
+  - title: "Nearly 90% of GTA 6 players still haven't finished the story a month after launch"
+    url: "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/"
+    publisher: "Dexerto / Joe Pring"
+    date: "Dec 21, 2026"
+  - title: "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story"
+    url: "https://in.ign.com/grand-theft-auto-vi/280124/most-gta-6-players-are-taking-their-time-with-just-11-of-fans-beating-the-story"
+    publisher: "IGN / Rhiannon Bevan"
+    date: "Dec 21, 2026"
   - title: "How Long Will It Take to Complete GTA 6? Platinum Trophy & Mythic Achievement Time Explained"
     url: "https://insider-gaming.com/how-long-to-complete-gta/"
     publisher: "Insider Gaming (Tom Henderson)"
@@ -126,3 +143,24 @@ Before your first session, read [[guides/gta-6-tips-before-you-start|tips before
 **December 17 source check:** the [speedrun.com leaderboard for the game](https://www.speedrun.com/gtavi?h=any&x=vdowg91k) lists a verified **Any%** run of **21:38:06**, dated December 16 and verified the same day: the first completion under 24 hours. <span class="tag-confirmed">confirmed</span> (leaderboard entry) [IGN reported the run](https://in.ign.com/grand-theft-auto-vi/279834/gta-6-has-already-beaten-in-under-24-hours) the same day, naming the runner as **English_Ben**, who streamed it on Twitch, and putting the time at 21:38:14. The moderators have since retimed it, and the two runs behind it too: IGN's 24:44:02 now reads 24:41:58 on the board, with a third at 29:48:04. <span class="tag-reported">reported</span> (runner name and route detail)
 
 Any% means finishing the story by any route with side content ignored. That makes it a floor set by routing and skips, not a typical playtime. It does not revise the roughly 50-hour campaign report above, and it is not a first-time-player average. For scale, GTA V's Any% record has had years of route work behind it and sits at 5:36:54. The board lists no 100% category yet.
+
+## How many players have finished the story?
+
+**December 22 source check:** a month after launch, the trophy data says most players are still working through it. We read [PSNProfiles' trophy list for the game](https://psnprofiles.com/trophies/43531-grand-theft-auto-vi) directly on December 22: the trophy for completing the final mission sat at **11.0%** of the profiles the site tracks, and the trophy for full 100% completion at 0.1%. <span class="tag-confirmed">confirmed</span> (tracker page, read directly) On Xbox, [IGN](https://in.ign.com/grand-theft-auto-vi/280124/most-gta-6-players-are-taking-their-time-with-just-11-of-fans-beating-the-story) reports TrueAchievements at **11.77%** for the equivalent achievement, and [Dexerto](https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/) rounded both platforms to around 11% on December 21. <span class="tag-reported">reported</span>
+
+The chapter-by-chapter fall is the more useful number, from the same PlayStation page:
+
+| Trophy | Share of tracked PlayStation profiles |
+| --- | --- |
+| Completed the opening mission | 95.8% |
+| Chapter 1 | 65.7% |
+| Chapter 2 | 57.3% |
+| Chapter 3 | 28.2% |
+| Chapter 4 | 13.2% |
+| Final mission | 11.0% |
+
+Most of the drop happens between Chapter 2 and Chapter 3, which is where the map and the side content open up. That matches what the reviews said about the story pulling players in different directions once the world is unlocked.
+
+Some limits on these figures. They come from third-party trackers reading platform trophy data, not from Rockstar or Sony. PSNProfiles counts only the profiles registered with it, so the base is not every PS5 player and it skews towards people who care about trophies. The page also lists two percentages for each trophy and does not label the two scopes clearly, so we cite the lower, all-profile figure that the outlets used. And the share can only rise as more players finish, which makes it a snapshot rather than a completion rate for the game's life.
+
+One comparison worth keeping in proportion: IGN notes GTA V sits around 30% completion on PlayStation. That number is helped by people who bought GTA V for its online mode and never touched the story, and GTA 6 has no online mode yet, so the two are not measuring the same population.
