@@ -6,8 +6,8 @@ description: "Billboard reports 23 GTA VI radio stations, while Rockstar's music
 status: "mixed"
 published: 2026-11-15
 popular: true
-updated: 2026-11-24
-verified: 2026-11-24
+updated: 2026-12-22
+verified: 2026-12-22
 weight: 1
 tags: ["music", "radio", "soundtrack"]
 tldr: "**Billboard's November 23 interview feature reports 23 radio stations: 21 music and two talk.** Rockstar music VP Ivan Pavlovich separately says the game has **over 800 songs**. Rockstar's music page still has **seven selected station previews**, not a complete station census. Spotify playlists are a separate measure. See the [[music/index|music hub]] for listening links and the album/score distinction."
@@ -108,6 +108,10 @@ The newer article gives a source beyond the earlier Edge preview's 23-station re
 Pavlovich describes clearing music with Rockstar's music, licensing and legal teams, and says they probably license around three times as many songs as they use. That is a description of the selection process, **not an exact licensed-track total or a hidden-playlist promise**. It would be misleading to turn the approximation into a confirmed 2,400-song library.
 
 The feature names **Kaleidoscope** as a station for international covers of Western songs and describes the work of finding rights holders. This supports the station description as reporting, not a complete host roster, tracklist or unlock guide. The music-page previews below remain separately first-party sourced.
+
+**December 22 source check:** a datamine estimate puts the unused side of that process in the hundreds. GTAForums user **MGgames100** counted gaps in the game's internal TrackID listings and estimates that more than **500 songs** were removed before release, with Vice City FM the largest at about **117** and Flash FM next at about **74**; V-Rock's figure is 32 but could run as high as 88. References to several tracks survive in the files, some of which look like placeholders carried over from GTA V. The poster calls the numbers rough estimates rather than a count of removed songs, and Rockstar has said nothing about how many were cut. [TwistedVoxel](https://twistedvoxel.com/gta-6-datamine-cut-songs/) reports the post. <span class="tag-rumour">rumour</span> (one forum analysis of ID gaps, no confirmation)
+
+That fits Pavlovich's description without proving it: licensing more than you use and leaving gaps in a listing are consistent, but a gap is not evidence that a specific song was cut for a specific reason. Nothing here changes the station count or the 800-plus songs he quoted.
 
 The [[music/gta-6-soundtrack-album|57-song Deluxe Album]] and [[music/gta-6-justice-score|Justice score album]] are release products with their own lists and dates. Neither is a substitute for the in-game library count. No mission placements or story examples from the interview are needed here.
 
