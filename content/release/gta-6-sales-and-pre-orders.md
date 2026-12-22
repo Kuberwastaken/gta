@@ -591,7 +591,7 @@ Shares rose about 8% after the Nov 9 report despite the bookings miss. <span cla
 
 ## How many copies will GTA 6 sell?
 
-These are earlier forecasts, not updated forecasts made after the November 20 company disclosure or realized totals.
+These are pre-launch forecasts, plus one labelled post-launch revision at the bottom of the table. None of them are Take-Two guidance or realized totals.
 
 <span class="tag-reported">reported</span> (analyst forecasts)
 
