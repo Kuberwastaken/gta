@@ -5,8 +5,8 @@ shortTitle: "Reviews and embargo"
 description: "GTA 6 reviews: spoiler-light verdicts, Metacritic snapshots, the Dec 1 Guinness record and eight wins at The Game Awards 2026."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-19
-verified: 2026-12-19
+updated: 2026-12-22
+verified: 2026-12-22
 weight: 12
 tags: ["release", "reviews", "rumours"]
 tldr: "GTA 6 reviews went **live on November 18, 2026**, praising the detailed world and central relationship, with pacing among the reservations. On **December 1** Guinness World Records certified it the **most critically acclaimed video game ever**: the second game to reach 99 on Metacritic, across a far larger review pool than Ocarina of Time's. Critic snapshots are not user scores or performance guarantees: Metacritic's own all-time ordering put the 1998 game back on top, and by **December 12** the aggregate had slipped to **98** after its first mixed review. At The Game Awards 2026 on December 10 it won **eight of its nine categories**, including Game of the Year, losing only Best Art Direction."
@@ -49,6 +49,10 @@ faq:
   - q: "Do strong reviews prove GTA 6 runs perfectly on my console?"
     a: "No. A critic's overall verdict is not a frame-time benchmark for every console, build or display. Check the tested platform and separate performance evidence before deciding."
 sources:
+  - title: "This is why Grand Theft Auto 6 is VGC's Game of the Year 2026"
+    url: "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/"
+    publisher: "VGC / Jordan Middler"
+    date: "Dec 21, 2026"
   - title: "PS Blog Game of the Year 2026: The Winners"
     url: "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/"
     publisher: "PlayStation.Blog / Sony Interactive Entertainment"
@@ -284,6 +288,12 @@ It is also the first Game of the Year for Rockstar, whose closest previous call 
 Jason Duval took the gold in Best New Character behind Lucia. The categories GTA VI did not win went to *The Witcher 3* remaster for Best Rerelease, *Call of Duty: Modern Warfare 4* for Best Multiplayer Experience, *Ghost of Yōtei: Echoes of Sekigahara* for Best Expansion, *Star Wars: Galactic Racer* for Best Sports Game, *Hades II* for Best Independent Game, *Microsoft Flight Simulator 2024* for Best PS VR2 Game, *God of War Sons of Sparta* for Best PS4 Game, and *The Witcher 4* as Most Anticipated.
 
 These are fan votes on Sony's blog, not a jury. They carry no weighting against the Metacritic and OpenCritic figures above, and the count differs from The Game Awards because the categories and voters are different: nine here, eight there, and the PlayStation list includes platform and accessibility categories the TGAs do not.
+
+## Which outlets have named it their game of the year?
+
+**December 22 source check:** [VGC named Grand Theft Auto 6 its Game of the Year 2026](https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/) on December 21, in a staff feature by Jordan Middler that calls the game a technical and artistic achievement and argues its success should not be reduced to award and sales counts. <span class="tag-confirmed">confirmed</span> (the outlet's own feature)
+
+That is one publication's editorial pick. It is not the Game Awards jury vote above, not Sony's blog poll, and not a review score, and the feature puts no number on the game. Outlet picks like this tend to arrive in a cluster at the end of December, so expect more of them; we will add the ones we can read at the outlet itself rather than treat any single list as a consensus.
 
 ## How to read reviews without spoiling launch
 
