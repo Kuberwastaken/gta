@@ -39,6 +39,8 @@ facts:
     v: "61.4M copies, about $5.4B (Dec 15 post)"
   - k: "All-time placement"
     v: "No. 10 best-selling, per GameSpot on that estimate"
+  - k: "UK retail sales volumes, November"
+    v: "+0.3% on the month (ONS)"
   - k: "UK boxed/code-in-box revenue"
     v: "£32M, Nov 19–21 (NielsenIQ estimate)"
   - k: "Sensor Tower weekend copies"
@@ -156,6 +158,15 @@ sources:
     publisher: "Ampere Analysis / Katie Holt"
     date: "Dec 10, 2026; checked Dec 13"
     tier: "primary"
+  - title: "Retail sales, Great Britain: November 2026"
+    url: "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+    publisher: "Office for National Statistics"
+    date: "Dec 18, 2026"
+  - title: "Huge demand for Grand Theft Auto VI drives up shop sales"
+    url: "https://www.bbc.com/news/articles/ckvg22dl1nq2o"
+    publisher: "BBC News"
+    date: "Dec 18, 2026"
+    tier: "secondary"
   - title: "The gaming industry in 2026 by the numbers, a summary of GamesIndustry.biz's Year in Numbers"
     url: "https://gameworldobserver.com/2026/12/23/the-gaming-industry-in-2026-by-the-numbers-an-overview-by-gamesindustry"
     publisher: "Game World Observer"
@@ -530,6 +541,14 @@ This is a panel of players who had logged play in the tracked games before launc
 | Combined games retail | £142 million, up 99% week on week | Physical/code-in-box software, console hardware and gaming accessories combined |
 
 NIQ describes these as estimates for the total traditional UK retail market, based on its retailer panel. The reporting week is **November 15–21, 2026**, with GTA VI's three-day launch period ending November 21. Black Friday falls in the following reporting week, so this is not a Black Friday sales result. We have read the issuer's methodology notes, not audited the underlying retailer data.
+
+### What did the official retail figures show?
+
+**December 23 source check:** the [Office for National Statistics' November retail bulletin](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026), released on December 18, is the official measure behind the headlines, and it is more careful than they were. Sales volumes across Great Britain rose **0.3% in November** from October and **2.7%** on November 2025, while the three months to November were up **0.1%**. In its own commentary the ONS says other non-food stores benefited from sales of games and consoles following gaming releases, and it does not name GTA VI. <span class="tag-confirmed">confirmed</span> (the statistical bulletin, read directly)
+
+[The BBC](https://www.bbc.com/news/articles/ckvg22dl1nq2o) put GTA VI in its headline and quoted the ONS's senior statistician, Hannah Finselbach, saying retailers' feedback showed they had done well from games and gaming consoles following recent releases; it also noted that November's Zelda: Ocarina of Time remake contributed. The Guardian and Reuters attributed the rise to GTA VI in the same way. RSM UK's Jacqui Baker is quoted putting electronics sales 35% higher than a year earlier. <span class="tag-reported">reported</span> (the outlets' attribution and an analyst's figure, neither of them a line in the bulletin) Both readings can be true at once: the ONS publishes a national retail series that also covers fuel, food and earlier-than-usual Black Friday promotions, and the three-month figure of 0.1% shows how small the game's contribution looks once the month is smoothed.
+
+A 0.3% national retail movement is not a GTA VI sales figure. It cannot be converted into copies, does not belong in any total on this page, and says more about how a single release can move a national statistic than about how the game is selling.
 
 ### Why do reports say biggest physical launch since 2019?
 
