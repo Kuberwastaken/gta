@@ -5,8 +5,8 @@ shortTitle: "The Album (soundtrack)"
 description: "Rockstar lists 57 GTA VI Deluxe Album tracks. Compare the list with four reported iTunes exclusives, the Justice score and the March 2027 CircoLoco album."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-16
-verified: 2026-12-16
+updated: 2026-12-23
+verified: 2026-12-23
 weight: 3
 tags: ["music", "soundtrack"]
 tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced Vice City Dreamin' on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date or tracklist yet. Apple also lists a separate one-track Real Dimez single, F**K THESE HOES, dated December 14, 2026."
@@ -324,6 +324,10 @@ The issuer's [Singles Chart report](https://www.officialcharts.com/chart-news/ja
 **Run Away With Me is an older licensed song, not a new track on The Album.** This is a game-linked singles list, not ten new Album releases or ten No.1 songs. The table follows the chart's shorter artist credits without replacing the fuller release credits above. Its singles measure combines streams and purchases across formats, not just Spotify. The linked current singles page rolls forward; these positions are a dated snapshot. No story placement is needed to explain the result.
 
 [Andre Paine's November 27 Music Week report](https://www.musicweek.com/labels/read/grand-theft-auto-vi-soundtrack-opens-with-almost-35-000-sales-as-multiple-tracks-enter-singles-chart/095607), citing Official Charts Company data, gives **34,743 first-week UK album consumption units**: **8,058 CDs, 17,608 vinyl, 378 downloads and 8,699 sales-equivalent streams**. <span class="tag-reported">reported</span> (trade reporting of chart data) The components sum to the reported total, but these are not 34,743 unique buyers, physical copies or raw streams. We have read the report, not audited its underlying chart data. It does not provide an edition-by-edition split that resolves the 57-versus-61-track storefront question, and these music units are separate from game sales.
+
+**December 23 source check:** the [current Official Singles Chart](https://www.officialcharts.com/charts/singles-chart/), dated **December 18–24**, still has **Flower In A Hurricane** (Justice / Tame Impala / SZA) in the top ten at **No. 7**, with a peak of 3 and nine weeks on the chart. <span class="tag-confirmed">confirmed</span> (the issuer's own table) The game-linked songs around it have mostly slipped as Christmas records take the upper chart: Run Away With Me is at 31, Go Easy at 58, Burn This S**t Down at 60 and Blood In Your Eyes at 100. A holiday-season chart is not a verdict on the album, and one week's position measures streams and sales in that week, not cumulative sales.
+
+**December 23 music-video check:** [BBC Newsbeat](https://www.bbc.com/news/articles/cwdrrj4pyg4yo) reported that **Travis Scott** posted a teaser for a music video for his GTA 6 soundtrack track, with **Manni L. Perez**, the actress who plays Lucia, appearing alongside him; the post passed 1.5 million likes and his caption says the full video will follow. <span class="tag-reported">reported</span> (the outlet's account of an Instagram post we have not opened) That is a music-video rollout, not a game announcement, and it changes nothing about the album, the score or the game's platforms. We have not embedded or reproduced the clip.
 
 ## Is the GTA 6 soundtrack on vinyl and CD?
 
