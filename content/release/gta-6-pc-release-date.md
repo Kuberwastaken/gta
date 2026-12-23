@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-23
-verified: 2026-12-23
+updated: 2026-12-24
+verified: 2026-12-24
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -41,6 +41,11 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "SixM, a FiveM-style multiplayer mod for the unofficial GTA 6 PC builds"
+    url: "https://www.notebookcheck.net/SixM-GTA-6-multiplayer-mod-to-release-before-GTA-Online-with-FiveM-like-role-playing.1487509.0.html"
+    publisher: "Notebookcheck / Adam Corsetti"
+    date: "Dec 23, 2026"
+    tier: "secondary"
   - title: "GTA VI Reportedly Runs on Steam Deck at 30 to 45 FPS via Unofficial PC Build"
     url: "https://twistedvoxel.com/gta-vi-steam-deck-unofficial-pc-build/"
     publisher: "TwistedVoxel / Salal Awan"
@@ -223,6 +228,14 @@ The new part is the direction of travel. The build targets AMD's RDNA graphics o
 **December 21 update:** the handheld question now has footage behind it. [TwistedVoxel](https://twistedvoxel.com/gta-vi-steam-deck-unofficial-pc-build/) and [VG Times](https://vgtimes.com/gaming-news/178377-gta-vi-reportedly-hits-30-45-fps-on-steam-deck-through-unofficial-build.html) report a Reddit video posted on December 20 showing the same PengVIn build running on a **Steam Deck** at a claimed **30 to 45 fps** with 2x frame generation. The poster's own settings list is the useful part: a custom Xbox Series S-derived preset, **1024 x 640** resolution, FSR 4 in Ultra Performance, Intel XeFG frame generation, ray tracing off and texture and level-of-detail settings at 0.25. <span class="tag-reported">reported</span> (one player's clip and settings list, relayed by two outlets)
 
 Read that as a demonstration, not a benchmark. The frame rate is a claimed range on a single clip at a very low internal resolution with generated frames included, both outlets say it is unclear whether the run is fully playable, and nothing about it has been independently measured or reproduced. It does not change the status of the game, the legal position or the malware warnings, and it is still an unofficial build on unsupported hardware. We have not run it.
+
+### December 24: a multiplayer framework for the unofficial builds
+
+**December 24 source check:** [Notebookcheck's Adam Corsetti](https://www.notebookcheck.net/SixM-GTA-6-multiplayer-mod-to-release-before-GTA-Online-with-FiveM-like-role-playing.1487509.0.html) reported on December 23 that a project called **SixM**, modelled on FiveM, planned to open a **beta on December 24** for multiplayer on the unofficial PC builds. The outlet describes servers run separately from the game, installable on Windows or Linux machines, Lua scripting for custom role-play, a launcher with accounts, and up to **512 players** per server, and attributes the announcement to the project and to an X account. <span class="tag-reported">reported</span> (a project's own announcement, relayed by one outlet; we have not seen the announcement itself and have tested nothing)
+
+This is the category the December 22 filing was aimed at. Six of its eight letters say the activity now extends to unauthorised multiplayer frameworks rather than single-player ports alone, and here is one such framework announcing a date. It also fills a gap players can see: Kotaku reported on December 9 that the official GTA Online follow-up is expected in summer 2027, which leaves months in which community projects can offer something the game does not yet have. Rockstar bought Cfx.re, the team behind FiveM, in 2023, so the FiveM model this borrows from is the studio's own property now, which makes an unaffiliated copy a different proposition from a mod for a single-player game.
+
+None of the specifics are verified. The player count, the scripting and the server requirements are the project's claims, a beta date is not a working service, and running any of it needs one of the unofficial builds described above, which Take-Two is pursuing and which carry the malware risk below. We have not downloaded, installed or joined anything, and we provide no links, invitations or setup steps. Nothing here changes the official position: no PC version, no date, no store page, and no Rockstar statement about multiplayer beyond the expected Online follow-up.
 
 ## Can a fake GTA 6 PC download contain malware?
 
