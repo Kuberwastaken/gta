@@ -5,8 +5,8 @@ shortTitle: "Reviews and embargo"
 description: "GTA 6 reviews: spoiler-light verdicts, Metacritic snapshots, the Dec 1 Guinness record and eight wins at The Game Awards 2026."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-22
-verified: 2026-12-22
+updated: 2026-12-23
+verified: 2026-12-23
 weight: 12
 tags: ["release", "reviews", "rumours"]
 tldr: "GTA 6 reviews went **live on November 18, 2026**, praising the detailed world and central relationship, with pacing among the reservations. On **December 1** Guinness World Records certified it the **most critically acclaimed video game ever**: the second game to reach 99 on Metacritic, across a far larger review pool than Ocarina of Time's. Critic snapshots are not user scores or performance guarantees: Metacritic's own all-time ordering put the 1998 game back on top, and by **December 12** the aggregate had slipped to **98** after its first mixed review. At The Game Awards 2026 on December 10 it won **eight of its nine categories**, including Game of the Year, losing only Best Art Direction."
@@ -294,6 +294,10 @@ These are fan votes on Sony's blog, not a jury. They carry no weighting against 
 **December 22 source check:** [VGC named Grand Theft Auto 6 its Game of the Year 2026](https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/) on December 21, in a staff feature by Jordan Middler that calls the game a technical and artistic achievement and argues its success should not be reduced to award and sales counts. <span class="tag-confirmed">confirmed</span> (the outlet's own feature)
 
 That is one publication's editorial pick. It is not the Game Awards jury vote above, not Sony's blog poll, and not a review score, and the feature puts no number on the game. Outlet picks like this tend to arrive in a cluster at the end of December, so expect more of them; we will add the ones we can read at the outlet itself rather than treat any single list as a consensus.
+
+**December 23 source check:** [Digital Foundry's 2026 Graphics of the Year Awards](https://www.digitalfoundry.net/features/digital-foundrys-2026-graphics-of-the-year-awards), published December 22, put GTA 6 at **number one** of ten, alongside three honourable mentions. Its entry credits the open-world scale, handcrafted detail and top-tier ray-traced global illumination, singles out the hair and character rendering, and says no other game came close for the top pick, while stating plainly that the game's **30 fps target** brings higher input lag with it. <span class="tag-confirmed">confirmed</span> (Digital Foundry's own feature)
+
+That is a technical outlet's award for visuals, not a game-of-the-year pick and not a clean performance verdict: the same entry is explicit that the frame rate is 30 and that it costs responsiveness. The frame-rate side is on [[release/gta-6-ps5-pro-performance|PS5 Pro performance]].
 
 ## How to read reviews without spoiling launch
 
