@@ -5,8 +5,8 @@ shortTitle: "Series S and cloud gaming"
 description: "GTA 6 on Series S, Xbox One cloud and Samsung smart TVs: Digital Foundry's lag test, ownership rules, and the console-free TV route."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-15
-verified: 2026-12-15
+updated: 2026-12-23
+verified: 2026-12-23
 weight: 9
 tags: ["release", "xbox", "platforms", "performance"]
 tldr: "GTA 6 runs **natively on Xbox Series S** at the same 30 fps target as Series X, but Digital Foundry now finds more frequent drops on Series S. Xbox One owners can stream it through **Xbox Cloud Gaming from 1 AM ET on Nov 19**, an hour after the native US unlock, but only if they buy the game. It is not in Game Pass, and PC or browser streaming is not available at launch. **PlayStation now also lists PS5 and PS Portal cloud streaming with Premium**; that is separate from Xbox access and is not a PS4 version. Since **December 8, 2026** it also streams on **Samsung Smart TVs through the Xbox app**, no console needed, in 28 listed regions."
@@ -23,6 +23,8 @@ facts:
     v: "No, must buy ($79.99 / $99.99)"
   - k: "Cloud without Game Pass"
     v: "Playtime purchasable from Nov 11"
+  - k: "Playing offline"
+    v: "Home Xbox only"
   - k: "PC/browser cloud"
     v: "No, not at launch"
 faq:
@@ -30,6 +32,8 @@ faq:
     a: "Microsoft told Windows Central on December 14 that it issued a fix and began removing incorrect suspensions linked to automatically shared achievements. On December 15, GamesRadar+ reported that The Verge's Tom Warren said he received another activity-feed suspension. Microsoft had not confirmed whether the issue recurred more widely. If your restriction is still active, check Xbox Enforcement History."
   - q: "How much input lag does GTA 6 add over Xbox Cloud Gaming?"
     a: "Digital Foundry measured 184.5ms end-to-end through Xbox One cloud versus 175.2ms locally on Series S, roughly 9ms extra in its wired fibre setup. That is not 9ms total latency or a promise for every connection. The cloud test also found worse frame pacing."
+  - q: "Can I play GTA 6 on Xbox without signing in?"
+    a: "Only on your home Xbox. Microsoft's guidance says a console set as your home Xbox can play your digital games offline, and only one console can hold that setting at a time. During the December 22 sign-in outage, players whose console was not their home Xbox were among those who could not start the game. Microsoft says it never changes the setting for you, so check it after a reset or an upgrade, and note you can switch it only five times in any one-year period."
   - q: "Can I play GTA 6 on a Samsung Smart TV without a console?"
     a: "Yes, since December 8, 2026. Xbox Wire and Samsung both say the game streams through the Xbox app in Samsung Gaming Hub on select Samsung TVs from 2021 onward, in 28 listed regions. You still need to own GTA VI, plus a Bluetooth controller, an Xbox account and about 20 Mbps. Owning it on Xbox means no second purchase, and saves carry over through your Xbox profile."
   - q: "Can I play GTA 6 on Xbox One?"
@@ -45,6 +49,20 @@ faq:
   - q: "Can I cloud-stream GTA 6 on PlayStation Portal?"
     a: "The current US PlayStation listing supports PS5 and PS Portal cloud streaming with Premium. Push Square reports a working UK PS5 test, says you must own the game and notes it is not included in the Premium catalogue. This is different from Remote Play from your own PS5."
 sources:
+  - title: "How home Xbox and game sharing work"
+    url: "https://support.xbox.com/en-US/help/hardware-network/console/my-home-xbox"
+    publisher: "Xbox Support"
+    date: "Checked Dec 23, 2026"
+  - title: "Xbox CTO explains the December 22 sign-in outage"
+    url: "https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year"
+    publisher: "Windows Central / Alexander Cope"
+    date: "Dec 23, 2026"
+    tier: "secondary"
+  - title: "Major Xbox outage resolved after gamers were unable to log in"
+    url: "https://www.bbc.com/news/articles/cqvggl7ee3j3o"
+    publisher: "BBC News"
+    date: "Dec 22, 2026"
+    tier: "secondary"
   - title: "Reported repeat Xbox activity-feed suspension"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/"
     publisher: "GamesRadar+"
@@ -237,6 +255,18 @@ Not at launch. Dexerto reports that Xbox's Matthew Ball confirmed no PC or brows
 **December 15 follow-up:** [GamesRadar+ reported](https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/) that The Verge reporter Tom Warren said he received another two-day Xbox activity-feed suspension after Microsoft's fix announcement. <span class="tag-reported">reported</span> (one firsthand account via GamesRadar+) Microsoft had not publicly addressed that follow-up when the outlet reported it. This does not establish a wider recurrence or a new cause.
 
 If you still see a restriction, sign in to [Xbox Enforcement History](https://support.xbox.com/en-US/help/family-online-safety/enforcement/enforcement-history) to check its status. Xbox says only some actions qualify for a [case review](https://support.xbox.com/en-US/help/family-online-safety/enforcement/how-to-submit-a-case-review); its customer support team does not have access to enforcement details. You do not need to know the achievement name or any story details to check your own account.
+
+## December 22: a sign-in outage kept some players out of GTA 6
+
+**December 23 source check:** Xbox's sign-in service failed on **December 22**, and some players could not start GTA 6 while it lasted. Xbox's status page logged the problem at **5:30 a.m. ET**; Xbox Support said most players could sign in again at **11:08 a.m. ET**, and called sign-in and other online services fully recovered at **11:58 a.m. ET**, about six and a half hours later. [The BBC reported](https://www.bbc.com/news/articles/cqvggl7ee3j3o) both the outage and the recovery notice, and that the status page warned features needing a sign-in, such as most games and apps, would be unavailable. <span class="tag-confirmed">confirmed</span> (Xbox's own status updates and recovery notice, as reported)
+
+**Why it happened:** Xbox's chief technology officer, Scott Van Vliet, said on December 22 that some of the cloud servers running Xbox services had fallen out of sync with each other, which broke sign-in and online play for many players. He said the fix had to reach each affected service individually, which is why recovery was gradual, and that the team is looking at how to prevent a repeat and recover faster. [Windows Central carried the statement](https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year) in full on December 23. <span class="tag-reported">reported</span> (the executive's own post, relayed by the outlet; we have not seen the post itself)
+
+**Why a single-player game was affected:** GTA VI shipped without an online mode, but Xbox's sign-in is what most digital games check before they start. That is why the failure reached a game that does not need a server to play, and why the physical route matters here: [[release/gta-6-physical-copy-no-disc|the boxed edition is a code in a box]], so it does not sidestep the check the way a disc would.
+
+**The setting that helps:** Microsoft's own guidance says a console set as your **home Xbox** can play your digital games offline. Only one console can be your home Xbox at a time, you can switch it up to **five times in any one-year period**, and Microsoft says it will never change the setting for you, so it is worth checking after a console reset or an upgrade from an Xbox One. Microsoft also makes a console your home Xbox automatically when you add an account, unless you choose "Lock it down" during setup. The path is Settings, then General, then Personalization, then My home Xbox. <span class="tag-confirmed">confirmed</span> (Microsoft's own support page, read December 23)
+
+We did not sit through the outage ourselves, and Microsoft's page describes the capability rather than promising that every title behaves identically offline. What we can say is narrower: the setting exists, it is what keeps a digital library startable when sign-in is down, and it is a per-console choice rather than something the game controls. The PlayStation version of the same problem is covered on [[release/gta-6-day-one-patch|the day-one patch page]], where a player keeping a PS5 offline was warned the licence would expire.
 
 ## Buying on Xbox
 

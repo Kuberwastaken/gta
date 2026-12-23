@@ -6,8 +6,8 @@ description: "GTA 6 pre-load opened Nov 10, 2026: PS5 at midnight local, Xbox at
 status: "mixed"
 published: 2026-11-15
 popular: true
-updated: 2026-12-22
-verified: 2026-12-22
+updated: 2026-12-23
+verified: 2026-12-23
 weight: 2
 tags: ["release", "preload", "ps5", "xbox"]
 tldr: "Pre-load opened on **Nov 10, 2026** (PS5 at midnight local, Xbox at 00:00 GMT worldwide). Rockstar says you need **up to 212 GB** free. Xbox's store shows 225.34 GB, but that is the same download counted in decimal units."
@@ -165,6 +165,10 @@ Auto-download settings alone do not prove the latest update installed. Open your
 ## How much data did the preload actually move?
 
 **December 22 source check:** [Akamai](https://www.akamai.com/blog/edge/akamai-delivered-gtavi-launch), the delivery network behind the console downloads, published its own figures on December 22. Between preloads opening on **November 9** and the unlock on **November 19** it delivered more than **1,990 petabytes** of the game to consoles, which it rounds to nearly **2 exabytes**, or about 400 million HD films. Traffic peaked near **55 Tbps** when preloads opened and reached **65 Tbps** on launch day. More than **99%** came from its edge rather than origin, 99.1% or higher on both platforms, and it says several denial-of-service attacks during the window were absorbed without interrupting downloads, the largest peaking at **471 Gbps**. <span class="tag-confirmed">confirmed</span> (the delivery network's own post)
+
+**December 23 detail:** the same post fills in the attack figures and the preload split. Its security team says it absorbed **dozens** of denial-of-service attacks aimed at Rockstar during launch week, many larger than **100 Gbps**, the largest at **471 Gbps** and **75.4 million packets per second**, and that it stopped more than **60 TB** of attack traffic that week. It says it has prevented more than **1,000 different denial-of-service attacks** on Rockstar's infrastructure since **August 2026**, that a firewall rule of Rockstar's own matched more than **135 billion** unwanted packets between November 17 and 24, including **45.6 billion** in a single hour on November 18, and that it stopped an HTTP flood of about **9.2 million** requests against rockstargames.com in under two minutes. <span class="tag-confirmed">confirmed</span> (the delivery network's own post)
+
+On the delivery side, **70%** of the total volume had reached consoles by the time the game unlocked, and launch traffic peaked regionally rather than all at once: about **68 Tbps** in the Americas, **44 Tbps** in Europe, the Middle East and Africa, and **14 Tbps** in Asia-Pacific, across more than 38 regional midnights. Console traffic settled around **40 Tbps** afterwards, about 50% above the level before preloads began. The post also records that it saw more sign-in problems for several hours ahead of the November 18 unlock, which is the launch-night counterpart to the [[release/gta-6-xbox-series-s-and-cloud-gaming|December 22 sign-in outage on Xbox]]. <span class="tag-confirmed">confirmed</span> (same post)
 
 The post also repeats two third-party measurements rather than its own: DE-CIX's record of **33 Tbps** across its internet exchanges when preloads began, and record UK broadband traffic at Virgin Media. Rockstar's senior vice president of online services, Tom Shepherd, is quoted praising the delivery partnership, which is a company statement rather than a measurement.
 
