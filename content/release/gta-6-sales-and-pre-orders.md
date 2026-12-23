@@ -5,12 +5,16 @@ shortTitle: "Sales and pre-orders"
 description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea about 61.4M at 25 days, plus company day-one figures and retail charts."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-22
-verified: 2026-12-22
+updated: 2026-12-23
+verified: 2026-12-23
 weight: 16
 tags: ["release", "sales", "take-two"]
 tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Its **December 15 post** puts **61.4M copies and about $5.4B**. Circana's December 17 November report, via The Verge and VGC, calls it the **biggest US launch by dollar sales** and the best-selling game to date on both PS5 and Xbox Series. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
 facts:
+  - k: "US 2026 paid-game chart"
+    v: "GTA VI No. 1, January to November (Circana)"
+  - k: "Japan 2026 physical chart"
+    v: "No. 8, 261,000 copies to Dec 6 (Famitsu)"
   - k: "Share of players' gaming time, week three"
     v: "55% (Open World, Dec 18)"
   - k: "Newzoo console ranking"
@@ -72,6 +76,8 @@ faq:
     a: "Yes, for 2026 to date in Circana retail data through the week ending November 21. That counts the boxed download-code release, not discs, and is not a final full-year ranking or an all-channel sales figure."
   - q: "Did GTA 6 sell 350,000 PS5 consoles?"
     a: "Ampere Analysis tracked more than 350,000 PS4 owners who upgraded to and played on PS5 during the roughly 12-day November launch window. That is console upgrade activity, not Sony retail sell-through, game copies or proof of why every person upgraded."
+  - q: "Was GTA 6 the best-selling game of 2026?"
+    a: "In the US and UK charts, yes. GamesIndustry.biz's Year in Numbers infographic puts GTA VI first on the US paid-game chart for January to November, using Circana data, and first in the UK for 2026 by revenue and by copies on Nielsen GfK's physical measure. In Japan it ranks eighth on Famitsu's retail chart with 261,000 physical copies to December 6. The UK and Japan charts count physical sales only, so neither covers digital purchases, and none of this is a Take-Two disclosure."
   - q: "How many copies did GTA 6 sell in Japan at launch?"
     a: "Famitsu estimates 200,759 PS5 retail copies in its November 16–22, 2026 chart, where GTA VI ranks No.1. Gematsu identifies the release as code-in-a-box. This is a Japanese retail estimate, not all digital-store purchases, an all-platform Japanese total or a new worldwide company disclosure."
   - q: "Did GTA 6 sell 58.5 million copies in November?"
@@ -150,6 +156,16 @@ sources:
     publisher: "Ampere Analysis / Katie Holt"
     date: "Dec 10, 2026; checked Dec 13"
     tier: "primary"
+  - title: "The gaming industry in 2026 by the numbers, a summary of GamesIndustry.biz's Year in Numbers"
+    url: "https://gameworldobserver.com/2026/12/23/the-gaming-industry-in-2026-by-the-numbers-an-overview-by-gamesindustry"
+    publisher: "Game World Observer"
+    date: "Dec 23, 2026"
+    tier: "secondary"
+  - title: "GTA 6 barely made the top 10 best-selling games of the year in Japan"
+    url: "https://www.thegamer.com/tomodachi-life-rhythm-heaven-groove-best-selling-physical-games-japan-2026/"
+    publisher: "TheGamer / Josh Coulson"
+    date: "Dec 23, 2026"
+    tier: "secondary"
   - title: "Japan weekly estimated software and hardware sales, November 16–22"
     url: "https://www.famitsu.com/article/202611/95209"
     publisher: "Famitsu"
@@ -527,6 +543,25 @@ NIQ reports **PS5 sales up 46%** and **Xbox Series sales up 75%** week on week, 
 
 Do not add the £142 million market total to GTA VI's £32 million: the former includes the latter and covers hardware and accessories as well. Neither should be added to Take-Two's worldwide day-one disclosure or used as a new cumulative company sales figure. The dates, channels, currencies and issuers differ.
 
+## Where does GTA 6 land in the year-end numbers?
+
+**December 23 source check:** GamesIndustry.biz published its Year in Numbers 2026 infographic on December 22, and the figures below come from [Game World Observer's summary of it](https://gameworldobserver.com/2026/12/23/the-gaming-industry-in-2026-by-the-numbers-an-overview-by-gamesindustry) and [TheGamer's report on the Japanese chart](https://www.thegamer.com/tomodachi-life-rhythm-heaven-groove-best-selling-physical-games-japan-2026/), cross-read against each other. We could not retrieve the infographic's own article page, which is why this is graded reported rather than confirmed. <span class="tag-reported">reported</span> (two outlets summarising one trade publication's infographic, which draws on Newzoo, Sensor Tower, Circana, Nielsen GfK and Famitsu)
+
+| Measure | Figure and scope |
+| --- | --- |
+| Global games spending, 2026 | $216.9 billion, up 7.6% on 2025 (Newzoo, all platforms and business models) |
+| Mobile / PC / console spending | $122.1B / $47.4B / $47.3B (same source; console and PC almost level) |
+| Players / players who spend | 3.7 billion / 1.65 billion (same source) |
+| US paid-game chart | GTA VI No. 1, January to November (Circana, major platforms, revenue) |
+| UK 2026 chart | GTA VI No. 1 by revenue and by copies (Nielsen GfK, physical sales only) |
+| Japan 2026 chart | GTA VI No. 8, 261,000 physical copies to December 6; Tomodachi Life: Living the Dream led on 1.67 million (Famitsu, retail only) |
+| Global PC and console units | GTA VI No. 1, then EA Sports FC 26, Forza Horizon 6, Meccha Chameleon, EA Sports FC 27 (copies, not revenue) |
+| Press coverage | About 87,200 publications mentioning GTA VI (GamesIndustry.biz's own count) |
+
+Read the columns before the headline. The US chart runs January to November and measures revenue on major platforms, so it is not a unit total. The UK and Japan charts count physical sales only, which matters for a game sold as code in a box: Japan's retail tally says more about how much shelf space the game got than about how many Japanese players own it, and Tomodachi Life's lead is a Nintendo-platform story rather than a verdict on GTA VI. The global unit ranking mixes platforms and territories into one list.
+
+None of this is a Take-Two disclosure, and none of it should be added to the estimates above. It is a different kind of number: one trade publication's year-end picture, assembled from several trackers, useful for where the game sits relative to the rest of 2026 rather than for how many copies exist.
+
 ## How did GTA 6 launch at Japanese retail?
 
 **November 28 source check:** [Famitsu's November 26 weekly chart](https://www.famitsu.com/article/202611/95209) puts GTA VI for PS5 at **No.1 with an estimated 200,759 copies** for **November 16–22, 2026**. The game launched on Thursday, November 19, so its opening sales fall within the final four calendar days of that reporting week. [Gematsu's chart translation](https://www.gematsu.com/2026/11/famitsu-sales-11-16-26-11-22-26) identifies the release as **code-in-a-box sold at retail**, not a disc edition. <span class="tag-reported">reported</span> (Famitsu estimates)
@@ -539,6 +574,8 @@ Do not add the £142 million market total to GTA VI's £32 million: the former i
 | Nintendo Switch 2 hardware | 36,817 consoles | Same territory and reporting week; a hardware comparison, not game sales |
 
 Famitsu's software-chart note combines **packaged software, download cards and console-preinstalled versions**. It does not turn a retail box containing a download code into a PlayStation Store purchase. This result is not an all-channel or all-platform Japanese GTA VI total, a count of discs, or a new Rockstar sales disclosure. Do not add it to Alinea's worldwide cumulative estimates or Take-Two's earlier company figures.
+
+**December 23 update:** the same year-end infographic puts GTA VI at **No. 8** on Famitsu's Japanese retail chart for 2026, with **261,000 physical copies to December 6**. That is the cumulative version of the launch-week figure above, and it means roughly **60,000 further physical copies** sold in the two and a half weeks after launch week, on the same retail-only measure. <span class="tag-reported">reported</span> (Famitsu data via two outlets summarising GamesIndustry.biz's infographic) The chart counts packaged copies, download cards and preinstalled consoles, not PlayStation Store purchases, so it cannot be read as a total for Japanese players.
 
 The hardware total above is calculated from Famitsu's **79 standard PS5 + 40,362 Digital Edition + 1,031 Pro**. That family total exceeds Switch 2 for this week, but the chart alone does not establish a first-ever record, a lasting market reversal or how many consoles GTA VI caused people to buy. Digital Edition hardware share also cannot reveal which GTA edition those buyers chose or whether each bought the game. These Japanese unit estimates are separate from the UK retail revenue and growth rates above.
 
