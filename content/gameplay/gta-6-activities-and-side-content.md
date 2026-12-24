@@ -5,8 +5,8 @@ shortTitle: "Activities and side content"
 description: "GTA 6's 18 reported side activities, from scuba diving and hunting to gyms, tattoo parlors and circuit racing, plus how dates and workouts change Jason and Lucia."
 status: "reported"
 published: 2026-11-15
-updated: 2026-11-25
-verified: 2026-11-25
+updated: 2026-12-24
+verified: 2026-12-24
 weight: 8
 tags: ["gameplay", "wildlife", "guides"]
 tldr: "Previews list 18 activities, including **fishing, hunting, scuba diving, skydiving, jet skis, basketball, mini-golf, pool, gyms, barbers, tattoo parlors and circuit racing**. Partner activities feed Jason and Lucia's relationship, and gyms change physique and stamina."
@@ -102,6 +102,10 @@ sources:
     url: "https://www.dazeddigital.com/life-culture/article/70859/1/gta-6-grand-theft-auto-vi-rockstar-exclusive-deep-dive-game-unparalleled-world"
     publisher: "Dazed"
     date: "Aug 2026"
+  - title: "All the GTA 6 Christmas easter eggs to enjoy this holiday"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/"
+    publisher: "GamesRadar+ (Danielle Rose)"
+    date: "Dec 24, 2026; checked Dec 24"
 related: ["world/gta-6-wildlife-and-animals", "characters/jason-and-lucia-relationship", "guides/gta-6-how-long-to-beat"]
 ---
 
@@ -200,5 +204,13 @@ RydeMe, an Uber parody in which passengers chat, is the one job-style app previe
 ## How long is GTA 6 with side content?
 
 Rob Nelson reportedly said his own playthrough took about 80 hours; Red Bull frames that as a full run with optional content <span class="tag-reported">reported</span>. Other outlets read 80 hours as the story alone, with side content pushing past 100. Rockstar has given no official runtime, and the map opens gradually as you explore. See [[guides/gta-6-how-long-to-beat|how long to beat GTA 6]].
+
+## What holiday content is in GTA 6?
+
+**December 24 source check:** the game shipped with a handful of Christmas touches rather than a seasonal event. [GamesRadar+ lists five](https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/), all permanent finds rather than something patched in for December: the **Holiday House** in Key Lento, which is decorated outside and in, with a sleigh on the roof and a decorated boat parked alongside; a **festive poodle** you can pet; a **Christmas speedboat**; a **candy cane** among the fish you can catch; and a **jolly paintjob** for a vehicle. <span class="tag-reported">reported</span> (one outlet's guide; we have not visited the locations)
+
+The house is reachable from Chapter 1 and is scanned with the phone's WAiNK app like other curiosities, per the same guide. That fits the [[gameplay/gta-6-phone-and-social-media|phone's scanning system]] rather than a separate holiday menu.
+
+Two things this does not establish. GamesRadar+ says Leonida gets **no snow** this year, so videos claiming snowfall are not showing something the released game does; and none of this is a limited-time event with dates, rewards or a login requirement. We have not tested whether any of it changes after the holidays.
 
 Surfing, an old rumour, and any business-ownership system remain unannounced <span class="tag-rumour">rumour</span>. Every graded system sits on the [[gameplay/gta-6-gameplay-features-confirmed|confirmed features list]] and the [[gameplay/index|gameplay hub]].

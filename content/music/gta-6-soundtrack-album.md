@@ -5,8 +5,8 @@ shortTitle: "The Album (soundtrack)"
 description: "Rockstar lists 57 GTA VI Deluxe Album tracks. Compare the list with four reported iTunes exclusives, the Justice score and the March 2027 CircoLoco album."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-23
-verified: 2026-12-23
+updated: 2026-12-24
+verified: 2026-12-24
 weight: 3
 tags: ["music", "soundtrack"]
 tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced Vice City Dreamin' on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date or tracklist yet. Apple also lists a separate one-track Real Dimez single, F**K THESE HOES, dated December 14, 2026."
@@ -49,6 +49,14 @@ faq:
   - q: "Is there a physical GTA 6 soundtrack?"
     a: "Yes. Rockstar lists CD and vinyl formats. This is a format summary, not a current stock, price or shipping check. Several outlets noted the irony that the album gets physical formats while the game's boxed edition has no disc."
 sources:
+  - title: "See Travis Scott, Manni L. Perez in 'Burn This Shit Down' Video"
+    url: "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/"
+    publisher: "Rolling Stone"
+    date: "Dec 24, 2026; checked Dec 24"
+  - title: "Travis Scott Recruits Manni L. Perez for Burn This Sh-- Down Video"
+    url: "https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/"
+    publisher: "Billboard"
+    date: "Dec 24, 2026; checked Dec 24"
   - title: "F**K THESE HOES - Single, Real Dimez"
     url: "https://music.apple.com/us/album/f-k-these-hoes-single/6845298935"
     publisher: "Apple Music catalogue"
@@ -328,6 +336,10 @@ The issuer's [Singles Chart report](https://www.officialcharts.com/chart-news/ja
 **December 23 source check:** the [current Official Singles Chart](https://www.officialcharts.com/charts/singles-chart/), dated **December 18–24**, still has **Flower In A Hurricane** (Justice / Tame Impala / SZA) in the top ten at **No. 7**, with a peak of 3 and nine weeks on the chart. <span class="tag-confirmed">confirmed</span> (the issuer's own table) The game-linked songs around it have mostly slipped as Christmas records take the upper chart: Run Away With Me is at 31, Go Easy at 58, Burn This S**t Down at 60 and Blood In Your Eyes at 100. A holiday-season chart is not a verdict on the album, and one week's position measures streams and sales in that week, not cumulative sales.
 
 **December 23 music-video check:** [BBC Newsbeat](https://www.bbc.com/news/articles/cwdrrj4pyg4yo) reported that **Travis Scott** posted a teaser for a music video for his GTA 6 soundtrack track, with **Manni L. Perez**, the actress who plays Lucia, appearing alongside him; the post passed 1.5 million likes and his caption says the full video will follow. <span class="tag-reported">reported</span> (the outlet's account of an Instagram post we have not opened) That is a music-video rollout, not a game announcement, and it changes nothing about the album, the score or the game's platforms. We have not embedded or reproduced the clip.
+
+**December 24 update:** the video has since been published. [Rolling Stone](https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/) and [Billboard](https://www.billboard.com/music/rb-hip-hop/travis-scott-grand-theft-auto-vi-manni-l-perez-lucia-burn-this-shit-down-video-1236412661/) both report it as the official video for **Burn This Shit Down**, a track already on the album list above, directed by **Gabriel Moses** and starring Scott with **Manni L. Perez** playing Lucia. NME, Kotaku and Polygon carried the same account on December 23 and 24. <span class="tag-reported">reported</span> (outlet accounts; we have not opened the video)
+
+The one distinction worth keeping: a soundtrack song now has a music video with the game's lead actress in character. That is a promotional crossover, not new in-game content, a story scene or a platform announcement, and it does not add a track to the album.
 
 ## Is the GTA 6 soundtrack on vinyl and CD?
 
