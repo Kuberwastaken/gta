@@ -5,8 +5,8 @@ shortTitle: "Boobie Ike"
 description: "Boobie Ike owns real estate, a strip club and a studio in GTA 6's Vice City, and co-runs Only Raw Records. His Rockstar bio, pull quotes and Extended Look role."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-20
-verified: 2026-11-20
+updated: 2026-12-24
+verified: 2026-12-24
 weight: 22
 tags: ["characters", "vice-city", "music", "story"]
 tldr: "Boobie Ike is **a local Vice City legend** who turned his street years into **real estate, a strip club and a recording studio**. His main bet is **Only Raw Records** with Dre'Quan Priest. His own pull quote says **drug money pays for it all**, and he is reported as the client for a drug pickup in the Extended Look."
@@ -93,6 +93,8 @@ His club and studio haven't been placed on a map either. The Vice City districts
 ## Who voices Boobie Ike?
 
 [Rockstar's official credits](https://www.rockstargames.com/VI/credits) name **Mike Forbs** as **Boobie Ike**. <span class="tag-confirmed">confirmed</span> This November 20 update replaces the pre-launch uncertainty on this page. The credit names the performer; it does not separately assign every voice, capture and stunt contribution. See [[characters/gta-6-voice-actors-and-cast|voice actors and cast]] for the limited, pre-release-profile cast table.
+
+**December 24 update:** Forbs has also said that players sent him hate messages and death threats over how Boobie treats [[characters/lucia-caminos|Lucia]], in an interview with WatchMojo's Young Deuces reported by [GamesRadar+](https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/) on December 22 and [IGN](https://in.ign.com/grand-theft-auto-vi/280258/gta-6-boobie-ike-actor-says-hes-received-death-threats-for-the-way-his-character-treats-lucia) on December 23. <span class="tag-reported">reported</span> That is an account of how some players reacted to the performance, and it says nothing about Boobie's role in the story. The [[characters/gta-6-voice-actors-and-cast|cast page]] carries the detail.
 
 ## Open questions
 

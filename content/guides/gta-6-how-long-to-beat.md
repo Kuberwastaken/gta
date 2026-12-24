@@ -5,8 +5,8 @@ shortTitle: "How long to beat"
 description: "Insider Gaming reports a roughly 50-hour GTA 6 story and estimates 200 hours for completionists. Neither is official or a measured player average."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-23
-verified: 2026-12-23
+updated: 2026-12-24
+verified: 2026-12-24
 weight: 5
 tags: ["guides", "story", "gameplay"]
 tldr: "Rockstar has published **no official runtime**. Insider Gaming reports **around 50 hours for the campaign** and estimates **around 200 for Platinum/Mythic completion**. Those are pre-release source claims, not measured player averages. Rob Nelson's reported 80-hour run included optional goals, so the figures do not describe the same route. The fastest verified run so far is **21:38:06** on the speedrun.com Any% board, a routing floor rather than a typical playtime. A month after launch, **11.0% of tracked PlayStation profiles** had the trophy for completing the final mission."
@@ -25,6 +25,8 @@ facts:
     v: "21:38:06 Any%, Dec 16"
   - k: "Players who finished the story"
     v: "11.0% PS, 11.8% Xbox (Dec 21)"
+  - k: "After the story"
+    v: "Returns to before the final mission"
   - k: "201-mission claim"
     v: "Rumour"
 faq:
@@ -34,6 +36,8 @@ faq:
     a: "The speedrun.com Any% leaderboard lists a verified run of 21:38:06, set and verified on December 16, 2026, the first completion under 24 hours. Any% means finishing the story by any route with side content ignored, so it is a floor set by routing and skips, not a typical playtime. The next two runs on the board are 24:41:58 and 29:48:04."
   - q: "How many players have finished GTA 6?"
     a: "Around 11% of the PlayStation profiles PSNProfiles tracks had the trophy for completing the final mission on December 21, 2026, a month after launch, and IGN reports 11.77% on Xbox from TrueAchievements. These are third-party trackers counting accounts, not Rockstar or Sony statistics."
+  - q: "Can you keep playing GTA 6 after finishing the story?"
+    a: "Yes, but not in a world set after the ending. Completing the campaign returns you to a point before the final mission, so Leonida stays open for side content you have not finished. Rob Nelson told VGC on December 22, 2026 that a post-story mode would have meant supporting many different game states, and that continued criminality did not make sense for the two leads."
   - q: "How many missions are in GTA 6?"
     a: "Rockstar has published no mission count. Insider Gaming reports nearly 100 missions across five chapters. That is unconfirmed, as is the older 201-mission claim covered by Forbes."
   - q: "Is GTA 6 longer than GTA 5?"
@@ -57,6 +61,10 @@ sources:
     url: "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/"
     publisher: "Dexerto / Joe Pring"
     date: "Dec 21, 2026"
+  - title: "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more"
+    url: "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+    publisher: "VGC (Jordan Middler)"
+    date: "Dec 22, 2026; checked Dec 24"
   - title: "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story"
     url: "https://in.ign.com/grand-theft-auto-vi/280124/most-gta-6-players-are-taking-their-time-with-just-11-of-fans-beating-the-story"
     publisher: "IGN / Rhiannon Bevan"
@@ -167,3 +175,13 @@ Most of the drop happens between Chapter 2 and Chapter 3, which is where the map
 Some limits on these figures. They come from third-party trackers reading platform trophy data, not from Rockstar or Sony. PSNProfiles counts only the profiles registered with it, so the base is not every PS5 player and it skews towards people who care about trophies. The page also lists two percentages for each trophy and does not label the two scopes clearly, so we cite the lower, all-profile figure that the outlets used. And the share can only rise as more players finish, which makes it a snapshot rather than a completion rate for the game's life.
 
 One comparison worth keeping in proportion: IGN notes GTA V sits around 30% completion on PlayStation. That number is helped by people who bought GTA V for its online mode and never touched the story, and GTA 6 has no online mode yet, so the two are not measuring the same population.
+
+## Can you keep playing after the story?
+
+**December 24 source check:** yes, but there is no world state set after the ending. Finishing the campaign puts you back at a point before the final mission, so Leonida stays open for side content you have not completed while the story is over. <span class="tag-reported">reported</span>
+
+Rob Nelson explained the choice to [VGC's Jordan Middler](https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/) on December 22. A post-story mode would have meant supporting "so many different game states" depending on how a player's campaign ended, and he did not think continued criminality made sense for the two leads: "Why would they still be criminals? It just didn't make sense for their story to persist, so we needed an ending, and that's why we chose the structure that we chose." <span class="tag-reported">reported</span> (developer interview)
+
+That is a design explanation, not a statement about content to come. The interview we read does not say whether a post-ending mode could arrive in a later update, and it does not promise story DLC. [VICE relayed the same quotes](https://www.vice.com/en/article/rockstar-explains-gta-6-post-game-mode-ending/) on December 22.
+
+This page stays spoiler-light, so nothing above describes what happens in the final mission or how the story resolves; VGC's feature carries a spoiler warning for the rest. What Rockstar has said about the online mode's timing is on the [[release/gta-6-gta-online-status|GTA Online status page]], and the mechanics of a fresh save are in [[guides/gta-6-tips-before-you-start|tips before you start]].

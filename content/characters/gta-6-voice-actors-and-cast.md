@@ -5,8 +5,8 @@ shortTitle: "Voice actors and cast"
 description: "Rockstar credits Dylan Rourke as Jason and Manni L. Perez as Lucia. The nine performers behind its pre-release character profiles, without new story roles."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-20
-verified: 2026-11-20
+updated: 2026-12-24
+verified: 2026-12-24
 weight: 4
 tags: ["cast", "characters", "rumours", "debunked"]
 tldr: "**Rockstar now publishes the GTA VI cast in its official credits.** Dylan Rourke plays Jason Duval, Manni L. Perez plays Lucia Caminos and Stephen Root plays Brian Heder. The table covers the nine people from the pre-release character profiles, not surprise roles or story outcomes."
@@ -19,6 +19,8 @@ facts:
     v: "Manni L. Perez (confirmed)"
   - k: "Jason"
     v: "Dylan Rourke (confirmed)"
+  - k: "Actor harassment"
+    v: "Death threats reported (Dec 22-23)"
   - k: "Debunked"
     v: "Troy Baker, Roger Craig Smith as Jason"
   - k: "Scope here"
@@ -28,6 +30,8 @@ faq:
     a: "Rockstar credits Manni L. Perez as Lucia Caminos."
   - q: "Did Manni Perez confirm she plays Lucia?"
     a: "The current confirmation is Rockstar's official credits. Earlier disputed social posts are not the basis for that confirmation."
+  - q: "Have GTA 6's actors faced harassment from fans?"
+    a: "Yes, according to Mike Forbs, who plays Boobie Ike. He told WatchMojo's Young Deuces that players sent him hate messages and death threats over how his character treats Lucia, reported by GamesRadar+ on December 22, 2026 and IGN on December 23. Neither Rockstar nor Take-Two has commented publicly."
   - q: "Who plays Jason Duval in GTA 6?"
     a: "Rockstar credits Dylan Rourke as Jason Duval."
   - q: "Is Stephen Root in GTA 6?"
@@ -45,6 +49,14 @@ sources:
     publisher: "Rockstar Games"
     date: "Fetched Nov 15, 2026"
     tier: "primary"
+  - title: "GTA 6 players sent Boobie Ike's actor hate messages and death threats because his character is very disrespectful to Lucia"
+    url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/"
+    publisher: "GamesRadar+ (Jordan Gerblick)"
+    date: "Dec 22, 2026; checked Dec 24"
+  - title: "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia"
+    url: "https://in.ign.com/grand-theft-auto-vi/280258/gta-6-boobie-ike-actor-says-hes-received-death-threats-for-the-way-his-character-treats-lucia"
+    publisher: "IGN (Rhiannon Bevan)"
+    date: "Updated Dec 23, 2026; checked Dec 24"
   - title: "Fan-Favorite 'King of the Hill' Star Officially Joins 'GTA 6' Cast"
     url: "https://collider.com/gta-6-stephen-root-brian-heder-king-of-the-hill/"
     publisher: "Collider"
@@ -119,6 +131,14 @@ The credits write Cal and Dre’Quan without the surnames used in their official
 ## Who plays Jason and Lucia?
 
 **Dylan Rourke is Jason Duval; Manni L. Perez is Lucia Caminos.** Both pairings appear directly in Rockstar's Main Cast section. That replaces voice comparisons, likeness theories and user-edited IMDb listings as the evidence. The actors' identities do not establish anything about [[characters/jason-and-lucia-relationship|the characters' relationship]] or the story's outcome.
+
+## Have GTA 6's actors faced harassment?
+
+**December 24 source check:** yes, and it comes from players reacting to the character rather than to the performance. **Mike Forbs**, credited as [[characters/boobie-ike|Boobie Ike]], told WatchMojo's **Young Deuces** that he had received hate messages and death threats over the way his character treats [[characters/lucia-caminos|Lucia]]. [GamesRadar+ reported the interview](https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/) on December 22 and [IGN followed on December 23](https://in.ign.com/grand-theft-auto-vi/280258/gta-6-boobie-ike-actor-says-hes-received-death-threats-for-the-way-his-character-treats-lucia). <span class="tag-reported">reported</span>
+
+Forbs agreed with the interviewer that Boobie is "very disrespectful" to Lucia, and described his life "slowly changing" after launch as "random hate messages" arrived. GamesRadar+ says it has the first message he described and withheld it because of its language, so this page does not repeat it either. We found no public comment on the harassment from Rockstar or Take-Two.
+
+IGN put it alongside earlier cases: Laura Bailey after The Last of Us Part 2, and Ned Luke, who played Michael in GTA V, being repeatedly swatted while streaming. A credited performance is not the character. What an actor says happened to them is evidence about how some players behave, not about the story, and it does not change any of the credits above.
 
 ## Is Stephen Root Brian Heder?
 
