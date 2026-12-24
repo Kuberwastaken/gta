@@ -305,7 +305,7 @@ Before pre-load opened, guesses of a 15 to 50 GB day-one patch circulated. None 
 
 **No.** [Rockstar's title-update notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/) still open with the **December 8** entry (01.003.001), rechecked December 24, and nothing newer has been published. <span class="tag-confirmed">confirmed</span> (Rockstar's own notes page, read directly)
 
-**December 24 recheck:** the relabelled lists are still circulating a fortnight after the expected dates passed, and the answer has not changed. Rockstar's page carries no entry after December 8, and every outlet we have seen check the lists since December 20 has landed on the same conclusion by reading that page. Nothing in the circulating material is a Rockstar changelog.
+**December 24 recheck:** the relabelled lists are still circulating, and the answer has not changed. Rockstar's page carries no entry after December 8, and every outlet we have seen check the lists since December 20 has landed on the same conclusion by reading that page. Nothing in the circulating material is a Rockstar changelog.
 
 **"1.004" is not a Rockstar version number.** It is community shorthand for a possible fourth update, and [GamePro](https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html) is running a live ticker on the expectation rather than on a release. The weekly rhythm of November 23, November 30 and December 8 led players to expect another build around December 14 or 15; those dates passed without one.
 
