@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-24
-verified: 2026-12-24
+updated: 2026-12-25
+verified: 2026-12-25
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -41,6 +41,14 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "SIXM trademark application 50286541 (USPTO TSDR record)"
+    url: "https://tsdr.uspto.gov/statusview/sn50286541"
+    publisher: "USPTO"
+    date: "Filed Dec 23, 2026; read Dec 25"
+  - title: "Take-Two Files SixM Trademark, a Name Used by GTA 6 Mods"
+    url: "https://outsidergaming.com/sixm-trademark/"
+    publisher: "Outsider Gaming (AJ Churchill)"
+    date: "Dec 24, 2026; checked Dec 25"
   - title: "SixM, a FiveM-style multiplayer mod for the unofficial GTA 6 PC builds"
     url: "https://www.notebookcheck.net/SixM-GTA-6-multiplayer-mod-to-release-before-GTA-Online-with-FiveM-like-role-playing.1487509.0.html"
     publisher: "Notebookcheck / Adam Corsetti"
@@ -240,6 +248,14 @@ This is the category the December 22 filing was aimed at. Six of its eight lette
 That changelog also adds a risk the announcement did not lead with. The December 22 release puts a **crypto wallet** into the mod's in-game phone, with token creation and trading, and the changelog itself says real transactions cost SOL and carry financial risk. A multiplayer mod that holds a wallet is a different proposition from one that does not: it asks for funds as well as trust, and connecting a wallet to an unvetted project exposes money rather than just a game install. We have not tested any of it, and our advice is not to connect a wallet to it.
 
 None of the specifics are verified. The player count, the scripting and the server requirements are the project's claims, a beta date is not a working service, and running any of it needs one of the unofficial builds described above, which Take-Two is pursuing and which carry the malware risk below. We have not downloaded, installed or joined anything, and we provide no links, invitations or setup steps. Nothing here changes the official position: no PC version, no date, no store page, and no Rockstar statement about multiplayer beyond the expected Online follow-up.
+
+### December 23: Take-Two applies to trademark the SixM name
+
+**December 25 source check:** Take-Two has applied to register **SIXM** as a trademark. We read the [USPTO record](https://tsdr.uspto.gov/statusview/sn50286541) directly: application **50286541**, filed **December 23, 2026**, standard-character mark, status live and awaiting examination, owner **Take-Two Interactive Software, Inc.**, and a priority claim on a **UK application filed December 21** (UK00004492441). The goods listed cover game software generally and, specifically, software "for modifying, customising, and running multiplayer video games", software for "creating, managing, and hosting dedicated video game servers", and software development kits. <span class="tag-confirmed">confirmed</span> (the register record, read directly) [Outsider Gaming reported the filing](https://outsidergaming.com/sixm-trademark/) on December 24 and said it had not seen it reported elsewhere.
+
+What the record does not say matters as much as what it does. This is an application waiting for an examiner, not a registered mark, and it is not legal action: no defendant, no notice, no takedown attached to it. The filing names no fan project and gives no reason, and we have found no public statement from Take-Two or Rockstar about it. The name is the one the multiplayer project above uses, and the filing dates fall between the December 22 GitHub notice and the beta that project was reported to plan for December 24. The record draws no line between those events and we are not drawing one for it.
+
+One piece of context belongs here rather than in the inference: Cfx.re, the FiveM team, has been part of Rockstar since 2023, so the name of the next game's multiplayer being a FiveM-shaped one is a plausible thing for a publisher to want for itself. Plausible is not established. The only fact this filing gives us is that Take-Two has asked for the mark, and an application can be abandoned, refused or registered without anything visible changing for the projects using the name.
 
 ## Can a fake GTA 6 PC download contain malware?
 
