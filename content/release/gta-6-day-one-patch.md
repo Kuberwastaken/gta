@@ -5,8 +5,8 @@ shortTitle: "Day-one patch"
 description: "Rockstar's official notes for the December 8 and November 30 GTA 6 updates: mission blockers, autosave, heat haze and weather; reported sizes kept separate."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-21
-verified: 2026-12-21
+updated: 2026-12-24
+verified: 2026-12-24
 weight: 14
 tags: ["release", "preload", "ps5", "xbox"]
 tldr: "**Rockstar has published official notes for the December 8 update (1.003.001) and the November 30 update (930.087.001)**: mission blockers, autosave, the heat-haze effect, player models, Wanted levels and LOD pops in December, then a long November list across progression, weather, stability and behaviour. Versions and sizes (**~600 MB PS5 / 1.77 GB Xbox** in December; **1.178 GB / 2.34 GB** in November) remain outlet-reported. Older builds stay below."
@@ -303,7 +303,9 @@ Before pre-load opened, guesses of a 15 to 50 GB day-one patch circulated. None 
 
 ## Is update 1.004 out?
 
-**No.** [Rockstar's title-update notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/) still open with the **December 8** entry (01.003.001), rechecked December 21, and nothing newer has been published. <span class="tag-confirmed">confirmed</span> (Rockstar's own notes page, read directly)
+**No.** [Rockstar's title-update notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/) still open with the **December 8** entry (01.003.001), rechecked December 24, and nothing newer has been published. <span class="tag-confirmed">confirmed</span> (Rockstar's own notes page, read directly)
+
+**December 24 recheck:** the relabelled lists are still circulating a fortnight after the expected dates passed, and the answer has not changed. Rockstar's page carries no entry after December 8, and every outlet we have seen check the lists since December 20 has landed on the same conclusion by reading that page. Nothing in the circulating material is a Rockstar changelog.
 
 **"1.004" is not a Rockstar version number.** It is community shorthand for a possible fourth update, and [GamePro](https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html) is running a live ticker on the expectation rather than on a release. The weekly rhythm of November 23, November 30 and December 8 led players to expect another build around December 14 or 15; those dates passed without one.
 
