@@ -41,6 +41,10 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "GTA 6 Unofficial PC Port Vodka Continued 1.0.2 Released"
+    url: "https://vgtimes.com/gaming-news/178706-vodka-continued-v1-0-2-follows-vodka-shutdown-but-its-42-fps-test-used-v1-0-0.html"
+    publisher: "VGTimes (Hennadiy Chemeris)"
+    date: "Dec 25, 2026; checked Dec 25"
   - title: "VODKA, one of the largest unofficial GTA VI PC projects, discontinued following Take-Two takedown"
     url: "https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown"
     publisher: "VideoCardz"
@@ -330,6 +334,10 @@ The sequence is the part worth being precise about. The December 22 notice went 
 So we are not saying the takedown ended the project. What is established is a sequence of three dated events and a public statement that the project is over. What is not established is why, whether any notice beyond the December 22 filing exists, or whether the same thing will happen to the other projects named above. Tequila was still reported shipping 0.6.0 on December 24, the same day this statement appeared, which is one reason not to generalise from VODKA to the whole scene.
 
 One practical consequence belongs with the malware warning below. When a project's own site and mirrors go offline, lookalike sites claiming to carry its last build appear in their place; [Game*Spark](https://en.gamespark.jp/article/2026/12/25/3720.html) reports exactly that happening after this shutdown. A name that has just been abandoned is a useful cover for a fake download, so the advice below gets more important, not less.
+
+**December 25 update: the code outlived the project.** A separate effort calling itself **Vodka Continued** has appeared, built on the last original VODKA build, and [VGTimes](https://vgtimes.com/gaming-news/178706-vodka-continued-v1-0-2-follows-vodka-shutdown-but-its-42-fps-test-used-v1-0-0.html), [Metaratings](https://cybersport.metaratings.ru/news/neoficialnyj-pk-port-gta-6-vodka-vozrodilsya-pod-novym-nazvaniem/) and [itzine](https://itzine.ru/news/games-news/vodka-continued-dlja-gta-6-poka-luchshe-rabotaet-na-videokartah-s-12.html) report version **1.0.2** from it. <span class="tag-reported">reported</span> (outlets relaying the fork's own description) The fork's description says it is **not** an official VODKA release and is **not** supported by the original developer, which is the part to hold on to: what ended on December 24 was one developer's work on the original project, not the circulation of its code.
+
+The performance numbers being passed around with it are weak evidence. VGTimes notes that the figures it has come from the older **1.0.0** build rather than 1.0.2, so nobody has shown what the current version does, and none of it is our measurement. A fork is also a different project with a different author, so the safety position does not transfer from the original in either direction: it has to be judged on its own, and the warning below applies to it exactly as it does to everything else in this section. We provide no links to it.
 
 ## Have the takedowns moved beyond GitHub?
 
