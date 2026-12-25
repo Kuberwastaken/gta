@@ -41,6 +41,14 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "VODKA, one of the largest unofficial GTA VI PC projects, discontinued following Take-Two takedown"
+    url: "https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown"
+    publisher: "VideoCardz"
+    date: "Dec 24, 2026; checked Dec 25"
+  - title: "GTA 6 unofficial port VODKA is shutting down just days after a major update"
+    url: "https://www.pcguide.com/news/gta-6-unofficial-pc-port-vodka-is-shutting-down-just-days-after-a-major-update/"
+    publisher: "PC Guide (Abdul Haddi)"
+    date: "Dec 24, 2026; checked Dec 25"
   - title: "SIXM trademark application 50286541 (USPTO TSDR record)"
     url: "https://tsdr.uspto.gov/statusview/sn50286541"
     publisher: "USPTO"
@@ -309,9 +317,19 @@ TechTimes also reads the notice's framing: GitHub processed it as an allegation 
 
 **December 24 follow-up:** two more builds were reported on December 23 and December 24. [Notebookcheck](https://www.notebookcheck.net/Unofficial-GTA-VI-PC-layer-Vodka-gets-a-0-9-2-launcher-with-mod-profiles-one-day-after-Take-Two-s-takedown.1487744.0.html) reports that VODKA's developer released **0.9.2** on December 23, which it describes as less than 17 hours after 0.9.1, adding mod profiles, wider DualSense support and steadier frame pacing. [D.S.O. Gaming](https://www.dsogaming.com/news/gta-6-pc-port-tequila-v0-6-0-released-with-improved-ray-tracing-fewer-stutters-and-better-performance/) reports a second project, **Tequila**, reaching **0.6.0** on December 24 with a heavier ray-tracing option, PS5 Pro-style presets and the developer's own measurement of about 7% more average frame rate than its previous version on an RTX 4080 Super. <span class="tag-reported">reported</span> (both outlets relaying the developers' release notes; we have not run either build)
 
-What the two dates show is narrow. In this instance, releases from these projects continued to be reported after the December 22 filing. That is not a general conclusion about what takedowns do over time, and these reports do not establish which projects the filing named. None of the performance claims are ours, none are independently measured, and the safety position is unchanged, since a build that runs is not a build that is safe.
+What the two dates show is narrow. In this instance, releases from these projects continued to be reported after the December 22 filing. That is not a general conclusion about what takedowns do over time, and these reports do not establish which projects the filing named. What happened next, on December 24, is a separate entry below, and it changes the picture again. None of the performance claims are ours, none are independently measured, and the safety position is unchanged, since a build that runs is not a build that is safe.
 
 None of this changes the PC status or the advice above. There is still no PC date, store page or system requirement, and a bootleg build still cannot give you the online mode and still carries the malware risk described above.
+
+### December 24: VODKA ends development
+
+**December 25 source check:** the project that shipped those builds has stopped. Its developer announced that **VODKA is discontinued**, and the website, distribution mirrors and community server went offline. [VideoCardz](https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown) quotes the statement as shared before the developer made their X account private: "VODKA has been discontinued. I will no longer be developing, maintaining or distributing the project." <span class="tag-reported">reported</span> (outlets relaying a statement we have not seen, from an account that is no longer public) [GameRant](https://gamerant.com/gta-6-unofficial-pc-port-vodka-development-stopped/), [KeenGamer](https://www.keengamer.com/articles/news/gta-6-pc-port-vodka-is-discontinued-two-days-after-take-twos-takedown/) and [PC Guide](https://www.pcguide.com/news/gta-6-unofficial-pc-port-vodka-is-shutting-down-just-days-after-a-major-update/) carried the same account.
+
+The sequence is the part worth being precise about. The December 22 notice went up, a build was reported on December 23, and the statement came on December 24, two days after the notice. **The statement gave no reason.** PC Guide says so explicitly, and the outlets quoting it do not add one. Some coverage does: a Turkish outlet, relayed by an aggregator, attributes the shutdown to a legal notice threatening litigation. We have not seen such a notice, the developer's own statement does not mention one, and no outlet we read quotes one. Treat that attribution as unverified rather than as the cause.
+
+So we are not saying the takedown ended the project. What is established is a sequence of three dated events and a public statement that the project is over. What is not established is why, whether any notice beyond the December 22 filing exists, or whether the same thing will happen to the other projects named above. Tequila was still reported shipping 0.6.0 on December 24, the same day this statement appeared, which is one reason not to generalise from VODKA to the whole scene.
+
+One practical consequence belongs with the malware warning below. When a project's own site and mirrors go offline, lookalike sites claiming to carry its last build appear in their place; [Game*Spark](https://en.gamespark.jp/article/2026/12/25/3720.html) reports exactly that happening after this shutdown. A name that has just been abandoned is a useful cover for a fake download, so the advice below gets more important, not less.
 
 ## Have the takedowns moved beyond GitHub?
 
