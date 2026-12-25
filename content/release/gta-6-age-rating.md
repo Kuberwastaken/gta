@@ -5,8 +5,8 @@ shortTitle: "Age rating"
 description: "GTA 6 is rated ESRB M (Mature 17+), PEGI 18, CERO Z, R18+ in Australia, 19+ in Korea and 21+ in Saudi Arabia and the UAE. Descriptors and the deleted PEGI text."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-19
-verified: 2026-12-19
+updated: 2026-12-25
+verified: 2026-12-25
 weight: 13
 tags: ["release", "rating"]
 tldr: "GTA 6 is rated **ESRB M (Mature 17+)** in North America and **PEGI 18** in Europe, 18+ in Germany, Japan, Australia and Brazil, 19+ in South Korea and 21+ in Saudi Arabia and the UAE. The ESRB listing has an In-Game Purchases notice but no \"Users Interact\" label, which fits a game with no online mode at launch."
@@ -43,6 +43,20 @@ faq:
   - q: "Does GTA 6 have microtransactions? Why does the rating say In-Game Purchases?"
     a: "Rob Nelson of Rockstar North told Kinda Funny in late August 2026 that single-player has no real-money purchases. The notice most likely covers the $20 Ultimate upgrade and GTA+."
 sources:
+  - title: "ACEP letter to Rockstar Games on hospital violence in Grand Theft Auto VI"
+    url: "https://www.acep.org/siteassets/new-pdfs/gta-vi.pdf"
+    publisher: "American College of Emergency Physicians"
+    date: "Dated Dec 15, 2026; read Dec 25"
+    tier: "primary"
+  - title: "ACEP Urges Removal of Hospital Violence from Grand Theft Auto VI"
+    url: "https://www.acep.org/news/acep-newsroom-articles/12-15-26-acep-urges-removal-of-hospital-violence-from-grand-theft-auto-vi2"
+    publisher: "American College of Emergency Physicians"
+    date: "Dec 15, 2026; read Dec 25"
+    tier: "primary"
+  - title: "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence"
+    url: "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence"
+    publisher: "FOX 13 Tampa Bay (Krista Spadaccini)"
+    date: "Dec 23, 2026; checked Dec 25"
   - title: "Tajikistan bans Counter-Strike, GTA and plans raids on gaming centers"
     url: "https://therecord.media/tajikistan-bans-video-games-gta-cs-plans-raids-on-sellers"
     publisher: "The Record (Recorded Future News) / Daryna Antoniuk"
@@ -233,6 +247,20 @@ The regulator cited crime, assault, violence and material it says violates publi
 ## Is GTA 6 OK for kids?
 
 No board thinks so. The lowest rating anywhere is the ESRB's 17+, and most boards set 18. Xbox also bars restricted child accounts from the free GTA+ month that comes with digital pre-orders. <span class="tag-confirmed">confirmed</span> For what the content actually involves, from drug-running in [[world/leonida-keys|the Keys]] to the [[gameplay/gta-6-phone-and-social-media|social-media satire]], see [[gameplay/gta-6-gameplay-features-confirmed|confirmed gameplay features]].
+
+## What have doctors' groups said about hospital violence?
+
+**December 25 source check:** the **American College of Emergency Physicians** asked Rockstar to change the game. We read [the letter itself](https://www.acep.org/siteassets/new-pdfs/gta-vi.pdf) and [ACEP's own release](https://www.acep.org/news/acep-newsroom-articles/12-15-26-acep-urges-removal-of-hospital-violence-from-grand-theft-auto-vi2). Both are dated **December 15, 2026**, and the letter is addressed to Rockstar founder and president **Sam Houser** on behalf of the college's **38,000 members**. <span class="tag-confirmed">confirmed</span> (the documents themselves)
+
+It makes three requests: remove missions and scenarios that encourage violence inside hospitals or against health care workers; make hospitals protected environments where players cannot commit violence, "consistent with restrictions already implemented elsewhere in the game"; and publicly acknowledge workplace violence against health care workers and support their safety.
+
+The letter is careful about its own scope: "This is not a broader debate about violence in video games," it says, framing the ask as corporate responsibility toward health care staff. Its evidence is outside the game. It cites Bureau of Labor Statistics data that health care and social assistance had the highest rate of significant nonfatal workplace violence injuries of any private industry sector in 2021-2022, accounting for nearly 73% of them at about five times the private-industry average, and a 2024 ACEP poll in which 91% of emergency physicians said they or a colleague had been threatened or attacked in the past year, with 71% reporting violence was increasing.
+
+**Rockstar has not responded publicly.** FOX 13 reported on December 23 that the company had not replied to the letter or to its request for comment, and Becker's Hospital Review reported the same. <span class="tag-reported">reported</span>
+
+One date to keep straight, because several outlets got it wrong: some coverage dated the letter December 23. The letter and ACEP's release both carry December 15, and FOX 13's own story says December 15. We use the date on the documents.
+
+What this does and does not change. It is a request from a professional body, not a regulator: no rating board has reopened the game's classification over it as far as we can find, and the ratings and bans above stand. Acting on it would mean patching content out of a game that shipped on November 19, and Rockstar has said nothing about doing that. A request is not a change to the game, and we will not report it as one unless something is actually patched.
 
 ## What we're watching
 

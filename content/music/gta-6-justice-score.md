@@ -5,8 +5,8 @@ shortTitle: "Justice score"
 description: "Justice's GTA 6 score is out: 50 tracks and 3h 22m digitally, 30 tracks on vinyl, with The Weeknd and Djo among the features."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-11
-verified: 2026-12-11
+updated: 2026-12-25
+verified: 2026-12-25
 weight: 4
 tags: ["music", "soundtrack"]
 tldr: "**Justice** (Gaspard Augé and Xavier de Rosnay) composed GTA 6's adaptive original score. *Grand Theft Auto VI: Original Score* came out on **December 11, 2026**: **50 tracks and three hours 22 minutes** on streaming, cut to **30 tracks** for the triple vinyl. It features Michael McDonald, Tame Impala, SZA, King Gizzard, Gesaffelstein, The Weeknd, Djo, Boys Noize and Def Leppard's Phil Collen. Compare it with [[music/gta-6-soundtrack-album|The Album]]."
@@ -39,6 +39,10 @@ faq:
   - q: "What is an adaptive score?"
     a: "Music that responds to play. Alastair MacGregor tells Final Weapon that GTA VI uses non-linear composition and real-time sequencing, mixing and processing based on player choices and actions. It is a developer account, not a complete trigger map or a benchmark."
 sources:
+  - title: "'GTA VI' hits take French duo Justice to summit of world electro"
+    url: "https://www.lemonde.fr/en/culture/article/2026/12/25/gta-vi-hits-take-french-duo-justice-to-summit-of-world-electro_6812434_30.html"
+    publisher: "Le Monde (Stéphane Davet)"
+    date: "Dec 25, 2026; opening read Dec 25"
   - title: "Alastair MacGregor on non-linear adaptive score technology"
     url: "https://finalweapon.net/2026/11/25/gta-6-interview-rockstar-games-world-design-music-combat/"
     publisher: "Final Weapon / Noah Hunter"
@@ -183,6 +187,12 @@ That feature list comes from release coverage rather than Rockstar's product pag
 Rockstar's November 22 page lists **Starting from Zero** featuring Michael McDonald, **Flower in a Hurricane** featuring Tame Impala, SZA and King Gizzard & The Lizard Wizard, and **Pusher** featuring Gesaffelstein as score singles. The first two also appear on [[music/gta-6-soundtrack-album|The Album]]. The current page does not supply a separate single-release date for Starting from Zero, so we do not infer one from its presence. <span class="tag-confirmed">confirmed</span>
 
 Billboard's Katie Bain wrote that "Pusher" recalls the Justice classics "Stress" and "Generator", with "darkly pummeling synths and pacing fit for an action sequence", as quoted by Wikipedia <span class="tag-reported">reported</span>.
+
+## How far did the score reach?
+
+**December 25 source check:** [Le Monde's Stéphane Davet](https://www.lemonde.fr/en/culture/article/2026/12/25/gta-vi-hits-take-french-duo-justice-to-summit-of-world-electro_6812434_30.html) reports that **Flower in a Hurricane** has gone to **No. 1 in 11 countries, including France and the United States**, with more than **355 million streams**, and that the pair spent two and a half years scoring the game without saying so publicly. The same piece reports Justice won **Best Score and Music** at The Game Awards the night before the score album's December 10/11 release, at a ceremony where the game took eight awards including Game of the Year. <span class="tag-reported">reported</span> (a newspaper feature; the article is subscriber-only, so we read its opening section rather than the whole piece)
+
+Two limits. Those are the outlet's figures, not chart-company tables we have read, and a stream count and a No. 1 placing measure different things: the first accumulates, the second is a position in a given week. The UK picture on this page comes from the Official Charts Company's own tables, which is a different and stronger source for UK positions specifically.
 
 ## Why did the score come out after the game?
 
