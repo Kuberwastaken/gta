@@ -121,7 +121,7 @@ BuckMe is the safe place for money. Cash on you is lost when you're Wasted or Bu
 
 Waink answers whether a car is worth stealing before you touch it: its security tier, whether a tracker will alert police, what registration costs and what it would resell for <span class="tag-reported">reported</span>. See [[gameplay/gta-6-vehicles|vehicles]] and [[gameplay/gta-6-wanted-system-and-heat|the wanted system]].
 
-## What did Rockstar say about the dog app?
+## What did Rockstar say about its favourite small detail?
 
 **December 25 source check:** asked for a favourite small detail in [VGC's December 22 interview](https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/), Rockstar North co-head **Rob Nelson** described how a clip reached South Park before release. The show's team asked for footage nobody had seen. He assumed they wanted something grand, an airport break-in to steal an airliner, and what he offered instead was the dog-waste mechanic: "After a while I said, well… you can do this thing with dog shit." <span class="tag-confirmed">confirmed</span> (the interviewer's own transcript of Nelson's answer)
 
