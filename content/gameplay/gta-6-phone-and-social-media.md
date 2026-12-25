@@ -5,8 +5,8 @@ shortTitle: "Phone and social media"
 description: "GTA 6's phone has Snapmatic, BuckMe banking, the Waink car scanner, RydeMe rides and Scooter Bros. Jason and Lucia can't post publicly; they're fugitives."
 status: "reported"
 published: 2026-11-15
-updated: 2026-11-24
-verified: 2026-11-24
+updated: 2026-12-25
+verified: 2026-12-25
 weight: 5
 tags: ["phone", "gameplay", "money"]
 tldr: "Previews name five GTA 6 phone apps: Snapmatic (social feed), BuckMe (banking), Waink (car scanner), RydeMe (ride-hailing) and Scooter Bros (vehicle delivery). **Jason and Lucia can't post publicly because they're fugitives**, but they can DM photos to each other."
@@ -35,6 +35,14 @@ faq:
   - q: "Can you listen to the radio on your phone in GTA 6?"
     a: "Yes. Rockstar says radio and podcasts play on foot through the phone, a first for the series."
 sources:
+  - title: "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6's ending, GTA 4 influences, and more"
+    url: "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/"
+    publisher: "VGC (Jordan Middler)"
+    date: "Dec 22, 2026; read Dec 25"
+  - title: "Rockstar Head Says Throwing Dog.exe Poop at Pedestrians Is One of GTA VI's Favorite Details"
+    url: "https://en.3dmgame.com/news/14571"
+    publisher: "3DM International"
+    date: "Dec 25, 2026; checked Dec 25"
   - title: "GTA 6 unique playlists and poster scanning: hands-on guide"
     url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/"
     publisher: "PC Gamer (Andrea Shearon; contributions Christopher Livingston)"
@@ -112,6 +120,12 @@ This adds a reported scanning use beyond the earlier car checks. It does not pro
 BuckMe is the safe place for money. Cash on you is lost when you're Wasted or Busted; the bank balance in BuckMe is not <span class="tag-reported">reported</span>. The three money types are explained on [[gameplay/gta-6-money-banks-and-fences|money, banks and fences]].
 
 Waink answers whether a car is worth stealing before you touch it: its security tier, whether a tracker will alert police, what registration costs and what it would resell for <span class="tag-reported">reported</span>. See [[gameplay/gta-6-vehicles|vehicles]] and [[gameplay/gta-6-wanted-system-and-heat|the wanted system]].
+
+## What did Rockstar say about the dog app?
+
+**December 25 source check:** asked for a favourite small detail in [VGC's December 22 interview](https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/), Rockstar North co-head **Rob Nelson** described how a clip reached South Park before release. The show's team asked for footage nobody had seen. He assumed they wanted something grand, an airport break-in to steal an airliner, and what he offered instead was the dog-waste mechanic: "After a while I said, well… you can do this thing with dog shit." <span class="tag-confirmed">confirmed</span> (the interviewer's own transcript of Nelson's answer)
+
+That is a developer describing one of his favourite details and a television collaboration, not an announcement. [3DM](https://en.3dmgame.com/news/14571) reports the mechanic is tied to an app it calls **Dog.exe**; the VGC quote does not name the app, and we have not verified that name, so treat it as the outlet's label rather than a confirmed app title. Nothing here changes what the phone does for money, scanning or radio, and we are not listing it as a feature until we can point to a first-party description.
 
 ## Can you play the radio on your phone?
 
