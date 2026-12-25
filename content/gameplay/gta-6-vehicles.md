@@ -5,8 +5,8 @@ shortTitle: "Vehicles"
 description: "Rockstar names seven GTA 6 vehicles, from the '95 Grotti Cheetah to Jason's Vapid Ganado. Plus fan IDs, security-tier car theft, fuel and the Waink app."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-24
-verified: 2026-11-24
+updated: 2026-12-25
+verified: 2026-12-25
 weight: 3
 tags: ["vehicles", "gameplay", "editions"]
 tldr: "Rockstar names **the '95 Grotti Cheetah, '55 Vapid Stanier, Vapid Ganado, Dinka Enduro, Crest Kayak, Shitzu Squalo and '67 Vapid Dominator Buggy**. Previews add security tiers for car theft, fuel, trunk storage and the Waink app. There is no official vehicle count."
@@ -37,6 +37,14 @@ faq:
   - q: "What is the Grotti Cheetah based on?"
     a: "Fans read Grotti as Ferrari, so the '95 Cheetah as a Ferrari homage. Rockstar has never stated real-world equivalents for its brands."
 sources:
+  - title: "GTA 6 Leak Reveals Hundreds of Vehicle Entries That May Point to Online or DLC Plans"
+    url: "https://www.ibtimes.co.uk/gta-6-datamine-vehicle-list-missing-game-1840916"
+    publisher: "IBTimes UK (Saba Ladha)"
+    date: "Dec 25, 2026; checked Dec 25"
+  - title: "GTA 6 Datamine Reveals Hundreds of Unreleased Vehicles"
+    url: "https://gaminghq.eu/2026/12/25/gta-6-datamine-unreleased-vehicles/"
+    publisher: "GamingHQ"
+    date: "Dec 25, 2026; checked Dec 25"
   - title: "Ben Lyons on vehicle simulation and aircraft physics"
     url: "https://www.techradar.com/gaming/gta-6-technical-director-explains-how-rockstar-completely-rewrote-the-vehicle-simulation-for-believability-and-how-unique-aircraft-offered-a-higher-fidelity-experience-every-gta-is-an-evolution-from-the-last"
     publisher: "TechRadar (Rob Dwiar)"
@@ -153,6 +161,16 @@ Lyons describes aircraft simulation in terms of **individual airfoils, propeller
 | Turbulence, clouds and weather affecting aircraft | Storm frequency, every aircraft's behavior in every condition or a universal crash rule |
 
 The comments do not provide a full aircraft roster, ownership rules, a tuning-menu inventory or performance benchmarks. They also do not say every component has a visible damage indicator. The [[world/gta-6-weather-and-hurricanes|weather guide]] covers the separately sourced storm reports and patch fixes; a flight-physics description is not a forecast of how often those conditions occur. We have not flight-tested every model or patch.
+
+## What does the December vehicle datamine show?
+
+**December 25 source check:** a file in the game names vehicles that do not appear in the released build. [IBTimes UK](https://www.ibtimes.co.uk/gta-6-datamine-vehicle-list-missing-game-1840916) traces it to **GTA Wiki**, which shared the findings on **December 23**, credited to wiki administrator **WildBrick142**. RockstarINTEL published the full list, and IBTimes says GameRant reported it on December 24. <span class="tag-rumour">rumour</span> (a file list from a wiki administrator, relayed by outlets; we have not seen the file)
+
+The entries span cars, motorcycles, boats, aircraft and utility vehicles, and several are familiar from GTA Online: the Buffalo, Dominator, Elegy, Bullet, Calico, Cheetah, Comet, Coquette and Deity. Reports say some match vehicles seen in the 2022 footage but absent from the release.
+
+What the list does **not** show is more important than what it does. A name in a file is not proof that a vehicle was cut, planned for a future update, or held back for online. IBTimes puts it plainly: the datamine does not say whether these were removed during development or carried over from earlier projects as placeholders, and Rockstar has not commented. Anything about GTA Online or story DLC arriving with these cars is speculation built on top of that gap, not a reading of it. <span class="tag-speculation">speculation</span>
+
+One figure to treat carefully: IBTimes says the released game has **277 base vehicle models**, each customisable. That is the outlet's count, not a Rockstar number we have checked, and it is not something this page uses to estimate a total.
 
 ## What other vehicle systems are reported?
 
