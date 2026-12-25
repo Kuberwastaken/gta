@@ -6,8 +6,8 @@ description: "Over 50 GTA 6 leaks and rumours from 2022 to launch week, each gra
 status: "mixed"
 published: 2026-11-15
 popular: true
-updated: 2026-11-24
-verified: 2026-11-24
+updated: 2026-12-25
+verified: 2026-12-25
 weight: 1
 tags: ["leaks", "rumours", "debunked", "timeline"]
 tldr: "The best GTA 6 call came from a reporter: Bloomberg's July 2022 story on a Latina co-lead in a fictional Miami. **$100 base price, PC at launch, online at launch, 60fps and a 2027 delay are all debunked.** The credible open item is a **Q1 2027 PC version** ([[leaks/gta-6-pc-at-launch-rumour|PC rumour]])."
@@ -36,6 +36,14 @@ faq:
   - q: "Did CyberLeek release the full GTA 6 game?"
     a: "GameSpot reports an Xbox-build release on Nov 24, superseding the earlier refusal. Files are not authenticated here, and a reported PC boot attempt ending at a black screen is not a playable PC port."
 sources:
+  - title: "GTA 6 devrait recevoir 5 nouveaux chapitres gratuits en janvier : notre enquête tranche le débat"
+    url: "https://www.jeuxvideo.com/news/2121598/gta-6-devrait-recevoir-5-nouveaux-chapitres-gratuits-en-janvier-notre-enquete-tranche-le-debat.htm"
+    publisher: "Jeuxvideo.com"
+    date: "Dec 24, 2026; read Dec 25"
+  - title: "GTA 6 : un énorme DLC de 5 chapitres dès 2027 ? Ne vous faites pas avoir par cette rumeur"
+    url: "https://www.journaldugeek.com/2026/12/22/gta-6-un-enorme-dlc-de-5-chapitres-des-2027-ne-vous-faites-pas-avoir-par-cette-rumeur/"
+    publisher: "Journal du Geek (Elisa Rahouadj)"
+    date: "Dec 22, 2026; read Dec 25"
   - title: "Xbox-build leak report and unofficial PC boot attempt"
     url: "https://www.gamespot.com/articles/gta-6-hacker-releases-full-xbox-build-and-pc-modders-are-already-trying-to-get-it-running/"
     publisher: "GameSpot (Darryn Bonthuys)"
@@ -243,6 +251,16 @@ The Kurtaj case is covered on the [[timeline/gta-6-2022-leak|2022 leak page]]. W
 ## After November 19
 
 The credits now settle the profiled-character actor IDs. County names and other claims still need their own evidence. Each row gets regraded with a dated note, and mistakes go on the [[about/corrections|corrections page]].
+
+### December: the five-chapter January rumour
+
+**December 25 source check:** the claim going round is that Rockstar will double the solo campaign in **January 2027** by adding **five free chapters**, in some versions bringing back a well-known character from an earlier game. It traces to one post. [Jeuxvideo's December 24 investigation](https://www.jeuxvideo.com/news/2121598/gta-6-devrait-recevoir-5-nouveaux-chapitres-gratuits-en-janvier-notre-enquete-tranche-le-debat.htm) and [Journal du Geek's December 22 piece](https://www.journaldugeek.com/2026/12/22/gta-6-un-enorme-dlc-de-5-chapitres-des-2027-ne-vous-faites-pas-avoir-par-cette-rumeur/) both trace it to a single **December 5, 2026** post from the X account **STARGAMES_blog**, with no screenshot, document or code leak behind it. <span class="tag-rumour">rumour</span> (a social post with nothing checkable attached, spread by repetition)
+
+**Rockstar has announced no story expansion, DLC or extra chapters.** Neither outlet found a company statement, and our own checks of the Newswire and the support pages have turned up nothing about additional story content. The [[release/gta-6-gta-online-status|online status page]] covers what Rockstar has and has not said about future content.
+
+One headline trap worth naming, because it is the same pattern we have flagged before: several aggregators now run headlines saying Rockstar "debunked" or "denied" the rumour. We could not find a Rockstar statement of any kind on it. The debunks are the outlets' own work and community checks, and a headline is not a company statement. <span class="tag-debunked">debunked</span> (the claim, not a Rockstar quote)
+
+What would change this: official notes, an announcement, or a patch that adds chapters. Until then, a viral post and a hundred rewrites of it are still one unsourced post.
 
 ## Start here
 
