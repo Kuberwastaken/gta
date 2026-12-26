@@ -5,8 +5,8 @@ shortTitle: "Day-one patch"
 description: "Rockstar's official notes for the December 8 and November 30 GTA 6 updates: mission blockers, autosave, heat haze and weather; reported sizes kept separate."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-24
-verified: 2026-12-24
+updated: 2026-12-26
+verified: 2026-12-26
 weight: 14
 tags: ["release", "preload", "ps5", "xbox"]
 tldr: "**Rockstar has published official notes for the December 8 update (1.003.001) and the November 30 update (930.087.001)**: mission blockers, autosave, the heat-haze effect, player models, Wanted levels and LOD pops in December, then a long November list across progression, weather, stability and behaviour. Versions and sizes (**~600 MB PS5 / 1.77 GB Xbox** in December; **1.178 GB / 2.34 GB** in November) remain outlet-reported. Older builds stay below."
@@ -39,6 +39,10 @@ faq:
   - q: "What does GTA 6 update 1.002 change?"
     a: "The November 23 notes list seven fixes including autosave, progression phone calls and crashes. Earlier November 13/16 builds are separate and do not gain a fix list retroactively. No new frame-rate mode is announced in the notes."
 sources:
+  - title: "GTA 6 Update 1.003.002 Is Fake: No New Patch Out on 26 December"
+    url: "https://voxelupdates.com/articles/gta-vi-update-1-003-002-fake-patch-notes-december-26/"
+    publisher: "VoxelUpdates"
+    date: "Dec 26, 2026; checked Dec 26"
   - title: "GTA VI Update 1.004 Is Not Out: Fake Notes Warning"
     url: "https://voxelupdates.com/articles/gta-vi-update-1-004-fake-patch-notes-not-out/"
     publisher: "VoxelUpdates"
@@ -306,6 +310,8 @@ Before pre-load opened, guesses of a 15 to 50 GB day-one patch circulated. None 
 **No.** [Rockstar's title-update notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/) still open with the **December 8** entry (01.003.001), rechecked December 24, and nothing newer has been published. <span class="tag-confirmed">confirmed</span> (Rockstar's own notes page, read directly)
 
 **December 24 recheck:** the relabelled lists are still circulating, and the answer has not changed. Rockstar's page carries no entry after December 8, and every outlet we have seen check the lists since December 20 has landed on the same conclusion by reading that page. Nothing in the circulating material is a Rockstar changelog.
+
+**December 26 recheck:** the same lists have picked up another version number. [VoxelUpdates](https://voxelupdates.com/articles/gta-vi-update-1-003-002-fake-patch-notes-december-26/) reports them circulating as **1.003.002** as well as 1.004, with the identical tell: they repeat the December 8 fixes for Fully Catered, Power Play and The Cartel Heist, and some reuse old dates. Rockstar's page still has no entry after December 8, and the current builds are unchanged. <span class="tag-reported">reported</span> (a fan outlet's check, which matches the official page we read ourselves) So a search for either number leads here: neither exists, and the version on your console is still the December 8 build.
 
 **"1.004" is not a Rockstar version number.** It is community shorthand for a possible fourth update, and [GamePro](https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html) is running a live ticker on the expectation rather than on a release. The weekly rhythm of November 23, November 30 and December 8 led players to expect another build around December 14 or 15; those dates passed without one.
 
