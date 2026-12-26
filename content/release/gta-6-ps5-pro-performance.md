@@ -43,6 +43,11 @@ faq:
   - q: "Can I play GTA 6 on PlayStation Portal?"
     a: "Yes. Remote Play uses your own PS5. The current US PlayStation listing also supports PS5 and PS Portal cloud streaming with Premium; Push Square reports that you must own the game and it is not included in the Premium catalogue. Availability and eligibility need checking on your account."
 sources:
+  - title: "GTA 6 patch finally adds vignette setting but it's hidden from players"
+    url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/"
+    publisher: "Dexerto / Matthew Benson"
+    date: "Dec 26, 2026"
+    tier: "secondary"
   - title: "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There's a Catch"
     url: "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/"
     publisher: "VICE / Brent Koepp, relaying Tex2"
@@ -298,6 +303,8 @@ Frame generation inserts interpolated frames between rendered ones. The figures 
 Two limits matter. The setting is not reachable by players, so nothing in your settings menu changes today, and the wording softens the effect rather than removing the filter. Which build carries it is also unresolved: Rockstar's own notes still end with the **December 8** title update, so "one of its latest patches" is the dataminer's phrasing, not a documented release, and we do not read it as a new patch. Rockstar has said nothing about the option.
 
 A vignette is a screen filter, so it has no bearing on frame rate and the 30 fps measurements above stand either way. For build tracking, see [[release/gta-6-day-one-patch|patch and firmware tracking]].
+
+The same day, [Dexerto](https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/) and GameRant carried the same datamine, under headlines about Rockstar "finally" adding the setting and preparing to fix the complaint. That is their reading of a file, not an announced plan, and nothing from Rockstar confirms the option will be switched on. Dexerto also recalls, from an interview with Wccftech that we have not read, that Rockstar's vice president of dynamic art, **Michael Kane**, called the vignette an artistic choice and said the studio had fixed a case where the effect came out stronger than intended. That is the only Rockstar-side position on the filter we have, and we are taking it from Dexerto's summary rather than from the interview itself.
 
 ## PlayStation Portal, cloud streaming and PC
 
