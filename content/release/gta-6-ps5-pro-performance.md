@@ -5,8 +5,8 @@ shortTitle: "PS5 Pro and performance"
 description: "GTA 6 targets 30 fps on consoles. DF finds Series X steadier than base PS5 in heavy scenes and Pro most stable, with PSSR and RT shadows. See testing caveats."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-30
-verified: 2026-11-30
+updated: 2026-12-26
+verified: 2026-12-26
 weight: 5
 tags: ["release", "performance", "ps5", "platforms"]
 tldr: "GTA 6 targets **30 fps on every console, PS5 Pro included**, with no 60 fps, 40 fps or performance mode at launch (Rockstar, Nov 10). The Pro adds **PSSR upscaling and ray-traced shadows**. Rockstar has now told Kotaku not to expect a higher-frame-rate mode on current consoles. Digital Foundry's November 24 matched comparison finds **Series X steadier than base PS5** in heavy scenes and **Pro most stable**, not immune to drops. These are test samples, not guaranteed full-game results."
@@ -43,6 +43,16 @@ faq:
   - q: "Can I play GTA 6 on PlayStation Portal?"
     a: "Yes. Remote Play uses your own PS5. The current US PlayStation listing also supports PS5 and PS Portal cloud streaming with Premium; Push Square reports that you must own the game and it is not included in the Premium catalogue. Availability and eligibility need checking on your account."
 sources:
+  - title: "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There's a Catch"
+    url: "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/"
+    publisher: "VICE / Brent Koepp, relaying Tex2"
+    date: "Dec 26, 2026"
+    tier: "secondary"
+  - title: "Tex2 on the hidden Reduce Vignetting option"
+    url: "https://x.com/TexFunz2"
+    publisher: "Tex2 (@TexFunz2) on X, quoted by VICE"
+    date: "Dec 26, 2026"
+    tier: "community"
   - title: "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation mod"
     url: "https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod"
     publisher: "VideoCardz / WhyCry"
@@ -280,6 +290,14 @@ Notebookcheck's earlier 120 Hz output and PSSR-file references remain file-based
 **December 20 source check:** on December 19, 2026, developers **Sword** and **bsk193** released **FGNG 1.0**, a free frame-generation mod for GTA VI that runs on **jailbroken** PS5 and PS5 Pro consoles, replacing an earlier ps5-mvfg project. [VideoCardz](https://videocardz.com/newz/gta-vi-gets-up-to-120-fps-on-ps5-pro-with-open-source-frame-generation-mod) reports the published defaults: **30 to 60 fps** on the standard PS5, **40 to 120 fps** on PS5 Pro, plus a 60-to-120 mode, generated either from the game's own motion vectors and depth data or through **AMD FSR 3.1**, switchable during play. It needs a jailbroken console and game version **01.002.001**. A second build runs Lossless Scaling's LSFG 4.0 model, and users have to own Lossless Scaling to supply files the project does not redistribute. <span class="tag-reported">reported</span> (the developers' own announcement, read through VideoCardz; we have not run it)
 
 Frame generation inserts interpolated frames between rendered ones. The figures therefore describe what a modified console can **display**, not the simulation running at 60 or 120 fps, and they leave Rockstar's CPU explanation above untouched. They are also the developers' own numbers, not an independent measurement. Jailbreaking voids warranties and puts accounts at risk, and Rockstar supports neither modified consoles nor the mod. This is not a performance mode, a patch or an announcement; it is a community workaround on hardware outside the supported configuration.
+
+### Is there a "Reduce Vignetting" setting?
+
+**December 26 source check:** dataminer **Tex2** reports that one of GTA VI's recent patches adds a **Reduce Vignetting** setting, described in the game files as "Softens camera vignetting effects applied to the screen." Tex2 says the option is **hidden from the settings menu**, and that Rockstar can enable it **server-side**. [VICE](https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/) relays the finding with screenshots of the file and of a sample. <span class="tag-rumour">rumour</span> (a file-based datamine, reported by one outlet; we have not seen the files or the menu ourselves)
+
+Two limits matter. The setting is not reachable by players, so nothing in your settings menu changes today, and the wording softens the effect rather than removing the filter. Which build carries it is also unresolved: Rockstar's own notes still end with the **December 8** title update, so "one of its latest patches" is the dataminer's phrasing, not a documented release, and we do not read it as a new patch. Rockstar has said nothing about the option.
+
+A vignette is a screen filter, so it has no bearing on frame rate and the 30 fps measurements above stand either way. For build tracking, see [[release/gta-6-day-one-patch|patch and firmware tracking]].
 
 ## PlayStation Portal, cloud streaming and PC
 
