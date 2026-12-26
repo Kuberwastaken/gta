@@ -45,6 +45,10 @@ sources:
     url: "https://vgtimes.com/gaming-news/178706-vodka-continued-v1-0-2-follows-vodka-shutdown-but-its-42-fps-test-used-v1-0-0.html"
     publisher: "VGTimes (Hennadiy Chemeris)"
     date: "Dec 25, 2026; checked Dec 25"
+  - title: "Blogger points out inconsistencies in legal documents shutting down fan GTA VI PC ports"
+    url: "https://ixbt.games/en/news/2026/12/26/i-wouldnt-give-money-to-rockstar-blogger-points-out-inconsistencies-in-legal-documents-shutting-down-fan-gta-vi-pc-ports.html"
+    publisher: "ixbt.games (Boris Piletskiy)"
+    date: "Dec 26, 2026; checked Dec 26"
   - title: "VODKA, one of the largest unofficial GTA VI PC projects, discontinued following Take-Two takedown"
     url: "https://videocardz.com/newz/vodka-one-of-the-largest-unofficial-gta-vi-pc-projects-discontinued-following-take-two-takedown"
     publisher: "VideoCardz"
@@ -364,6 +368,14 @@ That is why this number is treated differently from the 7,900 and 14,000 figures
 The same reading adds two details. Take-Two's first notice, dated November 24, says stolen files from an **Xbox Series** build were publicly distributed on November 20, and from December 1 the letters describe unauthorised distribution of **both Xbox and PlayStation 5** builds. That is the publisher's own account, not an independently verified one, and it is broader than the "derived from the leaked Xbox build" description in the earlier reporting cited above. GitHub also did not accept the anti-circumvention part of the claim: on 19 of the 20 notices from December 1 and 3 its annotation says it found insufficient information for a valid anti-circumvention claim and acted on other copyright claims, and on December 15 it cites secondary infringement. <span class="tag-reported">reported</span> (GitHub's own annotations, read through SteamDB's account)
 
 None of this is a Rockstar announcement. There is still no PC date, store page or system requirement, and no filing tells you whether any build is playable, stable or safe.
+
+### December 26: a critic disputes the notices' legal basis
+
+**December 26 source check:** **Louis Rossmann**, a right-to-repair advocate, published an analysis of the notices arguing they may not hold, and [ixbt reports it](https://ixbt.games/en/news/2026/12/26/i-wouldnt-give-money-to-rockstar-blogger-points-out-inconsistencies-in-legal-documents-shutting-down-fan-gta-vi-pc-ports.html). <span class="tag-reported">reported</span> (an advocate's reading of the statute, relayed by an outlet that says it machine-translated its own Russian original) His argument: the DMCA's interoperability provision allows circumvention to enable an independently created program to work with another program, the removed repository carried no game assets in his account, and a port is useless without a copy of the game the user has already bought.
+
+That is his reading of the law, not a court's. No case has been filed that we can find, Take-Two has not responded to the argument, and GitHub's role is to process notices rather than adjudicate them. It is worth setting beside the detail above: on 19 of the 20 notices from December 1 and 3, GitHub's own annotation says it found insufficient information for a valid anti-circumvention claim and acted on other copyright claims instead. That is consistent with the criticism without settling it, and neither of those facts is a ruling either way.
+
+None of this changes the advice or the status. A legal argument about the notices is not permission to download anything, the malware risk in the section below is unchanged, and there is still no official PC version. We are recording that the dispute exists, not resolving it.
 
 ## What do the big mod sites say about the unofficial ports?
 
