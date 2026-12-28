@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-26
-verified: 2026-12-26
+updated: 2026-12-28
+verified: 2026-12-28
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -41,6 +41,11 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "Take-Two Sends Cease and Desist to GTA 6 Hot Coffee-Style Mod Creator"
+    url: "https://vgtimes.com/gaming-news/178912-gta-6-mod-developer-ends-work-after-take-two-legal-demand.html"
+    publisher: "VGTimes / Hennadiy Chemeris"
+    date: "Dec 28, 2026"
+    tier: "secondary"
   - title: "GTA 6 Unofficial PC Port Vodka Continued 1.0.2 Released"
     url: "https://vgtimes.com/gaming-news/178706-vodka-continued-v1-0-2-follows-vodka-shutdown-but-its-42-fps-test-used-v1-0-0.html"
     publisher: "VGTimes (Hennadiy Chemeris)"
@@ -376,6 +381,12 @@ None of this is a Rockstar announcement. There is still no PC date, store page o
 That is his reading of the law, not a court's. No case has been filed that we can find, Take-Two has not responded to the argument, and GitHub's role is to process notices rather than adjudicate them. It is worth setting beside the detail above: on 19 of the 20 notices from December 1 and 3, GitHub's own annotation says it found insufficient information for a valid anti-circumvention claim and acted on other copyright claims instead. That is consistent with the criticism without settling it, and neither of those facts is a ruling either way.
 
 None of this changes the advice or the status. A legal argument about the notices is not permission to download anything, the malware risk in the section below is unchanged, and there is still no official PC version. We are recording that the dispute exists, not resolving it.
+
+### December 28: a mod developer ends GTA VI work after a legal demand
+
+**December 28 source check:** [VGTimes](https://vgtimes.com/gaming-news/178912-gta-6-mod-developer-ends-work-after-take-two-legal-demand.html) reports that a mod developer announced on **December 26** that he was ending all GTA VI work after a legal demand from Take-Two, saying he would rather step away than spend the time and money on a court fight, and that he later clarified the dispute was **not about his adult mods but a separate project connected to bringing the game to PC**. <span class="tag-reported">reported</span> (the developer's own announcement, relayed by one outlet; we have not seen the correspondence)
+
+We are not naming the developer or linking his work. As with the December 19 letters, no letter has been published, Take-Two has not commented, and what we have is the recipient's side as one outlet reports it. The clarification is the part worth keeping: it separates a content question, adult mods, from PC work, which is what this page tracks. It is another instance rather than a total, and other unofficial builds were still being reported in the same week, so it does not establish that the scene has stopped.
 
 ## What do the big mod sites say about the unofficial ports?
 
