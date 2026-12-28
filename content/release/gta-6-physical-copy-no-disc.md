@@ -6,8 +6,8 @@ description: "GTA 6's boxed edition has no disc, just a download code and an A3 
 status: "mixed"
 published: 2026-11-15
 popular: true
-updated: 2026-11-21
-verified: 2026-11-21
+updated: 2026-12-28
+verified: 2026-12-28
 weight: 4
 tags: ["release", "physical", "ps5", "xbox"]
 tldr: "**There is no GTA 6 disc.** The boxed Standard Edition holds a **download code** and a folded A3 poster; it reached stores on Nov 12, 2026 so buyers could redeem and pre-load. No physical Ultimate exists, and Strauss Zelnick says discs \"don't really make sense for the consumer\" without ruling one out."
@@ -38,6 +38,11 @@ faq:
   - q: "Will GTA 6 ever get a disc release?"
     a: "Nothing is announced. Zelnick has not ruled out a later disc and says any disc or PC news would come from Rockstar."
 sources:
+  - title: "GTA 6 PS5 prices surge in Japan despite lack of disc, with code-in-box to expire"
+    url: "https://www.notebookcheck.net/GTA-6-PS5-prices-surge-in-Japan-despite-lack-of-disc-with-code-in-box-to-expire.1489474.0.html"
+    publisher: "Notebookcheck / Adam Corsetti, relaying Automaton"
+    date: "Dec 27, 2026; checked Dec 28"
+    tier: "secondary"
   - title: "Problems using voucher codes on PlayStation Store"
     url: "https://www.playstation.com/support/store/ps-store-voucher-code-problems/"
     publisher: "PlayStation Support"
@@ -99,6 +104,14 @@ Early unboxings, compiled by Timesaver.gg, found a download code, a folded A3 po
 PlayStation codes are locked to your PSN account's region, so a UK box will not redeem on a US account. Rockstar says Xbox codes are not region-locked. <span class="tag-reported">reported</span> Your store region also sets your [[release/gta-6-release-time-by-country|unlock time]], which is why the New Zealand early-unlock trick needs an NZ account and payment method rather than an imported box.
 
 Because nothing is installed from the box, the code should work on disc-less hardware such as the PS5 Digital Edition and the [[release/gta-6-xbox-series-s-and-cloud-gaming|Xbox Series S]]. <span class="tag-speculation">speculation</span> (follows from the format; no outlet has tested every model)
+
+### Do Japanese box codes expire?
+
+**December 28 source check:** Japanese box codes carry a **170-day validity measured from the release date, not from when you buy the box**, unlike other PlayStation regions. [Notebookcheck](https://www.notebookcheck.net/GTA-6-PS5-prices-surge-in-Japan-despite-lack-of-disc-with-code-in-box-to-expire.1489474.0.html) reports it on December 27, relaying **Automaton**, and says the codes lapse in May 2027; counting 170 days from the November 19 release puts that cutoff on **May 8, 2027**. <span class="tag-reported">reported</span> (Automaton's reporting read through Notebookcheck; we have not seen the Japanese original or Sony's own terms for the region)
+
+That changes what a late box purchase is worth there. The same reports describe the market: standard boxed PS5 and Xbox copies launched in Japan at **¥9,800**, and a month on, used copies were listed at **¥15,000** on Yahoo, Mercari and Rakuten, with new stock scarce at Amazon and some listings at **¥20,000**. Boxes whose codes had already been redeemed still sold for **¥1,000–2,000**, which the reports put down to the case and the double-sided poster in the first print run. <span class="tag-reported">reported</span> These are asking prices on second-hand listings rather than completed sales we checked, and they will move.
+
+Notebookcheck suggests the 170-day rule follows Japan's Payment Services Act, which adds requirements for prepaid redemptions valid beyond six months. <span class="tag-speculation">speculation</span> (its reading of the cause; no Sony or Rockstar statement) Rockstar has said nothing about restocking Japanese boxes before the cutoff.
 
 ## Can I start playing the box at midnight?
 
