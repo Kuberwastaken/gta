@@ -5,8 +5,8 @@ shortTitle: "PS5 Pro and performance"
 description: "GTA 6 targets 30 fps on consoles. DF finds Series X steadier than base PS5 in heavy scenes and Pro most stable, with PSSR and RT shadows. See testing caveats."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-26
-verified: 2026-12-26
+updated: 2026-12-29
+verified: 2026-12-29
 weight: 5
 tags: ["release", "performance", "ps5", "platforms"]
 tldr: "GTA 6 targets **30 fps on every console, PS5 Pro included**, with no 60 fps, 40 fps or performance mode at launch (Rockstar, Nov 10). The Pro adds **PSSR upscaling and ray-traced shadows**. Rockstar has now told Kotaku not to expect a higher-frame-rate mode on current consoles. Digital Foundry's November 24 matched comparison finds **Series X steadier than base PS5** in heavy scenes and **Pro most stable**, not immune to drops. These are test samples, not guaranteed full-game results."
@@ -43,6 +43,11 @@ faq:
   - q: "Can I play GTA 6 on PlayStation Portal?"
     a: "Yes. Remote Play uses your own PS5. The current US PlayStation listing also supports PS5 and PS Portal cloud streaming with Premium; Push Square reports that you must own the game and it is not included in the Premium catalogue. Availability and eligibility need checking on your account."
 sources:
+  - title: "GTA 6 Yellow Filter Toggle Found in Debug Menu, Dataminer Claims"
+    url: "https://vgtimes.com/gaming-news/178959-gta-6-dataminer-claims-debug-menu-has-yellow-filter-switch.html"
+    publisher: "VGTimes"
+    date: "Dec 28, 2026"
+    tier: "secondary"
   - title: "GTA 6 patch finally adds vignette setting but it's hidden from players"
     url: "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/"
     publisher: "Dexerto / Matthew Benson"
@@ -305,6 +310,14 @@ Two limits matter. The setting is not reachable by players, so nothing in your s
 A vignette is a screen filter, so it has no bearing on frame rate and the 30 fps measurements above stand either way. For build tracking, see [[release/gta-6-day-one-patch|patch and firmware tracking]].
 
 The same day, [Dexerto](https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/) and GameRant carried the same datamine, under headlines about Rockstar "finally" adding the setting and preparing to fix the complaint. That is their reading of a file, not an announced plan, and nothing from Rockstar confirms the option will be switched on. Dexerto also recalls, from an interview with Wccftech that we have not read, that Rockstar's vice president of dynamic art, **Michael Kane**, called the vignette an artistic choice and said the studio had fixed a case where the effect came out stronger than intended. That is the only Rockstar-side position on the filter we have, and we are taking it from Dexerto's summary rather than from the interview itself.
+
+**December 29 source check:** a second hidden visual option has surfaced. [VGTimes](https://vgtimes.com/gaming-news/178959-gta-6-dataminer-claims-debug-menu-has-yellow-filter-switch.html) reports that dataminer **nima02l** claims GTA VI's developer debug menu carries a switch that turns off the game's yellow filter, the warm tint the report says kicks in only when the heat in Leonida is extreme. <span class="tag-rumour">rumour</span> (a dataminer's claim relayed by one outlet; Rockstar has not confirmed it)
+
+The two finds are not the same kind of thing, and the difference is the useful part. The Reduce Vignetting option above is described as a shipped setting with a name and a description that is simply hidden from the menu. The yellow-filter switch is described as a developer tool, so there is nothing for players to switch on even if the claim is right. VGTimes also notes that Rockstar has defended the look: the tint appears only in certain conditions, which is the argument against treating it as a fault.
+
+What can be adjusted today, according to the same report, is a separate set of sliders: VGTimes describes Settings, Display, Visual Effects as holding three sliders tied to your character's condition, incoming hits and nearby threats. We have not checked that menu ourselves, and it is the outlet's description rather than a Rockstar document.
+
+Neither claim changes the frame-rate numbers on this page, and neither is a patch: Rockstar's notes still end with the December 8 title update, and no date has been announced for the next one.
 
 ## PlayStation Portal, cloud streaming and PC
 
