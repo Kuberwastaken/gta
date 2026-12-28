@@ -2,14 +2,14 @@
 title: "GTA 6 sales: $3.79 billion day one and an estimated 58.5 million copies in November"
 seoTitle: "GTA 6 Sales: $3.79B Day One, 58.5M November Estimate"
 shortTitle: "Sales and pre-orders"
-description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea about 61.4M at 25 days, plus company day-one figures and retail charts."
+description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea 61.8M in its year-in-review, plus company day-one figures and retail charts."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-23
-verified: 2026-12-23
+updated: 2026-12-28
+verified: 2026-12-28
 weight: 16
 tags: ["release", "sales", "take-two"]
-tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Its **December 15 post** puts **61.4M copies and about $5.4B**. Circana's December 17 November report, via The Verge and VGC, calls it the **biggest US launch by dollar sales** and the best-selling game to date on both PS5 and Xbox Series. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
+tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Its **December 15 post** puts **61.4M copies and about $5.4B**, and its **December 18 year-in-review** puts **61.8M and over $5.4B**, with 76.5% on PS5. Circana's December 17 November report, via The Verge and VGC, calls it the **biggest US launch by dollar sales** and the best-selling game to date on both PS5 and Xbox Series. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
 facts:
   - k: "US 2026 paid-game chart"
     v: "GTA VI No. 1, January to November (Circana)"
@@ -36,7 +36,7 @@ facts:
   - k: "Alinea 21-day estimate"
     v: "About 60M copies (Dec 10 post)"
   - k: "Alinea 25-day estimate"
-    v: "61.4M copies, about $5.4B (Dec 15 post)"
+    v: "61.8M copies, over $5.4B (Dec 18 year-in-review)"
   - k: "All-time placement"
     v: "No. 10 best-selling, per GameSpot on that estimate"
   - k: "UK retail sales volumes, November"
@@ -107,6 +107,11 @@ faq:
   - q: "Did Take-Two's stock go up because of GTA 6?"
     a: "Shares rose about 8% after the Nov 9 report, even though quarterly bookings fell 18% and missed Take-Two's own guidance."
 sources:
+  - title: "Insights from our PC & Console Year in Review"
+    url: "https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console"
+    publisher: "Alinea Analytics / Rhys Elliott"
+    date: "Dec 18, 2026; checked Dec 28"
+    tier: "primary"
   - title: "Take-Two wins target raise on GTA6 success"
     url: "https://www.cantechletter.com/2026/12/take-two-wins-target-raise-on-gta6-success/"
     publisher: "Cantech Letter / Rod Weatherbie, on Roth Capital's Dec 10 note"
@@ -368,6 +373,12 @@ GameSpot reads the same estimate as making GTA VI the **No. 10 best-selling game
 The move from Alinea's own **60 million** on December 10 to 61.4 million is a revision by the same estimator, not a second, independent confirmation. **Do not add it to GameDiscoverCo's 58.5 million or Sensor Tower's 47.8 million**, and do not present $5.4 billion as a company figure: Take-Two has published nothing since its November 20 release.
 
 Outlets also frame 61.4 million as "nearly half of PS5 owners". That rests on a 100 million PS5 installed-base figure quoted by IG News, which we have not checked against Sony, and on Alinea's own platform split. It is their arithmetic, not a verified attach rate.
+
+### What does Alinea's year-in-review put it at?
+
+**December 28 source check:** [Alinea's own December 18 post](https://alineaanalytics.substack.com/p/insights-from-our-pc-and-console) puts GTA 6 at **61.8 million copies sold through** and **over $5.4 billion** in revenue, with **76.5% on PS5**. It says the game passed **60 million in 21 days**, against 869 days for GTA 5 on Take-Two's reported milestones, and that **over 1.2 million players have played for more than 100 hours**. <span class="tag-reported">reported</span> (the estimator's own write-up, read at source this time; our earlier check of its newsletter archive found no matching post, which the December 18 post resolves)
+
+Three limits. It is the same estimator revising its own number, so the move from **61.4 million on December 15** to 61.8 million is not independent confirmation. The 76.5% PS5 share supersedes the earlier 76.3% only because it comes from the newer post by the same source, not because a second measurement exists. And none of it is a Take-Two disclosure: the company has published nothing since its November 20 release, so do not add this to GameDiscoverCo's 58.5 million or Sensor Tower's 47.8 million.
 
 ## What does GameDiscoverCo estimate for November?
 
