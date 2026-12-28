@@ -5,8 +5,8 @@ shortTitle: "Money, banks and fences"
 description: "GTA 6 splits money into BuckMe bank funds, cash and duffel-bag loot. Cash is lost on Wasted or Busted, loot needs a fence, and almost any shop can be robbed."
 status: "reported"
 published: 2026-11-15
-updated: 2026-11-20
-verified: 2026-11-20
+updated: 2026-12-28
+verified: 2026-12-28
 weight: 4
 tags: ["money", "gameplay"]
 tldr: "GTA 6 splits money three ways: **bank balance (the BuckMe app), cash on hand, and duffel-bag loot**. Cash is lost if you're Wasted or Busted, so bank it at ATMs, and loot only becomes money once a fence buys it."
@@ -35,6 +35,11 @@ faq:
   - q: "Can you buy property in GTA 6?"
     a: "Rockstar hasn't announced it. Garages for multiple personal cars are reported, and the Shore Court garage near Ocean Beach is named."
 sources:
+  - title: "GTA 6 Fans Spot Extra Loot in Toilets, With Drugs and Jewellery Hidden Beneath Some of the Cistern Lids"
+    url: "https://www.ibtimes.co.uk/gta-6-hidden-loot-toilet-cisterns-1841311"
+    publisher: "IBTimes UK (Kenneth Axl)"
+    date: "Dec 28, 2026"
+    tier: "secondary"
   - title: "GTA 6 police and the Heat system"
     url: "https://www.engadget.com/2320983/gta-6s-cops-will-remember-you-thanks-to-the-heat-system/"
     publisher: "Engadget"
@@ -93,6 +98,14 @@ A fence is the buyer who converts loot into money. Red Bull and VICE report thre
 Almost any shop, plus armored vans, per previews <span class="tag-reported">reported</span>. Safes give you three options: find the code somewhere in the world, buy the code, or blow the door, which is faster but can damage what's inside. After a shop job, police may hold a perimeter around it. The response rules are on [[gameplay/gta-6-wanted-system-and-heat|the wanted system and heat]].
 
 Banks sit at the center of the story. [[characters/raul-bautista|Raul Bautista]]'s official bio calls him "a seasoned bank robber always on the hunt for talent" <span class="tag-confirmed">confirmed</span>, and in the [[media/gta-6-extended-look|Extended Look]] Jason and Lucia drive the getaway on one of his jobs before he invites them into his crew <span class="tag-reported">reported</span>.
+
+## Is there loot hidden in the world?
+
+**December 28 source check:** players report finding valuables hidden in ordinary objects, not just in shops and safes. [IBTimes UK](https://www.ibtimes.co.uk/gta-6-hidden-loot-toilet-cisterns-1841311) (Kenneth Axl, December 28) relays TheGamer's December 27 write-up of Reddit footage, and VGTimes (TheGamer read through IBTimes, not linked), and describes three places to look: toilet cisterns, mailboxes in the Keys, and car boots. <span class="tag-reported">reported</span> (community footage, relayed by outlets; we have not tested any of it)
+
+The detail in the reports: some cisterns hold drugs or jewellery you can sell for cash, Focus mode reportedly helps pick out the ones that do, and an interaction prompt lets you lift the lid. Shooting the lid off also works and makes noise, which can spoil a quiet robbery. Not every bathroom has anything in it, and the reports do not say how widely the hiding spots are spread across Leonida. The mailbox stashes reportedly include collectable cards.
+
+Two things follow from how money works here. These are loot rather than cash, so they need [a fence](#what-are-fences-in-gta-6) before they turn into spending money, and the distribution is unmeasured, so this is somewhere to check while you are already inside a building rather than a route to plan around.
 
 ## Do story missions cost money?
 
