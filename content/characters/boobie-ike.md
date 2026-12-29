@@ -5,8 +5,8 @@ shortTitle: "Boobie Ike"
 description: "Boobie Ike owns real estate, a strip club and a studio in GTA 6's Vice City, and co-runs Only Raw Records. His Rockstar bio, pull quotes and Extended Look role."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-24
-verified: 2026-12-24
+updated: 2026-12-29
+verified: 2026-12-29
 weight: 22
 tags: ["characters", "vice-city", "music", "story"]
 tldr: "Boobie Ike is **a local Vice City legend** who turned his street years into **real estate, a strip club and a recording studio**. His main bet is **Only Raw Records** with Dre'Quan Priest. His own pull quote says **drug money pays for it all**, and he is reported as the client for a drug pickup in the Extended Look."
@@ -33,6 +33,21 @@ faq:
   - q: "Who voices Boobie Ike?"
     a: "Rockstar credits Mike Forbs as Boobie Ike."
 sources:
+  - title: "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in GTA 6"
+    url: "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/"
+    publisher: "TMZ (Mark McGreal, Shirley Troche)"
+    date: "Dec 28, 2026"
+    tier: "secondary"
+  - title: "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie"
+    url: "https://in.ign.com/grand-theft-auto-vi/280458/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie"
+    publisher: "IGN India (Michael Cripe)"
+    date: "Dec 29, 2026"
+    tier: "secondary"
+  - title: "Rockstar Games Sued By Actor Over Use of His Alleged Likeness in GTA 6"
+    url: "https://comicbook.com/gaming/news/rockstar-games-sued-by-actor-over-use-of-his-alleged-likeness-in-gta-6/"
+    publisher: "ComicBook (Michael Leri)"
+    date: "Dec 28, 2026"
+    tier: "secondary"
   - title: "Grand Theft Auto VI official credits"
     url: "https://www.rockstargames.com/VI/credits"
     publisher: "Rockstar Games"
@@ -90,6 +105,12 @@ Rockstar hasn't named a model, and comparisons to real Miami figures are fan gue
 
 His club and studio haven't been placed on a map either. The Vice City districts Rockstar has named, such as Ocean Beach and Little Cuba, are on [[world/gta-6-landmarks-and-neighborhoods|landmarks and neighborhoods]].
 
+**December 29 source check:** an actor is suing Rockstar over the character's likeness. **George Anthony Richardson** filed in New York in the week before December 28, [TMZ](https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/) reports, relayed by [IGN](https://in.ign.com/grand-theft-auto-vi/280458/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie) and [ComicBook](https://comicbook.com/gaming/news/rockstar-games-sued-by-actor-over-use-of-his-alleged-likeness-in-gta-6/). <span class="tag-reported">reported</span> (a filed claim as one outlet describes it; we have not seen the filing)
+
+What he alleges: he worked with Rockstar from June 2022 on motion capture and related voice and recording performances, and was paid for that work, but "identifiable facial, physical, and performance characteristics" beyond the rights he granted were put into the character and used in promotional material. He says a casting director denied he was scanned or that Boobie's look was based on him, insisting only his voice was used, and that he was told his credit would not be updated when he asked. He is suing Rockstar and other companies behind the game for breach of contract, unjust enrichment and more.
+
+The limits are the same as for any filing: a complaint is an allegation, not a finding, and Rockstar has not commented. Mike Forbs remains the performer named in Rockstar's own credits, and ComicBook notes that Richardson did not voice the character. The section above stands unchanged, because nothing here establishes who, if anyone, the character was modelled on.
+
 ## Who voices Boobie Ike?
 
 [Rockstar's official credits](https://www.rockstargames.com/VI/credits) name **Mike Forbs** as **Boobie Ike**. <span class="tag-confirmed">confirmed</span> This November 20 update replaces the pre-launch uncertainty on this page. The credit names the performer; it does not separately assign every voice, capture and stunt contribution. See [[characters/gta-6-voice-actors-and-cast|voice actors and cast]] for the limited, pre-release-profile cast table.
@@ -98,7 +119,7 @@ His club and studio haven't been placed on a map either. The Vice City districts
 
 ## Open questions
 
-- What is the Jack of Hearts: a club, a crew or something else?
+- Does the Jack of Hearts become a recurring location after Boobie's introduction?
 - Is Boobie a one-off client for Jason and Lucia or a recurring employer?
 - Does Only Raw get its hit, and does any of its music reach the [[music/gta-6-radio-stations|in-game radio]]?
 
