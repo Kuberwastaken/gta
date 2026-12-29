@@ -37,6 +37,11 @@ faq:
   - q: "Do Jason and Lucia die at the end?"
     a: "This guide does not describe story outcomes. Do not treat old fan theories as evidence; the November 25 developer interview discusses multiple factors without supplying a complete outcome formula here."
 sources:
+  - title: "GTA 6 Update Made Secret Changes to Jason and Lucia Relationship"
+    url: "https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/"
+    publisher: "GameRant (Daniel Morris)"
+    date: "Dec 29, 2026"
+    tier: "secondary"
   - title: "Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic"
     url: "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/"
     publisher: "RockstarINTEL (Aaron Trueman)"
@@ -152,6 +157,8 @@ On the in-game Snapmatic app, the pair cannot post publicly because they are fug
 **December 29 source check:** [RockstarINTEL](https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/) (Aaron Trueman, December 29) reports that dataminer **Tex2**, posting on GTA Forums, says Rockstar made the system harder to keep up in a post-launch update: fewer points from the activities you do together, and the decay timer cut from **6 in-game hours to 3**. <span class="tag-rumour">rumour</span> (a dataminer's forum post, relayed by one outlet; we have not checked any of the values in game)
 
 The rest of that account, as the outlet relays it: the timer pauses while you are at a safehouse and checking in resets it, skipping time through sleep or story missions costs 5 points, and the Check In option takes about 15 real minutes to appear, which the outlet equates with 3 in-game hours. The limits are the usual ones for a datamine. The report does not say which update made the change, Rockstar's published notes list nothing about the relationship system, and none of this alters the four-point scale above, which describes the meter rather than how fast it moves.
+
+A second outlet has since relayed the same forum post. [GameRant](https://gamerant.com/gta-6-update-secret-changes-jason-lucia-relationship/) (Daniel Morris, December 29) repeats the point cut and the 6-to-3 timer change, calls the top state **Hot Together**, and says the nerf appears in none of the patch notes released so far. <span class="tag-reported">reported</span> Two outlets relaying one dataminer is corroboration of the claim being made, not independent evidence that the values are right, so the grade stays where it is.
 
 ## Does the relationship change the ending?
 
