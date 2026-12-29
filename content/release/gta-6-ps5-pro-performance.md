@@ -43,6 +43,11 @@ faq:
   - q: "Can I play GTA 6 on PlayStation Portal?"
     a: "Yes. Remote Play uses your own PS5. The current US PlayStation listing also supports PS5 and PS Portal cloud streaming with Premium; Push Square reports that you must own the game and it is not included in the Premium catalogue. Availability and eligibility need checking on your account."
 sources:
+  - title: "GTA 6 Update Leak Reveals Two New Graphics Settings and Features"
+    url: "https://www.vice.com/en/article/gta-6-update-leak-new-graphics-settings/"
+    publisher: "VICE (Brent Koepp)"
+    date: "Dec 29, 2026"
+    tier: "secondary"
   - title: "GTA 6's Reduced Vignette Makes Huge Difference, New Video Shows"
     url: "https://gamerant.com/gta-6-reduce-vignetting-video-comparison/"
     publisher: "GameRant (Mohsen Baqery)"
@@ -327,6 +332,10 @@ Neither claim changes the frame-rate numbers on this page, and neither is a patc
 **December 29 update:** footage has surfaced that reportedly shows the vignette option working. [GameRant](https://gamerant.com/gta-6-reduce-vignetting-video-comparison/) (Mohsen Baqery, December 29) reports a video from X user Nima021, reposted on the game's subreddit, in which the Reduce Vignetting option is shown in action and the difference looks significant. The outlet says the footage's authenticity is unverified. <span class="tag-rumour">rumour</span> (a community video, relayed by one outlet)
 
 What the coverage does not say is how the option was made reachable: a modified console, a development menu and an edit are all consistent with what has been described, and nobody has said which. So the position above stands. Nothing in the retail settings menu has changed, Rockstar has not confirmed the setting exists as a player option, and a video is not a patch.
+
+**December 29 follow-up:** [VICE](https://www.vice.com/en/article/gta-6-update-leak-new-graphics-settings/) (Brent Koepp, December 29) quotes the dataminer's own post about the footage, and it says something narrower than the video's framing: the option is "still a work in progress and currently only applies while driving and doesn't work on foot", with the feature to be added in future updates. VICE's own description of the same footage runs the other way, saying the filter appears to be removed entirely on foot and reduced when driving at speed. We are not going to settle which reading is right from two accounts of one clip, so both are recorded here as they were published, and the dataminer's sentence is the one that says the setting is unfinished.
+
+The same piece adds two details on the yellow filter: the switch sits in the **official Rockstar debug menu** and, according to the dataminer, "didn't make it into the game", with the tint applying only when the heat is extreme. VICE also notes that Rockstar's December 8 patch addressed a heat-haze graphical issue, which is a fix to an effect rather than a toggle for the filter, so it does not change anything here.
 
 ## PlayStation Portal, cloud streaming and PC
 
