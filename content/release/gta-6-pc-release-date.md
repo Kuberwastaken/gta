@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-28
-verified: 2026-12-28
+updated: 2026-12-29
+verified: 2026-12-29
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -41,6 +41,11 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "VODKA GTA 6 PC Port Is Back Under a New Name, and Its Makers Warn a Fake Version Steals Passwords"
+    url: "https://www.talkesport.com/gta-6/vodka-continued-gta-6-pc-port-fake-password-stealer/"
+    publisher: "TalkEsport (Mateo Rios)"
+    date: "Dec 29, 2026"
+    tier: "secondary"
   - title: "Take-Two Sends Cease and Desist to GTA 6 Hot Coffee-Style Mod Creator"
     url: "https://vgtimes.com/gaming-news/178912-gta-6-mod-developer-ends-work-after-take-two-legal-demand.html"
     publisher: "VGTimes / Hennadiy Chemeris"
@@ -289,6 +294,12 @@ One piece of context belongs here rather than in the inference: Cfx.re, the Five
 **December 15 source check:** [Bitdefender researchers found a fake GTA VI PC project](https://www.bitdefender.com/en-us/blog/hotforsecurity/gta-vi-pc-port-github-malware) that directed visitors to a download containing a backdoor. <span class="tag-reported">reported</span> (security researchers' analysis) The project page looked like a software repository, but that did not make the download safe. This is a documented example, not a claim that every unofficial file contains malware.
 
 Do not run unofficial GTA VI installers or turn off security protection to get one working. If you already ran a suspected installer, disconnect that computer from the network, run a scan with trusted security software and change potentially exposed passwords from a different, trusted device. Rockstar has not announced an official PC store page.
+
+**December 29 update:** the lookalike problem now has a named instance. [TalkEsport](https://www.talkesport.com/gta-6/vodka-continued-gta-6-pc-port-fake-password-stealer/) (Mateo Rios, December 29) reports that a web address using the Vodka Continued name was registered on **December 25**, and that the project's own developers say the download offered there **steals passwords and logins**. The security site MalwareTips reported the warning but has not tested the file. <span class="tag-reported">reported</span> (the developers' warning, relayed by one outlet; nobody has published an analysis of the file)
+
+Two earlier warnings in the same report show the pattern rather than an isolated trick: the original project's developer warned on December 20 that imitation sites were appearing in search results with malware bundled into the launcher, and TalkEsport recalls that the security firm Huntress described three campaigns posing as a GTA 6 PC download earlier in December. A shutdown makes this worse, not better, because thousands of people are now searching for a page that no longer exists and a convincing copy only has to rank near the top. We are not naming or linking any of these addresses.
+
+If you have already run a suspicious file, the advice in this section still applies and the order matters: take that machine offline, change your email password first from a different device, sign out of all sessions, then work through Steam, Discord and any account with a saved card. Reinstalling the operating system is the surest clean.
 
 ## What does the Leonida GitHub takedown establish?
 
