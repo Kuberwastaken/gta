@@ -5,8 +5,8 @@ shortTitle: "Jason and Lucia relationship"
 description: "Jason and Lucia's romance is optional and can fall apart, Rob Nelson says, but they stay partners in crime. Switching, marriage and ending claims, graded."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-17
-verified: 2026-12-17
+updated: 2026-12-29
+verified: 2026-12-29
 weight: 5
 tags: ["jason", "lucia", "story", "characters"]
 tldr: "Jason and Lucia start out wanting to be together, but **the romance is 'yours to keep or yours to lose'** (Rob Nelson to Edge). If it fades, **they stay partners in crime**. Nelson's November 25 Critical Hits interview names the relationship among the factors in the result, and Nelson would not say whether they can marry. In a December 13 GamesRadar+ interview he calls centring an earnest love story 'a bit of a rebellious act. Which is actually very Grand Theft Auto.'"
@@ -37,6 +37,11 @@ faq:
   - q: "Do Jason and Lucia die at the end?"
     a: "This guide does not describe story outcomes. Do not treat old fan theories as evidence; the November 25 developer interview discusses multiple factors without supplying a complete outcome formula here."
 sources:
+  - title: "Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic"
+    url: "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/"
+    publisher: "RockstarINTEL (Aaron Trueman)"
+    date: "Dec 29, 2026"
+    tier: "secondary"
   - title: "GTA 6's earnest love story is 'actually very Grand Theft Auto,' Rockstar boss says"
     url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/"
     publisher: "GamesRadar+ / Kaan Serin"
@@ -143,6 +148,10 @@ Edge describes a four-point closeness scale built through partner activities. <s
 You do not have to do everything as a couple. Nelson told IGN: "You can do that as Jason and Lucia together, or you can do it on your own." Dazed says players "can choose to either play as a couple, or go off and cause chaos independently."
 
 On the in-game Snapmatic app, the pair cannot post publicly because they are fugitives, but they can DM photos to each other. <span class="tag-reported">reported</span> See [[gameplay/gta-6-phone-and-social-media|phone and social media]]. Dazed reports diet, exercise and sleep visibly change both bodies; Red Bull adds that gyms affect physique, stamina and focus. <span class="tag-reported">reported</span>
+
+**December 29 source check:** [RockstarINTEL](https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/) (Aaron Trueman, December 29) reports that dataminer **Tex2**, posting on GTA Forums, says Rockstar made the system harder to keep up in a post-launch update: fewer points from the activities you do together, and the decay timer cut from **6 in-game hours to 3**. <span class="tag-rumour">rumour</span> (a dataminer's forum post, relayed by one outlet; we have not checked any of the values in game)
+
+The rest of that account, as the outlet relays it: the timer pauses while you are at a safehouse and checking in resets it, skipping time through sleep or story missions costs 5 points, and the Check In option takes about 15 real minutes to appear, which the outlet equates with 3 in-game hours. The limits are the usual ones for a datamine. The report does not say which update made the change, Rockstar's published notes list nothing about the relationship system, and none of this alters the four-point scale above, which describes the meter rather than how fast it moves.
 
 ## Does the relationship change the ending?
 
