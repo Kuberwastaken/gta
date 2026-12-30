@@ -104,10 +104,8 @@ Unconfirmed. Den of Geek's [[media/gta-6-trailer-2|Trailer 2]] breakdown spotted
 
 **December 30 source check:** two characters from earlier games turn up in the shipped game, and this page was written before release, when the evidence pointed the other way. [Forbes, republished by Yahoo](https://tech.yahoo.com/gaming/articles/gta-6-brings-back-niko-030624486.html) (Brian Mazique, December 29), documents both. <span class="tag-reported">reported</span> (an outlet's account of the shipped game, not a Rockstar statement)
 
-| Character | From | Where | Role | Performer |
-| --- | --- | --- | --- | --- |
-| Niko Bellic | GTA 4 | "Taking Liberties", Chapter 5, at Giorgio Gallo's penthouse | A hitman, in two cutscenes; not playable | Michael Hollick, credited only as "The Hitman" |
-| Jimmy De Santa | GTA 5 | "Headliners", Chapter 4, at Club VYB | A would-be crypto influencer angling for a VIP table | Danny Tamberelli |
+- **Niko Bellic**, from GTA 4: a hitman in "Taking Liberties", Chapter 5, at Giorgio Gallo's penthouse, in two cutscenes. Not playable. Michael Hollick voices him and is credited only as "The Hitman".
+- **Jimmy De Santa**, from GTA 5: a would-be crypto influencer angling for a VIP table at Club VYB during "Headliners", Chapter 4. Danny Tamberelli returns to the role.
 
 Both are late-game appearances, so this is where a reader who wants to meet them cold should stop. The page gives no plot detail beyond who they are and where the encounter sits. Two smaller points from the same piece: Michael De Santa never appears, though his name comes up on a true-crime podcast you can listen to in the game, and neither returning character is playable.
 
