@@ -5,8 +5,8 @@ shortTitle: "Returning characters"
 description: "No returning character is confirmed for GTA 6. Rockstar's pre-order copy references Tommy Vercetti, but a cameo is rumor. Phil Cassidy, Val and every callback."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-15
-verified: 2026-11-15
+updated: 2026-12-30
+verified: 2026-12-30
 weight: 31
 tags: ["characters", "easter-eggs", "rumours", "vice-city"]
 tldr: "**No returning character is confirmed to appear in GTA 6.** Rockstar's pre-order copy **references Tommy Vercetti**, with a weapon pattern based on his palm-tree shirt and revolvers 'sourced from the Vercetti Estate', but a reference is not a cameo. Phil Cassidy, Michael, Franklin, Trevor and Lamar are **all unconfirmed**."
@@ -33,6 +33,11 @@ faq:
   - q: "Is GTA 6 in the same universe as GTA Vice City?"
     a: "Rob Nelson told Famitsu 'the universes are separate', while adding that Rockstar likes looking back at previous games in clever ways."
 sources:
+  - title: "GTA 6 Brings Back Niko Bellic As A Hitman, And Jimmy De Santa Shows Up Grown Up At A Nightclub"
+    url: "https://tech.yahoo.com/gaming/articles/gta-6-brings-back-niko-030624486.html"
+    publisher: "Forbes, via Yahoo (Brian Mazique)"
+    date: "Dec 29, 2026"
+    tier: "secondary"
   - title: "Grand Theft Auto VI"
     url: "https://www.rockstargames.com/VI"
     publisher: "Rockstar Games"
@@ -95,7 +100,22 @@ Famitsu also notes Tommy's name appears in the pack description. The references 
 
 Unconfirmed. Den of Geek's [[media/gta-6-trailer-2|Trailer 2]] breakdown spotted an Ammu-Nation ad with a Phil Cassidy lookalike, possibly his son. <span class="tag-reported">reported</span> Fans have separately nicknamed an Ammu-Nation owner "Phil," and GTA Intel flags the idea that he is an older Phil Cassidy as unsourced to Rockstar. <span class="tag-rumour">rumour</span>
 
+## Who from earlier games appears in person?
+
+**December 30 source check:** two characters from earlier games turn up in the shipped game, and this page was written before release, when the evidence pointed the other way. [Forbes, republished by Yahoo](https://tech.yahoo.com/gaming/articles/gta-6-brings-back-niko-030624486.html) (Brian Mazique, December 29), documents both. <span class="tag-reported">reported</span> (an outlet's account of the shipped game, not a Rockstar statement)
+
+| Character | From | Where | Role | Performer |
+| --- | --- | --- | --- | --- |
+| Niko Bellic | GTA 4 | "Taking Liberties", Chapter 5, at Giorgio Gallo's penthouse | A hitman, in two cutscenes; not playable | Michael Hollick, credited only as "The Hitman" |
+| Jimmy De Santa | GTA 5 | "Headliners", Chapter 4, at Club VYB | A would-be crypto influencer angling for a VIP table | Danny Tamberelli |
+
+Both are late-game appearances, so this is where a reader who wants to meet them cold should stop. The page gives no plot detail beyond who they are and where the encounter sits. Two smaller points from the same piece: Michael De Santa never appears, though his name comes up on a true-crime podcast you can listen to in the game, and neither returning character is playable.
+
 ## Are Michael, Franklin or Trevor in GTA 6?
+
+None of the three appears in person, though Michael's name is mentioned on an in-game podcast, per Forbes. Earlier cameo claims for GTA V's three leads and Lamar circulated in guides such as timesaver.gg, and none rested on Rockstar material. <span class="tag-rumour">rumour</span>
+
+The [[media/gta-6-extended-look|Extended Look]] did mention Los Santos and Blaine County, GTA V's setting, per Engadget. <span class="tag-reported">reported</span> That puts GTA V's state on the map of GTA 6's world as a place name, nothing more. A name on a podcast and a returning De Santa are not the same as Michael walking around Vice City.
 
 No. Cameo claims for GTA V's three leads and Lamar circulate in guides such as timesaver.gg, and none rests on Rockstar material. <span class="tag-rumour">rumour</span>
 
@@ -123,13 +143,15 @@ A related thread: SVG notes fans link Manni L. Perez, Lucia's rumored actor, to 
 
 Rockstar calls Flash FM "the Vice City institution," now hosted by Robyn and Alex. See [[music/gta-6-radio-stations|radio stations]], and [[media/gta-6-easter-eggs-in-trailers|easter eggs in the trailers]] for the rest of the trailer finds.
 
-## Why references but no cameos?
+## Why did the pre-launch reading say nods, not cameos?
 
-Rockstar hasn't explained. Nelson's "universes are separate" line reads like nods, not crossovers. <span class="tag-speculation">speculation</span> The original *Vice City* was set in the '80s, and Rockstar's current [[world/vice-city|Vice City]] tagline says "we're a long way from the '80s."
+Because that is what the pre-release evidence supported, and the shipped game proved it incomplete. Before launch, Rob Nelson's "universes are separate" line read like nods rather than crossovers <span class="tag-speculation">speculation</span>, and the original *Vice City* was set in the '80s, which the current [[world/vice-city|Vice City]] tagline answers with "we're a long way from the '80s." Two in-person appearances later, the honest reading is that the separate-universes line describes how the studio talks about continuity, not a rule it cannot break in a cameo.
+
+Rockstar still has not explained the appearances.
 
 ## Open questions
 
-- Does anyone from an earlier game appear in person?
+- Do the Bellic and De Santa appearances lead anywhere, or are they one-scene cameos?
 - Is the Ammu-Nation lookalike a Cassidy?
 - What is the Vercetti Estate in present-day Vice City, and can you visit it?
 
