@@ -5,8 +5,8 @@ shortTitle: "Ambrosia"
 description: "Ambrosia is GTA 6's inland sugar town, run by the Allied Crystal refinery and a biker gang. Its real match (Clewiston, Lake Okeechobee) and the county question."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-15
-verified: 2026-11-15
+updated: 2026-12-30
+verified: 2026-12-30
 weight: 9
 tags: ["ambrosia", "world", "real-life-locations"]
 tldr: "**Ambrosia is GTA 6's company town** \"in the heart of Leonida,\" where the Allied Crystal sugar refinery provides the jobs and a local biker gang \"provides almost everything else.\" Outlets match it to Clewiston and the Lake Okeechobee sugar belt."
@@ -33,6 +33,11 @@ faq:
   - q: "Where is Lake Leonida?"
     a: "Rockstar puts One-Eyed Willie's off-road mod shop there. Outlets read Lake Leonida as the game's Lake Okeechobee, which would place it in Ambrosia's sugar country."
 sources:
+  - title: "Report: Phone scam operation found in GTA 6's Ambrosia"
+    url: "https://thecheckpointdaily.com/en/news/gta-vi-ambrosia-phone-scammers-office/"
+    publisher: "The Checkpoint Daily (Barak Eliyahu)"
+    date: "Dec 30, 2026"
+    tier: "secondary"
   - title: "Only in Leonida"
     url: "https://www.rockstargames.com/VI/only-in-leonida"
     publisher: "Rockstar Games"
@@ -96,3 +101,11 @@ GTABase suggests the leaked build may date from 2023, so names could have change
 One-Eyed Willie's points to off-road modding by the lake <span class="tag-confirmed">confirmed</span>. Rockstar's edition pages name one off-road car, the '67 Vapid Dominator Buggy, billed as a "Mud Club monster" <span class="tag-confirmed">confirmed</span>; see [[gameplay/gta-6-vehicles|GTA 6 vehicles]]. Hunting and fishing are reported activities statewide <span class="tag-reported">reported</span>, and Leonida's animals, from alligators to feral cats, are on [[world/gta-6-wildlife-and-animals|wildlife and animals]].
 
 Rockstar has shown no footage labeled as Ambrosia and has not said what role the refinery plays in the story. The other regions are on the [[world/index|world hub]].
+
+### What is the Phone Scammers' Office?
+
+**December 30 source check:** fan sites report a scam call centre hidden in Ambrosia, and no one has confirmed it with Rockstar. [The Checkpoint Daily](https://thecheckpointdaily.com/en/news/gta-vi-ambrosia-phone-scammers-office/) (Barak Eliyahu, December 30) relays GTA6 Land's December 29 report and footage GTA VI Centre posted on December 27. <span class="tag-rumour">rumour</span> (fan-site reporting and a community map; no Rockstar confirmation, and we have not visited it)
+
+What the reports describe: an office with rows of computer stations and headsets, dozens of phones wired together, a board showing earnings figures and a reminder to stick to scripts, and a wall marked Top Targets holding photographs of 16 people, most of them older. Players looking for it are pointed to **Phone Scammers' Office**, entry 176 on GTABase's community map, which places it in Ambrosia; Vice City Times names the region too and says no street address is known. GTA6 Land says it has found no mission to shut the operation down.
+
+Treat the location as a community find rather than a documented one. The map entry is a fan project, the footage comes from a fan account, and the description is second-hand through an outlet. It is also not evidence of a cut or planned activity: an interior that exists in the world does not mean Rockstar built a mission around it.
