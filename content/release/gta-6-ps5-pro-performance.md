@@ -5,8 +5,8 @@ shortTitle: "PS5 Pro and performance"
 description: "GTA 6 targets 30 fps on consoles. DF finds Series X steadier than base PS5 in heavy scenes and Pro most stable, with PSSR and RT shadows. See testing caveats."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-30
-verified: 2026-12-30
+updated: 2026-12-31
+verified: 2026-12-31
 weight: 5
 tags: ["release", "performance", "ps5", "platforms"]
 tldr: "GTA 6 targets **30 fps on every console, PS5 Pro included**, with no 60 fps, 40 fps or performance mode at launch (Rockstar, Nov 10). The Pro adds **PSSR upscaling and ray-traced shadows**. Rockstar has now told Kotaku not to expect a higher-frame-rate mode on current consoles. Digital Foundry's November 24 matched comparison finds **Series X steadier than base PS5** in heavy scenes and **Pro most stable**, not immune to drops. These are test samples, not guaranteed full-game results."
@@ -43,6 +43,16 @@ faq:
   - q: "Can I play GTA 6 on PlayStation Portal?"
     a: "Yes. Remote Play uses your own PS5. The current US PlayStation listing also supports PS5 and PS Portal cloud streaming with Premium; Push Square reports that you must own the game and it is not included in the Premium catalogue. Availability and eligibility need checking on your account."
 sources:
+  - title: "GTA 6 Display Settings Explained - Our Recommendations for Motion Blur, Brightness Reduction, and More"
+    url: "https://nordic.ign.com/grand-theft-auto-vi/115912/gta-6-display-settings-explained-our-recommendations-for-motion-blur-brightness-reduction-and-more"
+    publisher: "IGN Nordic (Jacqueline Thomas)"
+    date: "Nov 20, 2026"
+    tier: "secondary"
+  - title: "GTA 6 players can already turn down three distracting screen effects while they wait for update"
+    url: "https://www.gamingbible.com/news/gta-6-turn-down-three-distracting-screen-effects-265795-20261230"
+    publisher: "GamingBible (Sam Cawley)"
+    date: "Dec 30, 2026"
+    tier: "secondary"
   - title: "GTA 6 Dataminers Claim To Have Found A Currently Unused Setting To Reduce The Vignette"
     url: "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820"
     publisher: "Kotaku (Zack Zwiezen)"
@@ -345,6 +355,10 @@ The same piece adds two details on the yellow filter: the switch sits in the **o
 **December 30 source check:** [Kotaku](https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820) (Zack Zwiezen, December 30) writes that the outlet tested when the filter appears and puts it down to four things: speed, weather, location and time of day. It calls the theory that the vignette marks a tired character false, and says the effect can be turned on and off by panning the camera inside and outside a building. <span class="tag-reported">reported</span> (one outlet's own testing; Rockstar has documented none of it)
 
 That is the useful part for the setting above. If the filter responds to conditions rather than to a fault, a reduce option is a preference rather than a repair, which is the position Kane took. Kotaku also repeats that the option is not in the game, that Rockstar has not announced turning it on, and that a released version could behave differently from the hacked-together one in the video.
+
+**December 30 follow-up:** the three sliders above have names, and they are the only screen-effect control players have today. [IGN's display-settings explainer](https://nordic.ign.com/grand-theft-auto-vi/115912/gta-6-display-settings-explained-our-recommendations-for-motion-blur-brightness-reduction-and-more) (Jacqueline Thomas, November 20) lists them under Settings, Display: **Player Status Effects Intensity**, **Hit Effects Intensity** and **Awareness Effects Intensity**, described as the alerts for your character's state, for incoming hits and for nearby threats. [GamingBible](https://www.gamingbible.com/news/gta-6-turn-down-three-distracting-screen-effects-265795-20261230) (Sam Cawley, December 30) points players at the same three while the vignette option stays unreleased, and calls the status effect the more distracting of the pair when it is left at its default. <span class="tag-reported">reported</span> (two outlets reading the same menu; we have not opened it)
+
+Two caveats go with it. IGN warns that lowering these probably makes the game harder, because they are the alerts that tell you what is happening to your character, and neither slider touches the vignette itself: the filter is a separate effect, and the Reduce Vignetting option that would address it is still unreleased and still unconfirmed by Rockstar. GamingBible's framing that Rockstar is fixing the vignette in an upcoming patch, and that the last download changed the relationship system, is the outlet's reading; neither appears in Rockstar's notes.
 
 ## PlayStation Portal, cloud streaming and PC
 
