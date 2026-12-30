@@ -41,6 +41,11 @@ faq:
   - q: "What are the GTA 6 PC system requirements?"
     a: "There are none. Rockstar has published no PC specs, so any requirements list is made up."
 sources:
+  - title: "Digital Foundry Says Rockstar Should Release GTA 6 on PC Sooner"
+    url: "https://egw.news/gaming/news/digital-foundry-says-rockstar-should-release-gta-6-d8unB2xuU"
+    publisher: "EGW.news"
+    date: "Dec 30, 2026"
+    tier: "secondary"
   - title: "VODKA GTA 6 PC Port Is Back Under a New Name, and Its Makers Warn a Fake Version Steals Passwords"
     url: "https://www.talkesport.com/gta-6/vodka-continued-gta-6-pc-port-fake-password-stealer/"
     publisher: "TalkEsport (Mateo Rios)"
@@ -392,6 +397,12 @@ None of this is a Rockstar announcement. There is still no PC date, store page o
 That is his reading of the law, not a court's. No case has been filed that we can find, Take-Two has not responded to the argument, and GitHub's role is to process notices rather than adjudicate them. It is worth setting beside the detail above: on 19 of the 20 notices from December 1 and 3, GitHub's own annotation says it found insufficient information for a valid anti-circumvention claim and acted on other copyright claims instead. That is consistent with the criticism without settling it, and neither of those facts is a ruling either way.
 
 None of this changes the advice or the status. A legal argument about the notices is not permission to download anything, the malware risk in the section below is unchanged, and there is still no official PC version. We are recording that the dispute exists, not resolving it.
+
+### December 30: what a technical outlet says about the wait
+
+**December 30 source check:** [egw.news](https://egw.news/gaming/news/digital-foundry-says-rockstar-should-release-gta-6-d8unB2xuU) reports that Digital Foundry discussed the PC question on a DF Direct year-in-review episode: the team called Rockstar's console-first strategy noticeably outdated and said the studio should reconsider it, and Richard Leadbetter described the unofficial PC ports as a remarkable achievement, partly a response to the 30 fps limit on PS5 and Xbox Series X|S. <span class="tag-reported">reported</span> (an outlet's account of a podcast; we have not heard the episode)
+
+Read it as opinion from people who test games for a living, not as information about a release. Nothing in it comes from Rockstar, it gives no date, and a technical argument that the wait is too long does not shorten it. The unofficial ports it praises are the same projects Take-Two is pursuing, with the malware risk described below, and praising the engineering is not an endorsement of running one.
 
 ### December 28: a mod developer ends GTA VI work after a legal demand
 
