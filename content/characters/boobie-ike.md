@@ -5,8 +5,8 @@ shortTitle: "Boobie Ike"
 description: "Boobie Ike owns real estate, a strip club and a studio in GTA 6's Vice City, and co-runs Only Raw Records. His Rockstar bio, pull quotes and Extended Look role."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-29
-verified: 2026-12-29
+updated: 2026-12-30
+verified: 2026-12-30
 weight: 22
 tags: ["characters", "vice-city", "music", "story"]
 tldr: "Boobie Ike is **a local Vice City legend** who turned his street years into **real estate, a strip club and a recording studio**. His main bet is **Only Raw Records** with Dre'Quan Priest. His own pull quote says **drug money pays for it all**, and he is reported as the client for a drug pickup in the Extended Look."
@@ -33,6 +33,11 @@ faq:
   - q: "Who voices Boobie Ike?"
     a: "Rockstar credits Mike Forbs as Boobie Ike."
 sources:
+  - title: "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness"
+    url: "https://in.ign.com/grand-theft-auto-vi/280524/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness"
+    publisher: "IGN India (Cade Onder)"
+    date: "Dec 30, 2026"
+    tier: "secondary"
   - title: "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in GTA 6"
     url: "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/"
     publisher: "TMZ (Mark McGreal, Shirley Troche)"
@@ -110,6 +115,14 @@ His club and studio haven't been placed on a map either. The Vice City districts
 What he alleges: he worked with Rockstar from June 2022 on motion capture and related voice and recording performances, and was paid for that work, but "identifiable facial, physical, and performance characteristics" beyond the rights he granted were put into the character and used in promotional material. He says a casting director denied he was scanned or that Boobie's look was based on him, insisting only his voice was used, and that he was told his credit would not be updated when he asked. He is suing Rockstar and other companies behind the game for breach of contract, unjust enrichment and more.
 
 The limits are the same as for any filing: a complaint is an allegation, not a finding, and Rockstar has not commented. Mike Forbs remains the performer named in Rockstar's own credits, and ComicBook notes that Richardson did not voice the character. The section above stands unchanged, because nothing here establishes who, if anyone, the character was modelled on.
+
+**December 30 source check:** the correspondence behind the claim has now been reported. [IGN](https://in.ign.com/grand-theft-auto-vi/280524/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness) (Cade Onder, updated December 30) says new court documents, surfaced by the New York Post, include emails from Rockstar's casting director **Cali Elizabeth Moore** dated **June 29, 2026**. She told him his role is not part of any marketing material "now or in the future," that his likeness is not being used "in any way," that he "was never scanned" by the studio's scan team, and that "your voice alone is in the project." <span class="tag-reported">reported</span> (an outlet's account of documents we have not read)
+
+Richardson disputes the scanning point, saying he did motion capture with cameras positioned around him. IGN adds the distinction that matters: capture does not mean a face was copied, because a performance can be put on someone else's face. It also says counsel for Take-Two told him his performance was used for the game's "local population," that he had been paid what he was owed, and that his credit would not change. He says an influencer asked whether he was Boobie's actor, and that he has seen third-party merchandise of the character that he thinks looks like him. The New York Post, cited by IGN, lists four counts and no amount: breach of contract, invasion of privacy, unjust enrichment and false endorsement.
+
+Mike Forbs, the performer Rockstar credits, has said on social media that he is the only person behind the character. IGN sets the case against two earlier ones: Lindsay Lohan's 2014 claim over a GTA V character, which she lost, and Lawrence Sullivan, the "Florida Joker," who complained about the first trailer and was later hired into the game's local population.
+
+What the documents add is the casting side's own account of the arrangement, as IGN quotes it: voice work, no likeness, no marketing. They do not settle who, if anyone, Boobie was modelled on, and a complaint is still an allegation rather than a finding.
 
 ## Who voices Boobie Ike?
 

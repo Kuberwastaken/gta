@@ -5,8 +5,8 @@ shortTitle: "PS5 Pro and performance"
 description: "GTA 6 targets 30 fps on consoles. DF finds Series X steadier than base PS5 in heavy scenes and Pro most stable, with PSSR and RT shadows. See testing caveats."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-29
-verified: 2026-12-29
+updated: 2026-12-30
+verified: 2026-12-30
 weight: 5
 tags: ["release", "performance", "ps5", "platforms"]
 tldr: "GTA 6 targets **30 fps on every console, PS5 Pro included**, with no 60 fps, 40 fps or performance mode at launch (Rockstar, Nov 10). The Pro adds **PSSR upscaling and ray-traced shadows**. Rockstar has now told Kotaku not to expect a higher-frame-rate mode on current consoles. Digital Foundry's November 24 matched comparison finds **Series X steadier than base PS5** in heavy scenes and **Pro most stable**, not immune to drops. These are test samples, not guaranteed full-game results."
@@ -43,6 +43,11 @@ faq:
   - q: "Can I play GTA 6 on PlayStation Portal?"
     a: "Yes. Remote Play uses your own PS5. The current US PlayStation listing also supports PS5 and PS Portal cloud streaming with Premium; Push Square reports that you must own the game and it is not included in the Premium catalogue. Availability and eligibility need checking on your account."
 sources:
+  - title: "GTA 6 Dataminers Claim To Have Found A Currently Unused Setting To Reduce The Vignette"
+    url: "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820"
+    publisher: "Kotaku (Zack Zwiezen)"
+    date: "Dec 30, 2026"
+    tier: "secondary"
   - title: "GTA 6 Update Leak Reveals Two New Graphics Settings and Features"
     url: "https://www.vice.com/en/article/gta-6-update-leak-new-graphics-settings/"
     publisher: "VICE (Brent Koepp)"
@@ -336,6 +341,10 @@ What the coverage does not say is how the option was made reachable: a modified 
 **December 29 follow-up:** [VICE](https://www.vice.com/en/article/gta-6-update-leak-new-graphics-settings/) (Brent Koepp, December 29) quotes the dataminer's own post about the footage, and it says something narrower than the video's framing: the option is "still a work in progress and currently only applies while driving and doesn't work on foot", with the feature to be added in future updates. VICE's own description of the same footage runs the other way, saying the filter appears to be removed entirely on foot and reduced when driving at speed. We are not going to settle which reading is right from two accounts of one clip, so both are recorded here as they were published, and the dataminer's sentence is the one that says the setting is unfinished.
 
 The same piece adds two details on the yellow filter: the switch sits in the **official Rockstar debug menu** and, according to the dataminer, "didn't make it into the game", with the tint applying only when the heat is extreme. VICE also notes that Rockstar's December 8 patch addressed a heat-haze graphical issue, which is a fix to an effect rather than a toggle for the filter, so it does not change anything here.
+
+**December 30 source check:** [Kotaku](https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820) (Zack Zwiezen, December 30) writes that the outlet tested when the filter appears and puts it down to four things: speed, weather, location and time of day. It calls the theory that the vignette marks a tired character false, and says the effect can be turned on and off by panning the camera inside and outside a building. <span class="tag-reported">reported</span> (one outlet's own testing; Rockstar has documented none of it)
+
+That is the useful part for the setting above. If the filter responds to conditions rather than to a fault, a reduce option is a preference rather than a repair, which is the position Kane took. Kotaku also repeats that the option is not in the game, that Rockstar has not announced turning it on, and that a released version could behave differently from the hacked-together one in the video.
 
 ## PlayStation Portal, cloud streaming and PC
 
