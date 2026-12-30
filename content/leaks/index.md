@@ -6,8 +6,8 @@ description: "Over 50 GTA 6 leaks and rumours from 2022 to launch week, each gra
 status: "mixed"
 published: 2026-11-15
 popular: true
-updated: 2026-12-25
-verified: 2026-12-25
+updated: 2026-12-30
+verified: 2026-12-30
 weight: 1
 tags: ["leaks", "rumours", "debunked", "timeline"]
 tldr: "The best GTA 6 call came from a reporter: Bloomberg's July 2022 story on a Latina co-lead in a fictional Miami. **$100 base price, PC at launch, online at launch, 60fps and a 2027 delay are all debunked.** The credible open item is a **Q1 2027 PC version** ([[leaks/gta-6-pc-at-launch-rumour|PC rumour]])."
@@ -36,6 +36,11 @@ faq:
   - q: "Did CyberLeek release the full GTA 6 game?"
     a: "GameSpot reports an Xbox-build release on Nov 24, superseding the earlier refusal. Files are not authenticated here, and a reported PC boot attempt ending at a black screen is not a playable PC port."
 sources:
+  - title: "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC"
+    url: "https://nordic.ign.com/grand-theft-auto-vi/117394/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc"
+    publisher: "IGN Nordic (Kirk Mckeand)"
+    date: "Dec 30, 2026"
+    tier: "secondary"
   - title: "GTA 6 devrait recevoir 5 nouveaux chapitres gratuits en janvier : notre enquête tranche le débat"
     url: "https://www.jeuxvideo.com/news/2121598/gta-6-devrait-recevoir-5-nouveaux-chapitres-gratuits-en-janvier-notre-enquete-tranche-le-debat.htm"
     publisher: "Jeuxvideo.com"
@@ -261,6 +266,14 @@ The credits now settle the profiled-character actor IDs. County names and other 
 One headline trap worth naming, because it is the same pattern we have flagged before: several aggregators now run headlines saying Rockstar "debunked" or "denied" the rumour. We could not find a Rockstar statement of any kind on it. The debunks are the outlets' own work and community checks, and a headline is not a company statement. <span class="tag-debunked">debunked</span> (the claim, not a Rockstar quote)
 
 What would change this: official notes, an announcement, or a patch that adds chapters. Until then, a viral post and a hundred rewrites of it are still one unsourced post.
+
+### December: cut cities and the DLC guesswork around them
+
+**December 30 source check:** the community is reading leftover assets as hints at future single-player content, and [IGN](https://nordic.ign.com/grand-theft-auto-vi/117394/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc) (Kirk Mckeand, December 30) reports what they have found. <span class="tag-rumour">rumour</span> (community inference from files and map gaps; no Rockstar statement)
+
+The specifics, as IGN relays them: a mapping-community member says electrical infrastructure in the Keys leads nowhere and stops, which he reads as something planned and dropped; early assets shared by the GTA Wiki X account point to a second city, **Sundown Beach**, modelled on Daytona Beach; and the piece lists features that existed at some stage and did not ship, including tennis, cinema visits, home decorating, prone crawling and crafting.
+
+Two things keep this at rumour. A leftover asset is evidence that something existed in a build, not that Rockstar intends to finish it, and the article's own framing is prediction: it says these could "potentially" return for online or an expansion. It also cites no document, and no one at Rockstar has said anything about single-player DLC. The five-chapter January claim above remains the louder version of the same guesswork, and the same answer covers both: an announcement or a patch would settle it, and neither exists.
 
 ## Start here
 
