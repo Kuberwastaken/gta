@@ -5,8 +5,8 @@ shortTitle: "Interiors"
 description: "Aaron Garbut says GTA 6 has 'an order of magnitude more interiors' than past Rockstar games. No count yet. Every named shop, gym, bar and garage, plus diving."
 status: "reported"
 published: 2026-11-15
-updated: 2026-11-22
-verified: 2026-11-22
+updated: 2026-12-30
+verified: 2026-12-30
 weight: 13
 tags: ["world", "map", "gameplay"]
 tldr: "Aaron Garbut told Edge GTA 6 has **\"an order of magnitude more interiors\"** than Rockstar's previous games, each furnished to match its occupant. Rockstar has given no count. Previews say almost any shop can be robbed and many buildings have more than one exit."
@@ -23,6 +23,8 @@ facts:
     v: "Scuba diving shown"
   - k: "Buyable property"
     v: "Not announced"
+  - k: "CribCrash rentals"
+    v: "Branded homes, no rental option"
 faq:
   - q: "How many interiors does GTA 6 have?"
     a: "No number exists. Garbut's 'an order of magnitude more' reads as roughly ten times Rockstar's earlier games, but that multiplier is our reading of the phrase, not a Rockstar figure."
@@ -30,9 +32,21 @@ faq:
     a: "Many. Red Bull reports almost any shop can be robbed, and gyms, barbers, salons and tattoo parlors are listed as activities, so those have working interiors."
   - q: "Can you go underwater in GTA 6?"
     a: "Yes, with scuba gear. Divers appear in the Extended Look and in Rockstar's Keys art. Oxygen limits, depth and underwater loot are unconfirmed."
+  - q: "Can you rent a house or apartment in GTA 6?"
+    a: "No rental option has been found. Players located furnished CribCrash-branded properties, a parody of Airbnb, but none can be booked and Rockstar has not said what they are for."
   - q: "Can you buy houses in GTA 6?"
     a: "Not announced. The only owned space Rockstar names is the Shore Court garage near Ocean Beach, from its edition copy. Jason starts out living rent-free in a property owned by Brian Heder."
 sources:
+  - title: "GTA 6 Has an Airbnb-Style Service Called CribCrash, but Players Can't Rent Anything"
+    url: "https://vgtimes.com/gaming-news/178903-gta-6-has-furnished-cribcrash-homes-but-players-cant-rent-them.html"
+    publisher: "VGTimes (Hennadiy Chemeris)"
+    date: "Dec 28, 2026"
+    tier: "secondary"
+  - title: "GTA 6 players think Airbnb feature was scrapped after finding clues"
+    url: "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/"
+    publisher: "Dexerto (Nathan Warby)"
+    date: "Dec 28, 2026"
+    tier: "secondary"
   - title: "Stephen Donkin on casino gambling and the map's future options"
     url: "https://kotaku.com/gta-6s-map-contains-areas-that-could-be-used-in-the-future-says-rockstar-2000756338"
     publisher: "Kotaku"
@@ -105,6 +119,14 @@ Yes. Scuba diving appears in the Extended Look, and Rockstar's art for the [[wor
 ## Can you buy property in GTA 6?
 
 Not announced. Previews confirm garages and several personal cars per character <span class="tag-reported">reported</span>, and the edition copy names the Shore Court garage, "a stone's throw from... Ocean Beach" <span class="tag-confirmed">confirmed</span>. In the story, [[characters/jason-duval|Jason]] lives rent-free at one of Brian Heder's properties "so long as he helps with local shakedowns" <span class="tag-confirmed">confirmed</span>.
+
+## What is CribCrash, and can you rent a house?
+
+**December 28 source check:** players have found properties branded **CribCrash**, a parody of Airbnb, and none of them can be rented. [VGTimes](https://vgtimes.com/gaming-news/178903-gta-6-has-furnished-cribcrash-homes-but-players-cant-rent-them.html) (Hennadiy Chemeris, December 28) reports the find from Reddit user **SafeImpressive4413**, who posted screenshots of a CribCrash building in Little Cuba and said they had seen several around the map. The interiors are furnished, beds included, and there is no rental option, no booking screen and no interaction that lets you sleep there. [Dexerto](https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/) (Nathan Warby, December 28) covers the same post and notes it was later deleted. <span class="tag-reported">reported</span> (players' screenshots relayed by two outlets; we have not visited the buildings)
+
+Three readings are circulating. The original poster thinks CribCrash was a network of rentable safehouses cut before launch. Others say the buildings are waiting for an online mode, and others that the signs are world-building with no mechanic behind them. **Nobody has shown that a rental system was removed**, and Rockstar has said nothing about CribCrash, so all three stay guesses. <span class="tag-speculation">speculation</span> VGTimes points out why players expected a rental system at all: in Red Dead Redemption 2 you can rent a hotel room in town and sleep there, which is the comparison the discovery drew.
+
+The complaint underneath is real, though. Dexerto describes the only place to sleep as your current safehouse, with one active at a time, so a trip across the state means driving back. That is the outlet's description of how sleeping works, not our own testing. The answer above on buying property is unchanged: Rockstar has announced no purchase and no rental.
 
 ## What did Rockstar cut?
 
