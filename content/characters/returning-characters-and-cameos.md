@@ -117,10 +117,6 @@ None of the three appears in person, though Michael's name is mentioned on an in
 
 The [[media/gta-6-extended-look|Extended Look]] did mention Los Santos and Blaine County, GTA V's setting, per Engadget. <span class="tag-reported">reported</span> That puts GTA V's state on the map of GTA 6's world as a place name, nothing more. A name on a podcast and a returning De Santa are not the same as Michael walking around Vice City.
 
-No. Cameo claims for GTA V's three leads and Lamar circulate in guides such as timesaver.gg, and none rests on Rockstar material. <span class="tag-rumour">rumour</span>
-
-The [[media/gta-6-extended-look|Extended Look]] did mention Los Santos and Blaine County, GTA V's setting, per Engadget. <span class="tag-reported">reported</span> That puts GTA V's state on the map of GTA 6's world as a place name, nothing more.
-
 ## Is Val really Valentina from GTA Online?
 
 "Val" appears in the Extended Look, tied to the Megamundo security job. Fans say Val is Valentina from GTA Online. GTA Intel lists that as a fan identification; timesaver.gg calls it "confirmed," which overstates it. <span class="tag-rumour">rumour</span> See [[characters/extended-look-characters|Extended Look characters]].
