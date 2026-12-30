@@ -107,6 +107,11 @@ faq:
   - q: "Did Take-Two's stock go up because of GTA 6?"
     a: "Shares rose about 8% after the Nov 9 report, even though quarterly bookings fell 18% and missed Take-Two's own guidance."
 sources:
+  - title: "GTA 6 is still the #1 most-played game on PlayStation and Xbox for all five weeks of tracking since November release"
+    url: "https://www.tweaktown.com/news/115493/gta-6-is-still-the-number-1-most-played-game-on-playstation-and-xbox-for-all-five-weeks-of-tracking-since-november-release/index.html"
+    publisher: "TweakTown (Derek Strickland)"
+    date: "Dec 29, 2026"
+    tier: "secondary"
   - title: "Mat Piscatella, Circana Player Engagement Tracker, week ending December 19"
     url: "https://bsky.app/profile/matpiscatella.bsky.social"
     publisher: "Mat Piscatella / Circana, on Bluesky"
@@ -551,6 +556,8 @@ This is a panel of players who had logged play in the tracked games before launc
 **December 29 source check:** Circana's Player Engagement Tracker for the week ending **December 19** has its own version of the same question. Analyst **Mat Piscatella** posted on December 28 that GTA VI was played by **more than half of weekly active US PlayStation players** and by **44% of weekly active Xbox players worldwide**, and that the **average GTA VI player spent 17 hours** in the game that week. <span class="tag-confirmed">confirmed</span> (the analyst's own post, read directly) That 17 hours works out at a little over two and a half hours a day, which is our arithmetic from his figure rather than something the post states.
 
 Two things the number is not. The tracker counts **weekly active users, not concurrent players**, so it describes how many people opened the game during the week rather than how many were playing at once. And it is not a sales measure, so it does not revise any estimate above; it is the engagement side of the same launch. [GGRecon](https://www.ggrecon.com/articles/gta-6-circana-weekly-players-december-19/) (Chris Young, December 29) reports the same figures, adds that GTA VI kept the No. 1 spot by weekly active users on both console charts with Fortnite second and Roblox third, and gives the panel sizes: about 64,000 US PlayStation players and 56,000 Xbox players worldwide. It also notes the game cannot appear on Circana's US Steam chart, because there is no PC version to measure.
+
+[TweakTown](https://www.tweaktown.com/news/115493/gta-6-is-still-the-number-1-most-played-game-on-playstation-and-xbox-for-all-five-weeks-of-tracking-since-november-release/index.html) (Derek Strickland, December 29) reads the same tracker as a **fifth consecutive week** at No. 1 by weekly active users, on US PlayStation and worldwide Xbox, which is every week of tracking since the November 19 launch. It also flags a measurement detail worth knowing before reading that chart: on the weekly-active ranking, Call of Duty is tracked through its HQ app rather than as an individual title, while the revenue charts count each game separately. <span class="tag-reported">reported</span>
 
 ## What did GTA VI earn at UK boxed retail?
 
