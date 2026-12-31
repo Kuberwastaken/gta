@@ -5,8 +5,8 @@ shortTitle: "PC release date"
 description: "Rockstar has not announced a GTA 6 PC release date. What the December DMCA notices, the Q1 2027 report and Steam placeholders actually establish."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-29
-verified: 2026-12-29
+updated: 2027-01-01
+verified: 2027-01-01
 weight: 10
 tags: ["release", "pc", "platforms", "rumours"]
 tldr: "Rockstar has **not announced a GTA 6 PC release date** or listed a native PC edition. December 1 takedown notices published by GitHub refer to a commercial release in the context of an unofficial PC build, but give no launch details. **Q1 2027** comes from GamesBeat's unnamed sources, and the blank Steam entries do not establish a store page. Samsung TV cloud support is not PC support."
@@ -79,7 +79,17 @@ sources:
   - title: "SIXM trademark application 50286541 (USPTO TSDR record)"
     url: "https://tsdr.uspto.gov/statusview/sn50286541"
     publisher: "USPTO"
-    date: "Filed Dec 23, 2026; read Dec 25"
+    date: "Filed Dec 23, 2026; read Dec 25 and re-read Jan 1, 2027"
+  - title: "GTA 6 \"Expansion Packs\" Mentioned In New Trademark Filing"
+    url: "https://screenrant.com/gta-6-expansion-packs-rockstar-trademark-filing/"
+    publisher: "ScreenRant (Sharmila Ganguly)"
+    date: "Dec 31, 2026"
+    tier: "secondary"
+  - title: "GTA RP trademark for GTA 6 uncovered with \"expansion packs\" and more mentioned"
+    url: "https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/"
+    publisher: "Dexerto (Connor Bennett)"
+    date: "Dec 31, 2026"
+    tier: "secondary"
   - title: "Take-Two Files SixM Trademark, a Name Used by GTA 6 Mods"
     url: "https://outsidergaming.com/sixm-trademark/"
     publisher: "Outsider Gaming (AJ Churchill)"
@@ -293,6 +303,10 @@ What the record does not say matters as much as what it does. This is an applica
 One piece of context belongs here rather than in the inference: Cfx.re, the FiveM team, has been part of Rockstar since 2023, so the name of the next game's multiplayer being a FiveM-shaped one is a plausible thing for a publisher to want for itself. Plausible is not established. The only fact this filing gives us is that Take-Two has asked for the mark, and an application can be abandoned, refused or registered without anything visible changing for the projects using the name.
 
 **December 26 source check:** the filing has since been read as a preview of official plans. [VICE](https://www.vice.com/en/article/gta-6-online-features-sixm-rockstar-trademark/) headlines it as a hint at "major GTA 6 Online features" and sets out the goods list as a possible successor to FiveM, and TwistedVoxel frames it the same way; VICE credits the community figure Tex2 with spotting it and notes that the filing does not confirm the features are in development. <span class="tag-reported">reported</span> (their reading, not the record's) That is the reasonable place to leave it: the goods list describes what the mark would cover, not what is being built, and our own reading of the record above is what the page relies on.
+
+**December 31 source check:** one more line in the same record names software, not only virtual goods: retail and online retail services "in relation to downloadable computer game software, including expansion packs and software bundles". <span class="tag-confirmed">confirmed</span> (the register record, re-read January 1) [ScreenRant](https://screenrant.com/gta-6-expansion-packs-rockstar-trademark-filing/) (Sharmila Ganguly, December 31) picks that wording out and argues the expansions would more likely be made for role-play servers and the mod marketplace than for the single-player campaign, because the rest of the application centres on multiplayer hosting and modding tools. <span class="tag-reported">reported</span> (the outlet's reading of the record) [Dexerto](https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/) (Connor Bennett, December 31) covers the same filing the same day.
+
+The distinction worth keeping is that this is a retail-services line: it covers selling software and add-ons under the mark, not content in production. Nothing in the record says what an expansion pack would contain, and Rockstar has not announced a story expansion. Reading the phrase as a story announcement treats a storefront's inventory wording as a development plan.
 
 ## Can a fake GTA 6 PC download contain malware?
 
