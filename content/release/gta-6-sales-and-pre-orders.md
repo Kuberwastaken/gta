@@ -5,8 +5,8 @@ shortTitle: "Sales and pre-orders"
 description: "GTA 6 sales by source: GameDiscoverCo estimates 58.5M copies in November, Alinea 65.4M in its December 29 post, plus company day-one figures and retail charts."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-30
-verified: 2026-12-30
+updated: 2026-12-31
+verified: 2026-12-31
 weight: 16
 tags: ["release", "sales", "take-two"]
 tldr: "Take-Two's **November 20 release** reports **$3.79B in day-one retail sales**, based on company estimates through the end of November 19 worldwide, and **32.5M units sold pre-release**. Those are different measures, not figures to add together. Sony separately reports **39M+ unique PS5 players** and **683M hours** for November 19–22. Players are not copies sold. Alinea's **November 27 week-one report** estimates **53M copies and $4.7B**, after its earlier **44.9M sold-through copies** and **$4B+** for November 19–22. Sensor Tower separately estimates **47.8M copies by the same Sunday**, via Forbes. GameDiscoverCo's **December 4 estimate** puts **58.5M copies and about $5B gross** for November, split 77% PlayStation to 23% Xbox. Alinea's **December 10 post** puts **about 60M copies** at 21 days, which GameSpot frames as the No. 10 best-selling game ever. Its **December 15 post** puts **61.4M copies and about $5.4B**, its **December 18 year-in-review** puts **61.8M and over $5.4B**, with 76.5% on PS5, and its **December 29 holiday-week post** puts **2.5M copies and $203.9M for December 22 to 28** and **65.4M copies and $5.7B** in total. Circana's December 17 November report, via The Verge and VGC, calls it the **biggest US launch by dollar sales** and the best-selling game to date on both PS5 and Xbox Series. Different estimators are not a sales-growth series or a newer company total; older forecasts below are historical."
@@ -420,6 +420,8 @@ Three limits. It is the same estimator revising its own number, so the move from
 The same caveats apply as before, and they matter more as the number grows. This is the same estimator revising its own series, from 61.8 million on December 18 to 65.4 million here, so it is not independent confirmation of either figure, and it is not a company disclosure. The Christmas-week uplift is Alinea's own model of a period when retail is at its busiest, and its comparison set is the four games on its own chart, not the whole market.
 
 The post also reports engagement rather than sales: GTA 6 topped the daily-active charts on both consoles, and had about **seven times as many daily players on PlayStation as the whole Call of Duty HQ app**, which Alinea puts at roughly 2.5 million daily players there. Fortnite averaged 9.2 million daily players on PlayStation, which Alinea describes as just over half of GTA 6's figure on that platform. Christmas Day was the quietest day of the week for GTA 6, Fortnite and Call of Duty on both platforms.
+
+**December 31 note:** those comparisons are where this page stops on players. Alinea's text gives the multiples rather than a GTA 6 daily-player total, and coverage of the same post has since carried several different totals for that week which do not agree with one another. We are not publishing any of them: a figure that changes with the outlet carrying it is not a figure worth repeating, and the comparisons are what the post actually states.
 
 ## What does GameDiscoverCo estimate for November?
 
