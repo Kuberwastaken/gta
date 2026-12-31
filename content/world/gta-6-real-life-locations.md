@@ -5,8 +5,8 @@ shortTitle: "Real-life locations"
 description: "Vice City is Miami, Grassrivers is the Everglades, Ambrosia is Clewiston. Every GTA 6 region and Vice City landmark matched to its real-world model, graded."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-15
-verified: 2026-11-15
+updated: 2026-12-31
+verified: 2026-12-31
 weight: 4
 tags: ["real-life-locations", "world", "map", "vice-city"]
 tldr: "Leonida is Rockstar's Florida: **Vice City = Miami, Leonida Keys = Florida Keys, Grassrivers = Everglades, Port Gellhorn = Panama City, Ambrosia = Clewiston**. Mount Kalaga looks like southern Appalachia. These matches come from press analysis; Rockstar has published none."
@@ -35,6 +35,16 @@ faq:
   - q: "Is Grassrivers the Everglades?"
     a: "Yes, per press analysis. The name plays on the Everglades nickname 'River of Grass'. A Collector's Box poster photo also reportedly shows a Pelican Valley inside it."
 sources:
+  - title: "A Real-World Transit Agency Appears in GTA VI"
+    url: "https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/"
+    publisher: "RockstarINTEL (Can Torcu)"
+    date: "Dec 29, 2026"
+    tier: "secondary"
+  - title: "Real-World Company Responds After Appearing in GTA 6"
+    url: "https://gamerant.com/real-world-company-responds-sign-gta-6/"
+    publisher: "GameRant (Sarah Fields)"
+    date: "Dec 31, 2026"
+    tier: "secondary"
   - title: "Only in Leonida"
     url: "https://www.rockstargames.com/VI/only-in-leonida"
     publisher: "Rockstar Games"
@@ -116,6 +126,14 @@ Den of Geek lists four recreations of viral Florida clips in Trailer 1 <span cla
 ## Has real Miami played along?
 
 Yes. Per Wikipedia's citations of IGN, NBC Miami and GameSpot, Miami got "Welcome to Vice City" signage, a branded Kaseya Center roof (about $975,000), E11EVEN rebranded as "Nine1Nine" from Nov 6, 2026, and a Miami Heat "A Night in Vice City" game on Nov 18 <span class="tag-reported">reported</span>. NBC Miami reports commissioners approved the plan on Sep 16, 2026, over pushback from Miami-Dade's sheriff and one commissioner.
+
+## Has a real company ended up in the game?
+
+**December 31 source check:** a Portland transit agency's real signage appears on an in-game bus. [RockstarINTEL](https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/) (Can Torcu, December 29) reports that dataminer **Tex2** found a TriMet decal in the game's `bus2_infodecals` texture file: the sign telling riders how to request a stop and to look around before leaving, as carried on the **Whiffler bus**, with TriMet's name and its real lost-and-found phone number at the bottom. [GameRant](https://gamerant.com/real-world-company-responds-sign-gta-6/) (Sarah Fields, December 31) covers the same find. <span class="tag-reported">reported</span> (a datamine relayed by two outlets; we have not opened the texture file ourselves)
+
+TriMet, which runs buses and rail across the Portland, Oregon area, replied on its official Instagram account with a post about the find. Whether the decal was deliberate or an oversight is unresolved: Tex2's own reading is that it was probably missed during development, and Rockstar has said nothing. <span class="tag-rumour">rumour</span> (no statement beyond the agency's post)
+
+It runs the other way from the Miami arrangements above. There, real institutions leaned into the fiction; here, a real agency's phone number is sitting on a fictional bus in a fictional city, which is the kind of detail that usually gets parodied instead. It does not put Portland or Oregon in the game. One decal on a bus is the whole of it, and the phone number is TriMet's, not a Leonida number.
 
 ## What about places that don't map to Florida?
 
