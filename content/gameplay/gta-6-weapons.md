@@ -5,8 +5,8 @@ shortTitle: "Weapons"
 description: "GTA 6 guns named so far: Girardi ES9, Klose K17, Hawk & Little Morgan revolvers, Duke 556. No weapon wheel: you carry two handguns and two long guns."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-11-15
-verified: 2026-11-15
+updated: 2027-01-01
+verified: 2027-01-01
 weight: 2
 tags: ["weapons", "gameplay", "editions"]
 tldr: "Rockstar names **Jason's Girardi ES9, Lucia's Klose K17 and the Hawk & Little Morgan revolvers**; the Extended Look adds a Duke 556 rifle. Previews say the weapon wheel is replaced by two handguns and two long guns on you, with the rest stored in your vehicle."
@@ -35,6 +35,11 @@ faq:
   - q: "Is Ammu-Nation in GTA 6?"
     a: "As a brand, yes. Trailer 2 shows an Ammu-Nation ad fronted by a Phil Cassidy lookalike, per Den of Geek. Rockstar hasn't said who he is."
 sources:
+  - title: "GTA 6 Player Finds Floating Beta Gun Developers Forgot About"
+    url: "https://gamerant.com/gta-6-beta-floating-gun/"
+    publisher: "GameRant (Sarah Fields)"
+    date: "Dec 31, 2026"
+    tier: "secondary"
   - title: "Grand Theft Auto VI"
     url: "https://www.rockstargames.com/VI"
     publisher: "Rockstar Games"
@@ -121,6 +126,12 @@ Vitals targeting is the only reported route to playing non-lethally. Whether spa
 ## Where do you buy guns in GTA 6?
 
 Ammu-Nation survives as a brand: Trailer 2 shows an Ammu-Nation ad starring a Phil Cassidy lookalike, possibly his son, per Den of Geek <span class="tag-reported">reported</span>. Claims that it is Phil Cassidy himself have no Rockstar source <span class="tag-rumour">rumour</span>; see [[characters/returning-characters-and-cameos|returning characters]]. Shooting ranges are on the reported activity list. Rockstar has given no weapon prices and said nothing about attachments or customization.
+
+## Is there a leftover weapon in the game?
+
+**December 31 source check:** [GameRant](https://gamerant.com/gta-6-beta-floating-gun/) (Sarah Fields, December 31) reports a player-shared find of an untextured assault rifle floating near the edge of a gas-station roof in **Rockridge**, with a small blue box beside it labelled "Gun-Pistols". <span class="tag-reported">reported</span> (a player's shared discovery, corroborated by a second player and relayed by one outlet; we have not checked the spot in game)
+
+As the outlet describes it: the blue box has collision and cannot be walked through, the rifle cannot be touched or interacted with, and nothing marks the object as an intentional Easter egg. It reads it as a placeholder or unfinished model left in the shipping build, and groups it with the real transit-agency signs found on the game's buses, which it also treats as forgotten placeholders. That reading is the outlet's. Rockstar has said nothing about the object, so it is not evidence of a cut weapon or of one to come, and it is not something you can pick up or add to the four-gun loadout above.
 
 ## What gunfights has Rockstar shown?
 
