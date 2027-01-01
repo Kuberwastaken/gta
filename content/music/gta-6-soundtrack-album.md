@@ -373,7 +373,7 @@ CircoLoco Records is a partnership between the Ibiza club brand and Rockstar Gam
 
 The counts do not agree, so none is published here. NME's article says "the 27 tracks created for CircoLoco Records Radio" and then prints a list with 26 entries; DJ Mag calls it "the 26-track compilation" over the same list. A reader can count the entries, but the outlets' own totals disagree with each other and one disagrees with the list beside it, which is not enough to state a figure. Still unannounced at our check: an exact release day, a physical edition and a price.
 
-The [[music/gta-6-justice-score|Justice score]] has its own limited clear-vinyl question, covered on that page. One thing this page will not do is treat the March window as game content: it is a record-release date.
+The limited clear-vinyl pressing of the [[music/gta-6-justice-score|Justice score]] has its own shipping date, covered on that page. One thing this page will not do is treat the March window as game content: it is a record-release date.
 
 ## Is there a GTA 6 concert?
 
