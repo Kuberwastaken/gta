@@ -5,8 +5,8 @@ shortTitle: "Justice score"
 description: "Justice's GTA 6 score is out: 50 tracks and 3h 22m digitally, 30 tracks on vinyl, with The Weeknd and Djo among the features."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-25
-verified: 2026-12-25
+updated: 2027-01-01
+verified: 2027-01-01
 weight: 4
 tags: ["music", "soundtrack"]
 tldr: "**Justice** (Gaspard Augé and Xavier de Rosnay) composed GTA 6's adaptive original score. *Grand Theft Auto VI: Original Score* came out on **December 11, 2026**: **50 tracks and three hours 22 minutes** on streaming, cut to **30 tracks** for the triple vinyl. It features Michael McDonald, Tame Impala, SZA, King Gizzard, Gesaffelstein, The Weeknd, Djo, Boys Noize and Def Leppard's Phil Collen. Compare it with [[music/gta-6-soundtrack-album|The Album]]."
@@ -39,6 +39,16 @@ faq:
   - q: "What is an adaptive score?"
     a: "Music that responds to play. Alastair MacGregor tells Final Weapon that GTA VI uses non-linear composition and real-time sequencing, mixing and processing based on player choices and actions. It is a developer account, not a complete trigger map or a benchmark."
 sources:
+  - title: "Justice - Grand Theft Auto VI: Original Score - Triple Crystal Clear Vinyl (Limited Edition)"
+    url: "https://justice.church/products/justice-grand-theft-auto-vi-triple-crystal-clear-vinyl-limited-edition"
+    publisher: "justice.church (artist store)"
+    date: "Read Jan 1, 2027"
+    tier: "primary"
+  - title: "GTA VI - Original Score by Justice, formats and shipping dates"
+    url: "https://justice.church/pages/gtavi"
+    publisher: "justice.church (artist store)"
+    date: "Read Jan 1, 2027"
+    tier: "primary"
   - title: "'GTA VI' hits take French duo Justice to summit of world electro"
     url: "https://www.lemonde.fr/en/culture/article/2026/12/25/gta-vi-hits-take-french-duo-justice-to-summit-of-world-electro_6812434_30.html"
     publisher: "Le Monde (Stéphane Davet)"
@@ -159,6 +169,12 @@ The interview does not give a complete runtime, a per-format tracklist or a trig
 | Labels | Ed Banger, Because Music and Rockstar Games | <span class="tag-reported">reported</span> |
 
 Rockstar's own wording has been "30 tracks, along with a number of digital bonus tracks", which fits the 50-track digital edition and the 30-track vinyl. Earlier we treated the 50-track, roughly three-hour digital claim cautiously because it came through Wikipedia; release coverage on December 11 now supports both the 50 tracks and the runtime. We have not counted the files ourselves, so the exact per-format list is reported rather than confirmed.
+
+**January 1 source check:** [Justice's own store](https://justice.church/products/justice-grand-theft-auto-vi-triple-crystal-clear-vinyl-limited-edition) is where the January 8 date that keeps reappearing in coverage comes from. Its product page marks the triple crystal-clear edition **sold out** at **$49.50** and prints "Available on January 8th, 2027"; the label's [GTA VI page](https://justice.church/pages/gtavi) lists the same pressing at **45€** and gives January 8 as its shipping date, next to a December 11 date on the double CD and the black vinyl. <span class="tag-confirmed">confirmed</span> (the seller's own listings, read January 1)
+
+That date belongs to one limited pressing, not to new music. The score has been out since December 11, and posters on a public GTA forum reported shipping labels in the second week of December and one receiving the clear edition on December 17. <span class="tag-reported">reported</span> (forum posts) Coverage that presents January 8 as a content release is reading a shipping date on a product page.
+
+The same label page describes the download card in the physical editions as giving access to "the complete 51-track digital version", which does not match the 50 tracks on the streaming listing. Both are seller or service figures and we have not counted the files, so the table above keeps 50 and this stays a note rather than a correction.
 
 ### Who features on the score?
 

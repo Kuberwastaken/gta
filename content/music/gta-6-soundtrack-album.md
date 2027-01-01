@@ -5,11 +5,11 @@ shortTitle: "The Album (soundtrack)"
 description: "Rockstar lists 57 GTA VI Deluxe Album tracks. Compare the list with four reported iTunes exclusives, the Justice score and the March 2027 CircoLoco album."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-24
-verified: 2026-12-24
+updated: 2027-01-01
+verified: 2027-01-01
 weight: 3
 tags: ["music", "soundtrack"]
-tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced Vice City Dreamin' on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date or tracklist yet. Apple also lists a separate one-track Real Dimez single, F**K THESE HOES, dated December 14, 2026."
+tldr: "**The Album (Deluxe Edition)** adds **23 bonus tracks** to the original 34, for **57 songs**. Rockstar now lists tracks 1–57; the US Apple Music listing dates the Deluxe Edition **November 23**. Billboard separately reports **four iTunes-exclusive additions**, for 61, on November 24; the first-party pages checked here still show 57. The expanded Album is not a new game patch, a complete radio-song list or the separate Justice score album due December 11. **CircoLoco Records announced Vice City Dreamin' on December 4**, a March 2027 compilation of the in-game CircoLoco Records Radio tracks, with no exact date yet and no track count we can state, because the outlets that printed the list disagree on the total. Apple also lists a separate one-track Real Dimez single, F**K THESE HOES, dated December 14, 2026."
 facts:
   - k: "CircoLoco album"
     v: "Vice City Dreamin', March 2027 (announced)"
@@ -37,7 +37,7 @@ faq:
   - q: "When does the GTA 6 soundtrack come out?"
     a: "The original 34-song Album was announced for November 19, while release listings and reporting date it November 20. The Deluxe Edition is dated November 23 on Apple Music. Justice's separate score album follows December 11."
   - q: "Is there another GTA 6 album after the Justice score?"
-    a: "Yes, one announced. CircoLoco Records, the label Rockstar runs with the Ibiza club brand, announced Vice City Dreamin' on December 4, 2026: a compilation of the CircoLoco Records Radio music from the game, due in March 2027. No exact date, tracklist or physical edition has been announced. One track, Addicted by Larry Latenight, is out now and pre-saves are open."
+    a: "Yes, one announced. CircoLoco Records, the label Rockstar runs with the Ibiza club brand, announced Vice City Dreamin' on December 4, 2026: a compilation of the CircoLoco Records Radio music from the game, due in March 2027. No exact date, physical edition or price has been announced. Coverage of the announcement has printed a tracklist, but the two outlets that published it give different totals, so no count is published here. One track, Addicted by Larry Latenight, is out now and pre-saves are open."
   - q: "How many songs are on GTA 6: The Album?"
     a: "Rockstar lists 34 original tracks plus 23 Deluxe additions, for 57. Billboard reports four more iTunes-exclusive songs on November 24, for 61; the Rockstar page and US Apple Deluxe listing checked here still show 57. We have not verified the specific 61-track storefront offer."
   - q: "Has Rockstar released the Real Dimez song?"
@@ -75,6 +75,16 @@ sources:
     publisher: "CircoLoco Records (@CircolocoRecs), December 4, 2026 post, read through a public mirror"
     date: "Dec 4, 2026; checked Dec 9"
     tier: "primary"
+  - title: "Vice City Dreamin' album coming next year featuring tracks from GTA 6 CircoLoco Records Radio"
+    url: "https://www.nme.com/news/gaming-news/circoloco-records-radio-grand-theft-auto-6-album-release-tracklist-stream-3977995"
+    publisher: "NME (Ali Shutler)"
+    date: "Dec 7, 2026; checked Jan 1, 2027"
+    tier: "secondary"
+  - title: "GTA VI's CircoLoco Records Radio soundtrack to be released as album, Vice City Dreamin'"
+    url: "https://djmag.com/news/gta-vis-circoloco-records-radio-soundtrack-be-released-album-vice-city-dreamin"
+    publisher: "DJ Mag (James Keith)"
+    date: "Dec 9, 2026; checked Jan 1, 2027"
+    tier: "secondary"
   - title: "CircoLoco Records and Rockstar announce Vice City Dreamin' album for 2027"
     url: "https://www.edmtunes.com/2026/12/07/circoloco-records-vice-city-dreamin-album-2027/"
     publisher: "EDMTunes / Bryson Page"
@@ -358,6 +368,12 @@ Yes. Rockstar's page sells a standard vinyl, an exclusive vinyl and a CD. Wikipe
 | Not announced | A tracklist, a physical edition or a price. The label's own store showed no listing for it at our check |
 
 CircoLoco Records is a partnership between the Ibiza club brand and Rockstar Games, and its radio station is one of the game's in-world stations. This is a real-world release built from in-game music, not a new game patch, a story expansion or a change to the 57 Deluxe tracks above. The separate [[music/gta-6-justice-score|Justice score album]] arrives December 11, 2026. The March window is a record-release date, not a game-content date.
+
+**January 1 source check:** the tracklist has since been published in coverage of the announcement, though the label's own post read on December 9 gave none. [NME](https://www.nme.com/news/gaming-news/circoloco-records-radio-grand-theft-auto-6-album-release-tracklist-stream-3977995) (Ali Shutler, December 7) and [DJ Mag](https://djmag.com/news/gta-vis-circoloco-records-radio-soundtrack-be-released-album-vice-city-dreamin) (James Keith, December 9) print the same 26-entry list, running from ANOTR's "Silver Lines" to Seth Troxler's "Bootlicker", and both quote the same press-release wording. <span class="tag-reported">reported</span> (outlet copies of a press release; we have not seen the release itself)
+
+The counts do not agree, so none is published here. NME's article says "the 27 tracks created for CircoLoco Records Radio" and then prints a list with 26 entries; DJ Mag calls it "the 26-track compilation" over the same list. A reader can count the entries, but the outlets' own totals disagree with each other and one disagrees with the list beside it, which is not enough to state a figure. Still unannounced at our check: an exact release day, a physical edition and a price.
+
+The [[music/gta-6-justice-score|Justice score]] has its own limited clear-vinyl question, covered on that page. One thing this page will not do is treat the March window as game content: it is a record-release date.
 
 ## Is there a GTA 6 concert?
 
