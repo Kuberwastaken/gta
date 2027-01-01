@@ -5,8 +5,8 @@ shortTitle: "GTA Online status"
 description: "GTA 6 remains listed as single-player. What Schreier says about faster content, why that is not a DLC or online date, and where optional GTA+ story perks fit."
 status: "mixed"
 published: 2026-11-15
-updated: 2026-12-21
-verified: 2026-12-21
+updated: 2027-01-01
+verified: 2027-01-01
 weight: 15
 tags: ["release", "gta-online", "gta-plus", "rumours"]
 tldr: "**GTA 6 is listed as single-player**, with **1 player** on the PlayStation Store checked November 30. Schreier reports Rockstar expects faster work using its existing technology, teams and pipeline, but his comments do not announce story DLC, a map expansion or an online release date. GTA+ already has optional console story benefits, separate from multiplayer. Kotaku reported on December 9, citing multiple unnamed sources, that an online mode is still in development and likely will not arrive until **summer 2027 or later**; Rockstar has announced nothing."
@@ -37,6 +37,21 @@ faq:
   - q: "Will my GTA Online character or money transfer to GTA 6?"
     a: "Rockstar has said nothing about carrying over characters, GTA$, property, vehicles or GTA+ to a GTA VI online mode."
 sources:
+  - title: "C Space Keynote: Take-Two Interactive (CES 2027 schedule)"
+    url: "https://www.ces.tech/schedule/c-space-keynote-take-two-interactive/"
+    publisher: "Consumer Technology Association (CES)"
+    date: "Jan 7, 2027 session; listing read Jan 1, 2027"
+    tier: "primary"
+  - title: "C Space Keynote to Feature Strauss Zelnick and Geoff Keighley"
+    url: "https://www.ces.tech/press-releases/c-space-keynote-to-feature-strauss-zelnick-chairman-and-ceo-of-take-two-interactive-and-gaming-industry-entrepreneur-geoff-keighley"
+    publisher: "Consumer Technology Association (CES)"
+    date: "Dec 2, 2026; read Jan 1, 2027"
+    tier: "primary"
+  - title: "January 7 Could Be a Very Exciting Day for GTA 6 Players"
+    url: "https://gamerant.com/gta-6-online-strauss-zelnick-ces-keynote-january-7-2027/"
+    publisher: "GameRant (Daniel Morris)"
+    date: "Jan 1, 2027"
+    tier: "secondary"
   - title: "GTA 6 Online leak debunked as insider reveals Rockstar has \"hidden\" everything"
     url: "https://www.dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377/"
     publisher: "Dexerto / Connor Bennett"
@@ -133,6 +148,14 @@ Rob Nelson, co-head of Rockstar North, told Kinda Funny in late August that sing
 Rockstar has announced no online mode, no name and no date, and did not respond to Kotaku before publication. The report's own framing is that nobody is confident it arrives sooner than summer. Players have also noticed in-game banners on apartment buildings mentioning "Summer"; the outlet floats that as a possible hint, which remains speculation rather than evidence. <span class="tag-speculation">speculation</span>
 
 Treat this as the best available reporting, not a release date. It does not confirm a beta, a name, pricing, a platform list, character transfers from GTA Online or how an online mode would sit alongside the single-player story.
+
+### January 1: the January 7 CES keynote, and what it is
+
+**January 1 source check:** coverage is pointing at January 7 as a possible day for online news because Take-Two's chief executive is on a CES stage that morning. The session itself is real, and the organiser's listing is the source: [CES's own schedule](https://www.ces.tech/schedule/c-space-keynote-take-two-interactive/) has "C Space Keynote: Take-Two Interactive" on **Thursday, January 7, 10:00–10:40 AM** at ARIA, Level 2, Mariposa 5, with **Strauss Zelnick** in conversation with **Geoff Keighley** as moderator. <span class="tag-confirmed">confirmed</span> (the organiser's listing, read January 1)
+
+The [CTA's December 2 announcement](https://www.ces.tech/press-releases/c-space-keynote-to-feature-strauss-zelnick-chairman-and-ceo-of-take-two-interactive-and-gaming-industry-entrepreneur-geoff-keighley) bills it as a discussion of "the next era of interactive entertainment", from franchises and immersive worlds to the technologies changing how stories are made, and of gaming's spread across screens and devices. It does not mention GTA 6, an online mode, or any announcement. <span class="tag-confirmed">confirmed</span> (the organiser's release)
+
+So the date is real and the expectation attached to it is not sourced. [GameRant](https://gamerant.com/gta-6-online-strauss-zelnick-ces-keynote-january-7-2027/) (Daniel Morris, January 1) frames the keynote as a possible venue for online news while saying nothing is guaranteed and that CES is a technology event rather than the usual place for a Rockstar announcement. <span class="tag-speculation">speculation</span> (the outlet's reading) A 40-minute moderated conversation with a stated topic is not a scheduled product announcement, and Rockstar has announced nothing about an online mode. The Kotaku report above stays a report, not a date; if anything is said on January 7, it goes here.
 
 ### December 20: an unverified Online datamine
 
