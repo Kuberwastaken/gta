@@ -5,8 +5,8 @@ shortTitle: "Weapons"
 description: "GTA 6 guns named so far: Girardi ES9, Klose K17, Hawk & Little Morgan revolvers, Duke 556. No weapon wheel: you carry two handguns and two long guns."
 status: "mixed"
 published: 2026-11-15
-updated: 2027-01-01
-verified: 2027-01-01
+updated: 2027-01-02
+verified: 2027-01-02
 weight: 2
 tags: ["weapons", "gameplay", "editions"]
 tldr: "Rockstar names **Jason's Girardi ES9, Lucia's Klose K17 and the Hawk & Little Morgan revolvers**; the Extended Look adds a Duke 556 rifle. Previews say the weapon wheel is replaced by two handguns and two long guns on you, with the rest stored in your vehicle."
@@ -39,6 +39,11 @@ sources:
     url: "https://gamerant.com/gta-6-beta-floating-gun/"
     publisher: "GameRant (Sarah Fields)"
     date: "Dec 31, 2026"
+    tier: "secondary"
+  - title: "GTA 6 Legendary Weapon Attachments Glitch Lets Players Add Silencers and Scopes to Unique Guns"
+    url: "https://vgtimes.com/gaming-news/179236-gta-6-legendary-weapon-attachments-glitch-silencers-scopes.html"
+    publisher: "VGTimes"
+    date: "Jan 2, 2027"
     tier: "secondary"
   - title: "Grand Theft Auto VI"
     url: "https://www.rockstargames.com/VI"
@@ -125,7 +130,17 @@ Vitals targeting is the only reported route to playing non-lethally. Whether spa
 
 ## Where do you buy guns in GTA 6?
 
-Ammu-Nation survives as a brand: Trailer 2 shows an Ammu-Nation ad starring a Phil Cassidy lookalike, possibly his son, per Den of Geek <span class="tag-reported">reported</span>. Claims that it is Phil Cassidy himself have no Rockstar source <span class="tag-rumour">rumour</span>; see [[characters/returning-characters-and-cameos|returning characters]]. Shooting ranges are on the reported activity list. Rockstar has given no weapon prices and said nothing about attachments or customization.
+Ammu-Nation survives as a brand: Trailer 2 shows an Ammu-Nation ad starring a Phil Cassidy lookalike, possibly his son, per Den of Geek <span class="tag-reported">reported</span>. Claims that it is Phil Cassidy himself have no Rockstar source <span class="tag-rumour">rumour</span>; see [[characters/returning-characters-and-cameos|returning characters]]. Shooting ranges are on the reported activity list. Rockstar has given no weapon prices and has never described the attachment system; what players report about it is below.
+
+## Can you put attachments on Legendary Weapons?
+
+**January 2 source check:** [VGTimes](https://vgtimes.com/gaming-news/179236-gta-6-legendary-weapon-attachments-glitch-silencers-scopes.html) (January 2) reports a glitch that puts attachments on **Legendary Weapons**, the unique versions of ordinary guns that the game otherwise will not let you customise at Ammu-Nation. <span class="tag-reported">reported</span> (a YouTuber's demonstration, repeated by other creators and relayed by one outlet; we have not run it)
+
+The method as described runs through the weapon locker rather than the gun itself: fit the attachments to the regular version, open a locker that stocks both guns, use its Variants menu to give the regular weapon the Legendary appearance, then unequip and re-equip it through the clerk. The result looks like the Legendary Weapon and keeps the base gun's attachments. ViceCrave, credited as the first to show it, started with a silencer and then a scope, and the outlet reports a side effect: the gun can then aim down its iron sights where the Legendary version normally only zooms over the shoulder. Creators say it works with almost every Legendary Weapon.
+
+Two limits belong with it. The change survives dying but not restarting the game, so the steps have to be repeated after a relaunch, and Rockstar has said nothing about it. Similar exploits have been patched quickly, so this is not something to build a loadout around.
+
+Incidentally, this is the most detail we have seen on attachments as a system: silencers and scopes exist, they go on ordinary guns at Ammu-Nation, and Legendary variants are locked out of that menu. None of that comes from Rockstar, so it stays reported rather than confirmed.
 
 ## Is there a leftover weapon in the game?
 
